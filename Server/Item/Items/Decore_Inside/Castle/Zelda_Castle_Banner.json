@@ -1,0 +1,90 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Castle_Banner.name"
+  },
+  "ItemLevel": 7,
+  "MaxStack": 100,
+  "Icon": "Icons/ItemsGenerated/Zelda_Castle_Banner.png",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Inside_Deco"
+  ],
+  "SubCategory": "Castle",
+  "PlayerAnimationsId": "Torch",
+  "Set": "",
+  "Recipe": {
+    "Input": [
+      {
+        "Quantity": 1,
+        "ItemId": "Zelda_Rupee_Blue"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Deco"
+        ]
+      }
+    ],
+    "OutputQuantity": 1
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "CustomModel": "Items/Decore_Inside/Castle/Zelda_Castle_Banner.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Decore_Inside/Castle/Banner.png",
+        "Weight": 1
+      }
+    ],
+    "Group": "Roof",
+    "HitboxType": "Zelda_Castle_Banner",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Woods",
+        "ItemId": "Wood_Softwood_Roof"
+      }
+    },
+    "VariantRotation": "NESW",
+    "BlockParticleSetId": "Wood",
+    "ParticleColor": "#b39c65",
+    "BlockSoundSetId": "Stone",
+    "CustomModelAnimation": "Items/Decore_Inside/Castle/Castle_Banner_Animation.blockyanim",
+    "Looping": true,
+    "CustomModelScale": 1.75,
+    "IgnoreSupportWhenPlaced": false,
+    "PlacementSettings": {
+      "PlaceInEmptyBlocks": false
+    },
+    "Supporting": {
+      "Down": [
+        {}
+      ],
+      "Up": [
+        {}
+      ]
+    }
+  },
+  "IconProperties": {
+    "Scale": 0.4,
+    "Rotation": [
+      5,
+      24,
+      0
+    ],
+    "Translation": [
+      13,
+      -34
+    ]
+  },
+  "Tags": {
+    "Type": [
+      "Wood"
+    ]
+  },
+  "Scale": 0.2,
+  "ItemSoundSetId": "ISS_Blocks_Wood"
+}

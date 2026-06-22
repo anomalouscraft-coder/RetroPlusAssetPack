@@ -1,0 +1,159 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Waters_Edge.name"
+  },
+  "ItemLevel": 1016,
+  "MaxStack": 100,
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Blocks"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "CustomModel": "Items/Blocks/Dirt/Waters_Edge/Waters_Edge.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Walls/Cave_Walls/Swampcliff.png",
+        "Weight": 3
+      }
+    ],
+    "Group": "Roof",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks",
+        "ItemId": "Rock_Stone_Cobble_Roof_Steep"
+      }
+    },
+    "VariantRotation": "NESW",
+    "BlockParticleSetId": "Stone",
+    "Supporting": {
+      "Down": [
+        {}
+      ],
+      "North": [
+        {}
+      ]
+    },
+    "ParticleColor": "#615d44",
+    "BlockSoundSetId": "Stone",
+    "State": {
+      "Definitions": {
+        "Corner_Right": {
+          "CustomModel": "Items/Blocks/Dirt/Waters_Edge/Waters_Edge_Right_Corner.blockymodel",
+          "FlipType": "OrthogonalInverse",
+          "Supporting": {
+            "Down": [
+              {}
+            ]
+          },
+          "HitboxType": "Stairs_Corner_Right"
+        },
+        "Corner_Left": {
+          "CustomModel": "Items/Blocks/Dirt/Waters_Edge/Waters_Edge_Left_Corner.blockymodel",
+          "FlipType": "Orthogonal",
+          "Supporting": {
+            "Down": [
+              {}
+            ]
+          },
+          "HitboxType": "Stairs_Corner_Left"
+        },
+        "Inverted_Corner_Right": {
+          "CustomModel": "Items/Blocks/Dirt/Waters_Edge/Waters_Edge_Right_Inverted.blockymodel",
+          "FlipType": "OrthogonalInverse",
+          "Supporting": {
+            "Down": [
+              {}
+            ]
+          },
+          "HitboxType": "Stairs_Inverted_Corner_Right"
+        },
+        "Inverted_Corner_Left": {
+          "CustomModel": "Items/Blocks/Dirt/Waters_Edge/Waters_Edge_Left_Inverted.blockymodel",
+          "FlipType": "Orthogonal",
+          "Supporting": {
+            "Down": [
+              {}
+            ]
+          },
+          "HitboxType": "Stairs_Inverted_Corner_Left"
+        }
+      }
+    },
+    "ConnectedBlockRuleSet": {
+      "Type": "Roof",
+      "Regular": {
+        "Straight": {
+          "State": "default"
+        },
+        "Corner_Right": {
+          "State": "Corner_Right"
+        },
+        "Corner_Left": {
+          "State": "Corner_Left"
+        },
+        "Inverted_Corner_Right": {
+          "State": "Inverted_Corner_Right"
+        },
+        "Inverted_Corner_Left": {
+          "State": "Inverted_Corner_Left"
+        }
+      },
+      "MaterialName": "Roof_Steep"
+    },
+    "HitboxType": "Stairs",
+    "Light": {
+      "Color": "#544"
+    }
+  },
+  "IconProperties": {
+    "Scale": 0.7,
+    "Rotation": [
+      13,
+      21,
+      0
+    ],
+    "Translation": [
+      3,
+      -27
+    ]
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_Waters_Edge.png",
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ],
+    "SubType": [
+      "Roof"
+    ]
+  },
+  "Scale": 0.6,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "SubCategory": "Dirt",
+  "SubCategory": "Dirt",
+  "Recipe": {
+    "Input": [
+      {
+        "Quantity": 1,
+        "ItemId": "Zelda_Rupee_Green"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Blocks"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  }
+}

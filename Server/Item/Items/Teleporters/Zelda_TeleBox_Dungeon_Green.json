@@ -1,0 +1,80 @@
+{
+  "Icon": "Icons/ItemsGenerated/Zelda_TeleBox_Dungeon_Green.png",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Teleporters"
+  ],
+  "MaxStack": 10,
+  "PlayerAnimationsId": "Block",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "CustomModel": "Items/Teleporters/TeleBox.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Blocks/Cobble/Cobble_Dungeon_Green.png",
+        "Weight": 1
+      }
+    ],
+    "Flags": {
+      "IsUsable": true
+    },
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Benches"
+      }
+    },
+    "BlockEntity": {
+      "Components": {
+        "Teleporter": {
+          "WarpNameWordList": "Zelda"
+        },
+        "TrackedPlacement": {}
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "ParticleColor": "#4e534c",
+    "VariantRotation": "NESW",
+    "HitboxType": "Zelda_Village_Compass_East",
+    "CustomModelScale": 1,
+    "InteractionHint": " "
+  },
+  "IconProperties": {
+    "Scale": 0.3,
+    "Rotation": [
+      27,
+      25,
+      0
+    ],
+    "Translation": [
+      18,
+      -25
+    ]
+  },
+  "ItemLevel": 30,
+  "Recipe": {
+    "TimeSeconds": 2,
+    "Input": [
+      {
+        "ItemId": "Zelda_Rupee_Red",
+        "Quantity": 2
+      }
+    ],
+    "OutputQuantity": 1,
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Teleporters"
+        ]
+      }
+    ]
+  },
+  "Quality": "Rare",
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Teleporter.name"
+  },
+  "Scale": 0.2
+}

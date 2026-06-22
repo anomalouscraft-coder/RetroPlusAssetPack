@@ -1,0 +1,150 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Links_Workbench.name",
+    "Description": "server.items.Zelda_Links_Workbench.description"
+  },
+  "Recipe": {
+    "Input": [
+      {
+        "Quantity": 16,
+        "ResourceTypeId": "Wood_Trunk"
+      },
+      {
+        "Quantity": 12,
+        "ResourceTypeId": "Rock"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Categories": [
+          "Tools"
+        ],
+        "Id": "Fieldcraft"
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Zelda_Links_Workbench"
+      }
+    ]
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_Links_Workbench.png",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Misc"
+  ],
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/Benches/Zelda_WorkBench.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Master_Textures/Master_Wood_Items.png",
+        "Weight": 1
+      }
+    ],
+    "VariantRotation": "NESW",
+    "Bench": {
+      "Type": "Crafting",
+      "Categories": [
+        {
+          "Id": "Link_Blocks",
+          "Icon": "Icons/CraftingCategories/LinksWorkbench/Link_Blocks.png",
+          "Name": "server.items.benchCategories.linksWorkbench.Link_Blocks"
+        },
+        {
+          "Id": "Link_Roof",
+          "Icon": "Icons/CraftingCategories/LinksWorkbench/Link_Roof.png",
+          "Name": "server.items.benchCategories.linksWorkbench.Link_Roof"
+        },
+        {
+          "Id": "Link_Stairs",
+          "Icon": "Icons/CraftingCategories/LinksWorkbench/Link_Stairs.png",
+          "Name": "server.items.benchCategories.linksWorkbench.Link_Stairs"
+        },
+        {
+          "Id": "Link_Windows_Doors",
+          "Icon": "Icons/CraftingCategories/LinksWorkbench/Link_Windows_Doors.png",
+          "Name": "server.items.benchCategories.linksWorkbench.Link_Windows_Doors"
+        },
+        {
+          "Id": "Link_Nature",
+          "Icon": "Icons/CraftingCategories/LinksWorkbench/Link_Nature.png",
+          "Name": "server.items.benchCategories.linksWorkbench.Link_Nature"
+        },
+        {
+          "Id": "Link_Deco",
+          "Icon": "Icons/CraftingCategories/LinksWorkbench/Link_Deco.png",
+          "Name": "server.items.benchCategories.linksWorkbench.Link_Deco"
+        },
+        {
+          "Id": "Link_Teleporters",
+          "Icon": "Icons/CraftingCategories/LinksWorkbench/Link_Teleporters.png",
+          "Name": "server.items.benchCategories.linksWorkbench.Link_Teleporters"
+        },
+        {
+          "Id": "Link_Rupees",
+          "Icon": "Icons/CraftingCategories/LinksWorkbench/Zelda_Rupees.png",
+          "Name": "server.items.benchCategories.linksWorkbench.Link_Rupees"
+        }
+      ],
+      "LocalOpenSoundEventId": "SFX_Workbench_Open",
+      "LocalCloseSoundEventId": "SFX_Workbench_Close",
+      "CompletedSoundEventId": "SFX_Workbench_Craft",
+      "FailedSoundEventId": "SFX_Generic_Crafting_Failed",
+      "BenchUpgradeSoundEventId": "SFX_Workbench_Upgrade_Start_Default",
+      "BenchUpgradeCompletedSoundEventId": "SFX_Workbench_Upgrade_Complete_Default",
+      "Id": "LinksWorkbench"
+    },
+    "BlockEntity": {
+      "Components": {
+        "BenchBlock": {}
+      }
+    },
+    "State": {
+      "Definitions": {
+        "CraftCompleted": {},
+        "CraftCompletedInstant": {}
+      }
+    },
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Benches"
+      }
+    },
+    "BlockParticleSetId": "Wood",
+    "ParticleColor": "#6e4a2f",
+    "Support": {
+      "Down": [
+        {
+          "FaceType": "Full"
+        }
+      ]
+    },
+    "BlockSoundSetId": "Wood",
+    "CustomModelScale": 1.1
+  },
+  "PlayerAnimationsId": "Block",
+  "IconProperties": {
+    "Scale": 0.8,
+    "Rotation": [
+      6,
+      16,
+      0
+    ],
+    "Translation": [
+      0,
+      -15
+    ]
+  },
+  "Tags": {
+    "Type": [
+      "Bench"
+    ]
+  },
+  "MaxStack": 1,
+  "ItemLevel": 1,
+  "ItemSoundSetId": "ISS_Blocks_Wood",
+  "SubCategory": "Misc"
+}

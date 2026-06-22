@@ -1,0 +1,7 @@
+{
+  "ModelChange": "Zelda_Link_Red_Mail",
+  "Infinite": true,
+  "RemovalBehavior": "Infinite",
+  "ValueType": "Percent",
+  "OverlapBehavior": "Ignore"
+}

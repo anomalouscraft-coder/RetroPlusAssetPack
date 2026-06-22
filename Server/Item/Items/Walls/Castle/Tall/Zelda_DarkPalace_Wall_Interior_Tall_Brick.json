@@ -1,0 +1,160 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_DarkPalace_Wall_Interior_Tall_Brick.name"
+  },
+  "ItemLevel": 14,
+  "MaxStack": 100,
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Walls"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "CustomModel": "Items/Walls/Castle/Tall/Zelda_Interior_Walls_Tall_D.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Walls/Castle/Tall/Dark_Palace_Wall_Tall.png",
+        "Weight": 3
+      }
+    ],
+    "Group": "Roof",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks",
+        "ItemId": "Zelda_Castle_InteriorWall"
+      }
+    },
+    "VariantRotation": "NESW",
+    "BlockParticleSetId": "Stone",
+    "Supporting": {
+      "Down": [
+        {}
+      ],
+      "North": [
+        {}
+      ]
+    },
+    "ParticleColor": "#94713a",
+    "BlockSoundSetId": "Stone",
+    "State": {
+      "Definitions": {
+        "Corner_Right": {
+          "CustomModel": "Items/Walls/Castle/Tall/Zelda_Interior_Castle_Walls_Tall_Corner_Right.blockymodel",
+          "HitboxType": "Zelda_Castle_Wall_Interior_Tall",
+          "FlipType": "OrthogonalInverse",
+          "Supporting": {
+            "Down": [
+              {}
+            ]
+          }
+        },
+        "Corner_Left": {
+          "CustomModel": "Items/Walls/Castle/Tall/Zelda_Interior_Castle_Walls_Tall_Corner_Left.blockymodel",
+          "HitboxType": "Zelda_Castle_Wall_Interior_Tall",
+          "FlipType": "Orthogonal",
+          "Supporting": {
+            "Down": [
+              {}
+            ]
+          }
+        },
+        "Inverted_Corner_Right": {
+          "CustomModel": "Items/Walls/Castle/Tall/Zelda_Interior_Walls_Tall_D.blockymodel",
+          "HitboxType": "Zelda_Castle_Wall_Interior_Tall",
+          "FlipType": "OrthogonalInverse",
+          "Supporting": {
+            "Down": [
+              {}
+            ]
+          }
+        },
+        "Inverted_Corner_Left": {
+          "CustomModel": "Items/Walls/Castle/Tall/Zelda_Interior_Walls_Tall_D.blockymodel",
+          "HitboxType": "Zelda_Castle_Wall_Interior_Tall",
+          "FlipType": "Orthogonal",
+          "Supporting": {
+            "Down": [
+              {}
+            ]
+          }
+        }
+      }
+    },
+    "ConnectedBlockRuleSet": {
+      "Type": "Roof",
+      "Regular": {
+        "Straight": {
+          "State": "default"
+        },
+        "Corner_Right": {
+          "State": "Corner_Right"
+        },
+        "Corner_Left": {
+          "State": "Corner_Left"
+        },
+        "Inverted_Corner_Right": {
+          "State": "Inverted_Corner_Right"
+        },
+        "Inverted_Corner_Left": {
+          "State": "Inverted_Corner_Left"
+        }
+      },
+      "MaterialName": "Roof_Steep"
+    },
+    "HitboxType": "Zelda_Castle_Wall_Interior_Tall",
+    "Light": {
+      "Radius": 0,
+      "Color": "#600"
+    },
+    "CustomModelScale": 1
+  },
+  "IconProperties": {
+    "Scale": 0.2,
+    "Rotation": [
+      28,
+      25,
+      0
+    ],
+    "Translation": [
+      -18,
+      -77
+    ]
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_DarkPalace_Wall_Interior_Tall_Brick.png",
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ],
+    "SubType": [
+      "Roof"
+    ]
+  },
+  "Scale": 0.2,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "SubCategory": "Castle",
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Rock_Stone",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Walls"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  }
+}

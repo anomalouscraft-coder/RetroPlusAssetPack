@@ -1,0 +1,7 @@
+{
+  "Type": "SingleTrack",
+  "Volume": 4,
+  "Track": "Music/Zelda/Master_Sword.ogg",
+  "NameTranslationKey": "server.music.Zelda_Master_Sword.name",
+  "LoopCount": 0
+}

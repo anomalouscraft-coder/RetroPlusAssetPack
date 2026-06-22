@@ -1,0 +1,93 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Stone_Green_Large.name",
+    "Description": ""
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_Stone_Green_Large.png",
+  "Set": "Rock_Stone",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Nature"
+  ],
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Items/Nature/Stones/Zelda_Boulder_Large.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Nature/Stones/Boulders.png",
+        "Weight": 1
+      }
+    ],
+    "Group": "Stone",
+    "Flags": {},
+    "RandomRotation": "None",
+    "Gathering": {
+      "Soft": {
+        "ItemId": "Rubble_Stone"
+      },
+      "Harvest": {
+        "ItemId": "Zelda_Stone_Green_Large"
+      },
+      "UseDefaultDropWhenPlaced": true
+    },
+    "BlockParticleSetId": "Stone",
+    "Support": {
+      "Down": [
+        {
+          "FaceType": "Full"
+        }
+      ]
+    },
+    "ParticleColor": "#5b7575",
+    "BlockSoundSetId": "Stone",
+    "CustomModelScale": 5,
+    "HitboxType": "Zelda_Stone_Green_Large",
+    "VariantRotation": "NESW"
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Rubble"
+    }
+  ],
+  "PlayerAnimationsId": "Item",
+  "Tags": {
+    "Type": [
+      "Rubble",
+      "Flint"
+    ]
+  },
+  "MaxStack": 100,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "SubCategory": "Stones",
+  "DropOnDeath": true,
+  "IconProperties": {
+    "Scale": 0.8,
+    "Rotation": [
+      20,
+      16,
+      0
+    ],
+    "Translation": [
+      0,
+      -8
+    ]
+  },
+  "Scale": 0.3725,
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Zelda_Rupee_Blue"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Categories": [
+          "Link_Nature"
+        ]
+      }
+    ]
+  },
+  "ItemLevel": 19
+}

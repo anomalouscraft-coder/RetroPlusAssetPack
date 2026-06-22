@@ -1,0 +1,93 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Bridge_Wall_East_Middle_StepUp.name"
+  },
+  "ItemLevel": 99,
+  "MaxStack": 100,
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Walls"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "CustomModel": "Items/Walls/BridgeWalls/Bridge_Walls_Middle_Transition_Up.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Walls/BridgeWalls/Zelda_BridgeWall_01_Connection.png",
+        "Weight": 30
+      }
+    ],
+    "Group": "Roof",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks"
+      }
+    },
+    "VariantRotation": "NESW",
+    "BlockParticleSetId": "Stone",
+    "Supporting": {
+      "Down": [
+        {}
+      ],
+      "North": [
+        {}
+      ]
+    },
+    "ParticleColor": "#916834",
+    "BlockSoundSetId": "Stone",
+    "HitboxType": "Hyrule_Barrier",
+    "CustomModelScale": 1,
+    "Light": {
+      "Color": "#574"
+    }
+  },
+  "IconProperties": {
+    "Scale": 0.28,
+    "Rotation": [
+      16,
+      16,
+      4
+    ],
+    "Translation": [
+      23,
+      -38.5
+    ]
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_BridgeWall_Mossy_Middle_StepUp.png",
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ],
+    "SubType": [
+      "Roof"
+    ]
+  },
+  "Scale": 0.6,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "SubCategory": "Bridge",
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Rock_Stone",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Walls"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  }
+}

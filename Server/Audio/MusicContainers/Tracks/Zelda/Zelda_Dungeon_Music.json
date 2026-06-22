@@ -1,0 +1,7 @@
+{
+  "Type": "SingleTrack",
+  "Track": "Music/Zelda/Dungeon_Music.ogg",
+  "Volume": 4,
+  "NameTranslationKey": "server.music.Zelda_Dungeon_Music.name",
+  "LoopCount": 0
+}

@@ -1,0 +1,94 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Barrel.name"
+  },
+  "ItemLevel": 17,
+  "MaxStack": 100,
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Outside_Deco"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "CustomModel": "Items/Decore_Inside/Village/Zelda_Barrel.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Master_Textures/Master_Wood_Items.png",
+        "Weight": 30
+      }
+    ],
+    "Group": "Roof",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks",
+        "ItemId": "Rock_Stone_Cobble_Roof_Steep"
+      }
+    },
+    "VariantRotation": "NESW",
+    "BlockParticleSetId": "Stone",
+    "Supporting": {
+      "Down": [
+        {}
+      ],
+      "North": [
+        {}
+      ]
+    },
+    "ParticleColor": "#916834",
+    "BlockSoundSetId": "Stone",
+    "HitboxType": "Zelda_Barrel",
+    "CustomModelScale": 0.8,
+    "Light": {
+      "Color": "#544"
+    }
+  },
+  "IconProperties": {
+    "Scale": 0.4,
+    "Rotation": [
+      20,
+      0,
+      0
+    ],
+    "Translation": [
+      17,
+      -35
+    ]
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_Barrel.png",
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ],
+    "SubType": [
+      "Roof"
+    ]
+  },
+  "Scale": 0.4,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "SubCategory": "Village",
+  "Recipe": {
+    "Input": [
+      {
+        "Quantity": 2,
+        "ItemId": "Zelda_Rupee_Green"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Deco"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  }
+}

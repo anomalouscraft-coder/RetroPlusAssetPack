@@ -1,0 +1,69 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Teleporter.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_Hyrule_NoStructures_Exit.png",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Teleporters"
+  ],
+  "BlockType": {
+    "DrawType": "Model",
+    "Material": "Solid",
+    "Opacity": "Transparent",
+    "CustomModel": "Items/Teleporters/InstanceTeleporter.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Teleporters/Cave_Opening_Exit.png",
+        "Weight": 1
+      }
+    ],
+    "HitboxType": "Zelda_Instance_Cave",
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "VariantRotation": "NESW",
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Bench"
+      }
+    },
+    "Interactions": {
+      "CollisionEnter": {
+        "Interactions": [
+          {
+            "Type": "ExitInstance",
+            "Next": {
+              "Type": "Simple",
+              "Effects": {
+                "LocalSoundEventId": "Zelda_Teleport"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "ParticleColor": "#5c4224",
+    "CustomModelScale": 2,
+    "CubeShadingMode": "Flat"
+  },
+  "PlayerAnimationsId": "Block",
+  "Tags": {
+    "Type": [
+      "Portal"
+    ]
+  },
+  "Quality": "Technical",
+  "IconProperties": {
+    "Scale": 0.3,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      10,
+      -35
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "Scale": 0.3
+}

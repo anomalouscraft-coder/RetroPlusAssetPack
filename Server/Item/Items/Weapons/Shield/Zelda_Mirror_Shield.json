@@ -1,0 +1,43 @@
+{
+  "Parent": "Template_Weapon_Shield",
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Fighters_Shield.name"
+  },
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Weapons"
+  ],
+  "Model": "Items/Weapons/Shield/LTTP_Mirror_Shield.blockymodel",
+  "Texture": "Items/Weapons/Shield/Zelda_Mirror_Shield_HiRes.png",
+  "Icon": "Icons/ItemsGenerated/Zelda_Mirror_Shield.png",
+  "Quality": "Common",
+  "ItemLevel": 40,
+  "Scale": 1.1,
+  "IconProperties": {
+    "Scale": 0.6,
+    "Rotation": [
+      0,
+      270,
+      0
+    ],
+    "Translation": [
+      0,
+      -33
+    ]
+  },
+  "Recipe": {
+    "BenchRequirement": [
+      {
+        "Id": "Armor_Bench",
+        "Categories": [
+          "Weapon_Shield"
+        ]
+      }
+    ],
+    "Input": [
+      {
+        "ItemId": "Zelda_Rupee_Green",
+        "Quantity": 50
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "Type": "SingleTrack",
+  "Track": "Music/Zelda/Falling_Rain.ogg",
+  "NameTranslationKey": "server.music.Zelda_Song_Falling_Rain.name",
+  "LoopCount": 0,
+  "Volume": -8.04
+}

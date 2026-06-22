@@ -1,0 +1,93 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Village_Cobble_BushWall.name"
+  },
+  "ItemLevel": 99,
+  "MaxStack": 100,
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Walls"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "CustomModel": "Items/Walls/Cobble_BushWall.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Walls/Zelda_Cobble_Hedge.png",
+        "Weight": 30
+      }
+    ],
+    "Group": "Roof",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks"
+      }
+    },
+    "VariantRotation": "NESW",
+    "BlockParticleSetId": "Stone",
+    "Supporting": {
+      "Down": [
+        {}
+      ],
+      "North": [
+        {}
+      ]
+    },
+    "ParticleColor": "#916834",
+    "BlockSoundSetId": "Stone",
+    "HitboxType": "Zelda_BushWall",
+    "CustomModelScale": 1,
+    "Light": {
+      "Color": "#574"
+    }
+  },
+  "IconProperties": {
+    "Scale": 0.26,
+    "Rotation": [
+      9,
+      11,
+      1
+    ],
+    "Translation": [
+      19,
+      -48
+    ]
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_Village_Cobble_BushWall.png",
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ],
+    "SubType": [
+      "Roof"
+    ]
+  },
+  "Scale": 0.6,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "SubCategory": "Hedges",
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Rock_Stone",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Walls"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  }
+}

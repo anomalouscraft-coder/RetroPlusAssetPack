@@ -1,0 +1,8156 @@
+{
+  "Volumes": {
+    "tv_piba84": {
+      "Position": {
+        "X": 135.5,
+        "Y": 65.5,
+        "Z": 172.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -0.5,
+          "Y": -2.5,
+          "Z": -2.0
+        },
+        "Max": {
+          "X": 0.5,
+          "Y": 2.5,
+          "Z": 2.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_Dungeon_Door"
+          ],
+          "ToBlockType": "Zelda_Dungeon_Door_Closed",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_REMOVED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_Dungeon_Door_Closed"
+          ],
+          "ToBlockType": "Zelda_Dungeon_Door",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "Zelda_Push_Block_Movement",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_REMOVED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "Zelda_Wall_Door_Crumble",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "D01": "Empty"
+      }
+    },
+    "tv_k4e654": {
+      "Position": {
+        "X": 50.0,
+        "Y": 64.5,
+        "Z": 116.25
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -0.25
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 0.25
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": 3.0,
+            "Y": 5.0,
+            "Z": 59.0
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": false,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_65ovh4": {
+      "Position": {
+        "X": 127.0,
+        "Y": 66.0,
+        "Z": 177.625
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -8.0,
+          "Y": -3.0,
+          "Z": -0.625
+        },
+        "Max": {
+          "X": 8.0,
+          "Y": 3.0,
+          "Z": 0.625
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "CLOSE",
+          "TagValue": "Empty",
+          "MatchKey": "D01",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "D01START": "Empty"
+      }
+    },
+    "tv_o9xlyk": {
+      "Position": {
+        "X": 115.5,
+        "Y": 86.5,
+        "Z": 32.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -0.5,
+          "Y": -0.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 0.5,
+          "Y": 0.5,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_Uncle_Hurt_Armed",
+            "Zelda_Uncle_Hurt_Unarmed"
+          ],
+          "ToBlockType": "Zelda_Uncle_Hurt_Unarmed",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_REMOVED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_Uncle_Hurt_Armed",
+            "Zelda_Uncle_Hurt_Unarmed"
+          ],
+          "ToBlockType": "Zelda_Uncle_Hurt_Armed",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Uncle": "Empty",
+        "SKIP": "Empty"
+      }
+    },
+    "tv_astulx": {
+      "Position": {
+        "X": 127.5,
+        "Y": 65.0,
+        "Z": 183.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -4.5,
+          "Y": -2.0,
+          "Z": -1.5
+        },
+        "Max": {
+          "X": 4.5,
+          "Y": 2.0,
+          "Z": 1.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Spawn",
+          "TagValue": "Empty",
+          "MatchKey": "Spawner",
+          "MatchValue": "",
+          "Radius": 100.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_anhx6m": {
+      "Position": {
+        "X": 180.0,
+        "Y": 64.5,
+        "Z": 3.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 1.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": -51.0,
+            "Y": 0.0,
+            "Z": 8.0
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": true,
+          "Rotation": {
+            "X": 180.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_776v6g": {
+      "Position": {
+        "X": 91.5,
+        "Y": 110.5,
+        "Z": 107.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -6.5,
+          "Y": -2.5,
+          "Z": -4.0
+        },
+        "Max": {
+          "X": 6.5,
+          "Y": 2.5,
+          "Z": 4.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "RandomChanceCondition",
+          "Event": "ENTER",
+          "Chance": 0.20000000298023224
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Speak",
+          "TagValue": "Empty",
+          "MatchKey": "GuardDialogue1",
+          "MatchValue": "",
+          "Radius": 100.0,
+          "Center": "Volume"
+        }
+      ],
+      "RejectionEffects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Chance",
+          "TagValue": "Empty",
+          "MatchKey": "Choice2",
+          "MatchValue": "",
+          "Radius": 100.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_d0n367": {
+      "Position": {
+        "X": 208.5,
+        "Y": 58.5,
+        "Z": 185.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -26.5,
+          "Y": -0.5,
+          "Z": -36.5
+        },
+        "Max": {
+          "X": 26.5,
+          "Y": 0.5,
+          "Z": 36.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.25,
+          "Position": {
+            "X": -1.5,
+            "Y": 9.5,
+            "Z": -36.5
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": false,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "DamageEntity",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Mode": "Flat",
+          "Amount": 10.0
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "Zelda_Link_Falls",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "Zelda_Link_Hurt",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "DamageEntity",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Mode": "Flat",
+          "Amount": 10.0
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_edc8i5": {
+      "Position": {
+        "X": 12.0,
+        "Y": 69.5,
+        "Z": 226.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": 54.0,
+            "Y": 46.5,
+            "Z": -192.0
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": false,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "SetWeather",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Weather": "Zelda_City_Of_Hyrule_Heavy_Rain",
+          "PlayerOnly": false,
+          "ResetWeather": true
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_1xptcn": {
+      "Position": {
+        "X": 115.0,
+        "Y": 100.5,
+        "Z": 190.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -9.0,
+          "Y": -1.5,
+          "Z": -3.5
+        },
+        "Max": {
+          "X": 9.0,
+          "Y": 1.5,
+          "Z": 3.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "SFX_Avatar_Powers_Enable_Local",
+          "Volume": 0.5,
+          "Pitch": 1.100000023841858
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.20000000298023224,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.5,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Message": "Help me..."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 5.0,
+          "SoundEvent": "SFX_Avatar_Powers_Enable_Local",
+          "Volume": 0.5,
+          "Pitch": 1.100000023841858
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 5.199999809265137,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 5.5,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 5.599999904632568,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 5.0,
+          "Message": "Please help me..."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 10.0,
+          "SoundEvent": "SFX_Avatar_Powers_Enable_Local",
+          "Volume": 0.5,
+          "Pitch": 1.100000023841858
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 10.199999809265137,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 10.300000190734863,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 10.399999618530273,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 10.5,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 10.699999809265137,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 10.899999618530273,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 11.0,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 11.100000381469727,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 10.5,
+          "Message": "I am a prisoner in the dungeon of the castle."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 15.0,
+          "SoundEvent": "SFX_Avatar_Powers_Enable_Local",
+          "Volume": 0.5,
+          "Pitch": 1.100000023841858
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 15.199999809265137,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 15.399999618530273,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 15.600000381469727,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 15.800000190734863,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 15.0,
+          "Message": "My name is Zelda."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 20.0,
+          "SoundEvent": "SFX_Avatar_Powers_Enable_Local",
+          "Volume": 1.0,
+          "Pitch": 1.100000023841858
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 20.200000762939453,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 20.399999618530273,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 20.5,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 20.700000762939453,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 20.799999237060547,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 20.899999618530273,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 21.100000381469727,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 21.299999237060547,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 20.0,
+          "Message": "The wizard, Agahnim, has done..."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 25.0,
+          "SoundEvent": "SFX_Avatar_Powers_Enable_Local",
+          "Volume": 0.5,
+          "Pitch": 1.100000023841858
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 25.200000762939453,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 25.399999618530273,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 25.5,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 25.600000381469727,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 25.700000762939453,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 25.799999237060547,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 26.0,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 26.200000762939453,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 26.299999237060547,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 26.5,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 26.700000762939453,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 26.799999237060547,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 26.899999618530273,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 25.0,
+          "Message": "something to the other missing girls. Now only I remain..."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 30.0,
+          "SoundEvent": "SFX_Avatar_Powers_Enable_Local",
+          "Volume": 0.5,
+          "Pitch": 1.100000023841858
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 30.200000762939453,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 30.399999618530273,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 30.5,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 30.700000762939453,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 30.899999618530273,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 31.100000381469727,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 30.0,
+          "Message": "Agahnim has seized control of the castle and is now trying to open the seven wise men's seal. ... ..."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 35.0,
+          "SoundEvent": "SFX_Avatar_Powers_Enable_Local",
+          "Volume": 0.5,
+          "Pitch": 1.100000023841858
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 35.20000076293945,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 35.400001525878906,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 35.599998474121094,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 35.79999923706055,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 35.900001525878906,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 36.0,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 36.20000076293945,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 36.400001525878906,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 36.5,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 36.599998474121094,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 60.0,
+          "Delay": 35.0,
+          "Message": "I am in the dungeon of the castle."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 40.0,
+          "SoundEvent": "SFX_Avatar_Powers_Enable_Local",
+          "Volume": 0.5,
+          "Pitch": 1.100000023841858
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 40.20000076293945,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 40.400001525878906,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 40.599998474121094,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 40.0,
+          "Message": "Please help me..."
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Zelda_Dialogue1": "Empty"
+      }
+    },
+    "tv_vgawqv": {
+      "Position": {
+        "X": 221.0,
+        "Y": 65.0,
+        "Z": 116.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -11.0,
+          "Y": -2.0,
+          "Z": -5.5
+        },
+        "Max": {
+          "X": 11.0,
+          "Y": 2.0,
+          "Z": 5.5
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "ItemCondition",
+          "Event": "TICK",
+          "Item": "Zelda_Big_Key",
+          "Location": "Inventory",
+          "Quantity": 1,
+          "Consume": false
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "SetMusic",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MusicContainer": "Zelda_Rescued",
+          "ClearMusic": false
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "Checkpoint2T": {
+      "Position": {
+        "X": 113.0,
+        "Y": 100.0,
+        "Z": 185.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.0,
+          "Y": -1.0,
+          "Z": -2.0
+        },
+        "Max": {
+          "X": 2.0,
+          "Y": 1.0,
+          "Z": 2.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.05000000074505806,
+          "Position": {
+            "X": 94.0,
+            "Y": -29.5,
+            "Z": -37.5
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": true,
+          "Rotation": {
+            "X": 180.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": false,
+      "KeepLoaded": false,
+      "Tags": {
+        "Checkpoint2": "Empty"
+      }
+    },
+    "tv_jjn89y": {
+      "Position": {
+        "X": 170.0,
+        "Y": 64.0,
+        "Z": 45.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": 0.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 2.0,
+          "Z": 1.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Speak",
+          "TagValue": "Empty",
+          "MatchKey": "LoyalSage",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_urcsf8": {
+      "Position": {
+        "X": 137.5,
+        "Y": 65.5,
+        "Z": 172.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -0.5,
+          "Y": -2.5,
+          "Z": -2.0
+        },
+        "Max": {
+          "X": 0.5,
+          "Y": 2.5,
+          "Z": 2.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_Dungeon_Door"
+          ],
+          "ToBlockType": "Zelda_Dungeon_Door_Closed",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_REMOVED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_Dungeon_Door_Closed"
+          ],
+          "ToBlockType": "Zelda_Dungeon_Door",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "Zelda_Push_Block_Movement",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_REMOVED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "Zelda_Wall_Door_Crumble",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "D02": "Empty"
+      }
+    },
+    "tv_oh83ky": {
+      "Position": {
+        "X": 208.0,
+        "Y": 64.0,
+        "Z": 111.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -23.0,
+          "Y": -1.0,
+          "Z": -10.5
+        },
+        "Max": {
+          "X": 23.0,
+          "Y": 1.0,
+          "Z": 10.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "TriggerNpcMarkers",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MarkerType": "Zelda_Hyrule_Knight_Boss",
+          "MatchTag": "",
+          "Center": "Volume"
+        },
+        {
+          "Type": "ShowEventTitle",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "PrimaryTitle": "Defeat Zelda's Captor",
+          "SecondaryTitle": "Chapter One: Zelda's Rescue",
+          "IsMajor": true,
+          "Icon": "",
+          "Duration": 4.0,
+          "FadeInDuration": 1.5,
+          "FadeOutDuration": 1.5
+        },
+        {
+          "Type": "SetMusic",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MusicContainer": "Zelda_Boss_Battle_Mus",
+          "ClearMusic": false
+        },
+        {
+          "Type": "SetMusic",
+          "Event": "EXIT",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MusicContainer": "Zelda_Dungeon_Music",
+          "ClearMusic": false
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_nn38pk": {
+      "Position": {
+        "X": 109.0,
+        "Y": 105.0,
+        "Z": 158.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": 0.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 2.0,
+          "Z": 1.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Message": "What're you doing up this late, kid?"
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.20000000298023224,
+          "SoundEvent": "SFX_Trork_Exertion",
+          "Volume": 1.0,
+          "Pitch": 1.100000023841858
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 4.0,
+          "Message": "You can stay up when you're grown up!"
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 42.0,
+          "SoundEvent": "SFX_Trork_Exertion",
+          "Volume": 1.0,
+          "Pitch": 1.100000023841858
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 8.0,
+          "Message": "Now go home!"
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 8.199999809265137,
+          "SoundEvent": "SFX_Trork_Exertion",
+          "Volume": 1.0,
+          "Pitch": 1.100000023841858
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 10.0,
+          "Operation": "Remove",
+          "TagKey": "Speak",
+          "TagValue": "Empty",
+          "MatchKey": "GuardDialogue1",
+          "MatchValue": "",
+          "Radius": 10.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "GuardDialogue1": "Empty"
+      }
+    },
+    "tv_r5wr5i": {
+      "Position": {
+        "X": 156.0,
+        "Y": 63.5,
+        "Z": 31.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -0.5,
+          "Z": -4.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 0.5,
+          "Z": 4.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "ItemCondition",
+          "Event": "ENTER",
+          "Item": "Zelda_Open_Token2",
+          "Location": "Inventory",
+          "Quantity": 1,
+          "Consume": true
+        },
+        {
+          "Type": "ItemCondition",
+          "Event": "EXIT",
+          "Item": "Zelda_Open_Token2",
+          "Location": "Inventory",
+          "Quantity": 1,
+          "Consume": true
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_2aslwf": {
+      "Position": {
+        "X": 132.0,
+        "Y": 63.5,
+        "Z": 98.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -46.0,
+          "Y": -1.5,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 46.0,
+          "Y": 1.5,
+          "Z": 1.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "ItemCondition",
+          "Event": "ENTER",
+          "Item": "Zelda_Open_Token",
+          "Location": "Inventory",
+          "Quantity": 1,
+          "Consume": true
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_5sn0q0": {
+      "Position": {
+        "X": 132.0,
+        "Y": 64.5,
+        "Z": 142.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": 66.0,
+            "Y": 0.0,
+            "Z": -49.5
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": true,
+          "Rotation": {
+            "X": 180.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_bs3mtx": {
+      "Position": {
+        "X": 89.5,
+        "Y": 65.0,
+        "Z": 104.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -3.5,
+          "Y": -2.0,
+          "Z": -4.0
+        },
+        "Max": {
+          "X": 3.5,
+          "Y": 2.0,
+          "Z": 4.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "ItemCondition",
+          "Event": "TICK",
+          "Item": "Zelda_Open_Token",
+          "Location": "Inventory",
+          "Quantity": 1,
+          "Consume": false
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "On",
+          "TagValue": "Empty",
+          "MatchKey": "Brazier_3",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_mvwhfh": {
+      "Position": {
+        "X": 222.0,
+        "Y": 65.5,
+        "Z": 106.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -5.0,
+          "Y": -2.5,
+          "Z": -4.5
+        },
+        "Max": {
+          "X": 5.0,
+          "Y": 2.5,
+          "Z": 4.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "OPEN",
+          "TagValue": "Empty",
+          "MatchKey": "THRONE_PASSAGE",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ShowEventTitle",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "PrimaryTitle": "Zelda is safe with Link!",
+          "SecondaryTitle": "Chapter One: Zelda's Rescue",
+          "IsMajor": true,
+          "Icon": "",
+          "Duration": 4.0,
+          "FadeInDuration": 1.5,
+          "FadeOutDuration": 1.5
+        },
+        {
+          "Type": "DisableVolume",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "Princess_Not_Safe",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "EnableVolume",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "Princess_Safe",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 4.0,
+          "Message": "Thank you, Link. I had a feeling you were getting close."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 4.199999809265137,
+          "SoundEvent": "Zelda_HMMM",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 8.0,
+          "Message": "Link, listen carefully. The wizard is magically controlling all the soldiers in the castle."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 8.199999809265137,
+          "SoundEvent": "Zelda_HMMM",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 11.0,
+          "Message": "I fear the worst for my father..."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 11.199999809265137,
+          "SoundEvent": "Zelda_Sigh",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 14.0,
+          "Message": "The wizard is an inhuman fiend with strong magical powers! ... ... ... "
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 14.199999809265137,
+          "SoundEvent": "Zelda_Link_Grunt",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 18.0,
+          "Message": "All right, let's get out of here before the wizard notices. I know a secret path, but first we have to go to the first floor."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 18.200000762939453,
+          "SoundEvent": "Zelda_Sigh",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 20.0,
+          "Message": "Let's go! "
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 20.200000762939453,
+          "SoundEvent": "Zelda_Lets_Go",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 22.0,
+          "Message": "There is a secret passage in the throne room that leads to Sanctuary. I'm sure the old man there will help us."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 22.200000762939453,
+          "SoundEvent": "Zelda_Sigh",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "ShowEventTitle",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 24.0,
+          "PrimaryTitle": "Throne Room Secret Passage",
+          "SecondaryTitle": "New Objective",
+          "IsMajor": true,
+          "Icon": "",
+          "Duration": 4.0,
+          "FadeInDuration": 1.5,
+          "FadeOutDuration": 1.5
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_k7227g": {
+      "Position": {
+        "X": 50.25,
+        "Y": 70.0,
+        "Z": 64.75
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.75,
+          "Y": -3.0,
+          "Z": -1.25
+        },
+        "Max": {
+          "X": 1.75,
+          "Y": 3.0,
+          "Z": 1.25
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": 0.0,
+            "Y": -5.0,
+            "Z": -9.0
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": false,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "AfterPrincess": {
+      "Position": {
+        "X": 198.0,
+        "Y": 64.5,
+        "Z": 89.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": 9.0,
+            "Y": 5.0,
+            "Z": 37.0
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": true,
+          "Rotation": {
+            "X": 180.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": false,
+      "KeepLoaded": false,
+      "Tags": {
+        "Princess_Safe": "Empty"
+      }
+    },
+    "tv_l87am6": {
+      "Position": {
+        "X": 109.0,
+        "Y": 105.0,
+        "Z": 158.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": 0.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 2.0,
+          "Z": 1.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Message": "I'll bet you can't wait until you are old enough to use a sword!"
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.20000000298023224,
+          "SoundEvent": "SFX_Trork_Exertion",
+          "Volume": 1.0,
+          "Pitch": 1.100000023841858
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 1.0,
+          "Operation": "Remove",
+          "TagKey": "Speak",
+          "TagValue": "Empty",
+          "MatchKey": "GuardDialogue3",
+          "MatchValue": "",
+          "Radius": 10.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "GuardDialogue3": "Empty"
+      }
+    },
+    "tv_dfsnyw": {
+      "Position": {
+        "X": 97.0,
+        "Y": 92.5,
+        "Z": 62.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": 20.0,
+            "Y": 16.0,
+            "Z": -9.0
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": false,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "SetWeather",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Weather": "Zelda_City_Of_Hyrule_Heavy_Rain",
+          "PlayerOnly": false,
+          "ResetWeather": true
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_fkvnxg": {
+      "Position": {
+        "X": 115.0,
+        "Y": 108.5,
+        "Z": 116.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -30.0,
+          "Y": -3.5,
+          "Z": -13.0
+        },
+        "Max": {
+          "X": 30.0,
+          "Y": 3.5,
+          "Z": 13.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "SFX_Avatar_Powers_Enable_Local",
+          "Volume": 0.5,
+          "Pitch": 1.100000023841858
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Message": "Help me..."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.20000000298023224,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.4000000059604645,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.5,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 5.0,
+          "Message": "I am in the dungeon of the castle."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 5.0,
+          "SoundEvent": "SFX_Avatar_Powers_Enable_Local",
+          "Volume": 0.5,
+          "Pitch": 1.100000023841858
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 5.199999809265137,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 5.5,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 5.599999904632568,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 5.800000190734863,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 5.900000095367432,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 6.099999904632568,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 10.0,
+          "Message": "I know there is a hidden path from outside of the castle to the garden inside."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 10.0,
+          "SoundEvent": "SFX_Avatar_Powers_Enable_Local",
+          "Volume": 0.5,
+          "Pitch": 1.100000023841858
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 10.199999809265137,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 10.399999618530273,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 10.5,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 10.600000381469727,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 10.800000190734863,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 10.899999618530273,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 11.0,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 11.199999809265137,
+          "SoundEvent": "SFX_Attn_Loud",
+          "Volume": 2.0,
+          "Pitch": 1.2000000476837158
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Zelda_Dialogue1": "Empty"
+      }
+    },
+    "tv_lrtged": {
+      "Position": {
+        "X": 109.0,
+        "Y": 105.0,
+        "Z": 158.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": 0.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 2.0,
+          "Z": 1.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "RandomChanceCondition",
+          "Event": "TAG_ADDED",
+          "Chance": 0.33000001311302185
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Speak",
+          "TagValue": "Empty",
+          "MatchKey": "GuardDialogue3",
+          "MatchValue": "",
+          "Radius": 10.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 1.0,
+          "Operation": "Remove",
+          "TagKey": "Chance",
+          "TagValue": "Empty",
+          "MatchKey": "Choice3",
+          "MatchValue": "",
+          "Radius": 10.0,
+          "Center": "Volume"
+        }
+      ],
+      "RejectionEffects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Chance",
+          "TagValue": "Empty",
+          "MatchKey": "Choice4",
+          "MatchValue": "",
+          "Radius": 10.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 1.0,
+          "Operation": "Remove",
+          "TagKey": "Chance",
+          "TagValue": "Empty",
+          "MatchKey": "Choice3",
+          "MatchValue": "",
+          "Radius": 10.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Choice3": "Empty"
+      }
+    },
+    "tv_k7tlad": {
+      "Position": {
+        "X": 43.5,
+        "Y": 109.0,
+        "Z": 41.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -8.5,
+          "Y": -1.0,
+          "Z": -8.5
+        },
+        "Max": {
+          "X": 8.5,
+          "Y": 1.0,
+          "Z": 8.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Message": "Zelda: I don't think you can enter the castle from over there."
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_rh3dnk": {
+      "Position": {
+        "X": 124.0,
+        "Y": 88.0,
+        "Z": 34.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.0,
+          "Y": -2.0,
+          "Z": -2.0
+        },
+        "Max": {
+          "X": 2.0,
+          "Y": 2.0,
+          "Z": 2.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Message": "Unnh... Link, I didn't want you involved in this... I told you not to leave the house... "
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.20000000298023224,
+          "SoundEvent": "SFX_Klops_Hurt",
+          "Volume": 1.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 4.0,
+          "Message": "Take my sword and shield and listen. You can focus the power in the blade."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 4.199999809265137,
+          "SoundEvent": "SFX_Klops_Death",
+          "Volume": 1.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 8.0,
+          "Message": "...Then release it using the secret technique handed down by our people... "
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 8.199999809265137,
+          "SoundEvent": "SFX_Klops_Alerted",
+          "Volume": 1.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 12.0,
+          "Message": "Link, you can do it!"
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 12.199999809265137,
+          "SoundEvent": "SFX_Klops_Hurt",
+          "Volume": 1.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 14.0,
+          "Message": "Save the Princess..."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 14.199999809265137,
+          "SoundEvent": "SFX_Klops_Hurt",
+          "Volume": 1.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 16.0,
+          "Message": "Zelda is your..."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 16.200000762939453,
+          "SoundEvent": "SFX_Klops_Hurt",
+          "Volume": 1.0,
+          "Pitch": 1.2000000476837158
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 20.0,
+          "Message": "..."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 20.0,
+          "SoundEvent": "SFX_Klops_Death",
+          "Volume": 1.0,
+          "Pitch": 1.2000000476837158
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Uncle Dialogue": "Empty"
+      }
+    },
+    "tv_4kypjg": {
+      "Position": {
+        "X": 164.0,
+        "Y": 64.5,
+        "Z": 36.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -1.5
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 1.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "SetMusic",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MusicContainer": "Zelda_Sanctuary_Music",
+          "ClearMusic": false
+        },
+        {
+          "Type": "SetWeather",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Weather": "Zone1_Sunny_Fireflies",
+          "PlayerOnly": false,
+          "ResetWeather": true
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "Checkpoint3T": {
+      "Position": {
+        "X": 113.0,
+        "Y": 100.0,
+        "Z": 185.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.0,
+          "Y": -1.0,
+          "Z": -2.0
+        },
+        "Max": {
+          "X": 2.0,
+          "Y": 1.0,
+          "Z": 2.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.05000000074505806,
+          "Position": {
+            "X": 57.0,
+            "Y": -35.5,
+            "Z": -78.0
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": true,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": false,
+      "KeepLoaded": false,
+      "Tags": {
+        "Checkpoint3": "Empty"
+      }
+    },
+    "tv_vq6j10": {
+      "Position": {
+        "X": 116.0,
+        "Y": 88.5,
+        "Z": 34.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.0,
+          "Y": -2.5,
+          "Z": -2.0
+        },
+        "Max": {
+          "X": 2.0,
+          "Y": 2.5,
+          "Z": 2.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "GiveItem",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Item": "Zelda_Fighters_Sword",
+          "Quantity": 1,
+          "OverflowBehavior": "DropRemainder"
+        },
+        {
+          "Type": "GiveItem",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Item": "Zelda_Fighters_Shield",
+          "Quantity": 1,
+          "OverflowBehavior": "DropRemainder"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Loot": "Empty"
+      }
+    },
+    "tv_mkfqj5": {
+      "Position": {
+        "X": 132.0,
+        "Y": 64.875,
+        "Z": 98.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -46.0,
+          "Y": -2.125,
+          "Z": -10.0
+        },
+        "Max": {
+          "X": 46.0,
+          "Y": 2.125,
+          "Z": 10.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "TagCondition",
+          "Event": "TICK",
+          "Source": "Self",
+          "TagKey": "Brazier_01",
+          "TagValue": "On",
+          "MatchKey": "",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "TagCondition",
+          "Event": "TICK",
+          "Source": "Self",
+          "TagKey": "Brazier_02",
+          "TagValue": "On",
+          "MatchKey": "",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "TagCondition",
+          "Event": "TICK",
+          "Source": "Self",
+          "TagKey": "Brazier_03",
+          "TagValue": "On",
+          "MatchKey": "",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "TagCondition",
+          "Event": "TICK",
+          "Source": "Self",
+          "TagKey": "Brazier_04",
+          "TagValue": "On",
+          "MatchKey": "",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Open",
+          "TagValue": "Empty",
+          "MatchKey": "SewerDoor",
+          "MatchValue": "",
+          "Radius": 100.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Brazier_02": "Off",
+        "Brazier_03": "Off",
+        "Brazier_04": "Off",
+        "Brazier_01": "Off"
+      }
+    },
+    "tv_clmha3": {
+      "Position": {
+        "X": 141.0,
+        "Y": 107.25,
+        "Z": 45.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -0.75,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 0.75,
+          "Z": 1.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": -10.0,
+            "Y": -17.0,
+            "Z": -5.0
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": false,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "SetWeather",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Weather": "Zelda_City_Of_Hyrule_Morning_Evening",
+          "PlayerOnly": false,
+          "ResetWeather": true
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_m09ru5": {
+      "Position": {
+        "X": 188.0,
+        "Y": 64.5,
+        "Z": 89.75
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -0.25
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 0.25
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 14.0
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": true,
+          "Rotation": {
+            "X": 180.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "Brazier3": {
+      "Position": {
+        "X": 176.0,
+        "Y": 64.0,
+        "Z": 90.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_Brazier_NL_Token"
+          ],
+          "ToBlockType": "Zelda_Brazier_Lit",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_REMOVED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_Brazier_Lit"
+          ],
+          "ToBlockType": "Zelda_Brazier_NL_Token",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_REMOVED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Brazier_01",
+          "TagValue": "Off",
+          "MatchKey": "Brazier_01",
+          "MatchValue": "On",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "SFX_Avatar_Powers_Enable",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Brazier_1": "Empty"
+      }
+    },
+    "Brazier4": {
+      "Position": {
+        "X": 176.0,
+        "Y": 64.0,
+        "Z": 106.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_Brazier_NL_Token"
+          ],
+          "ToBlockType": "Zelda_Brazier_Lit",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_REMOVED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_Brazier_Lit"
+          ],
+          "ToBlockType": "Zelda_Brazier_NL_Token",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "SFX_Avatar_Powers_Enable",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Brazier_2": "Empty"
+      }
+    },
+    "Brazier1": {
+      "Position": {
+        "X": 88.0,
+        "Y": 64.0,
+        "Z": 106.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_Brazier_NL_Token"
+          ],
+          "ToBlockType": "Zelda_Brazier_Lit",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_REMOVED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_Brazier_Lit"
+          ],
+          "ToBlockType": "Zelda_Brazier_NL_Token",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Brazier_03",
+          "TagValue": "On",
+          "MatchKey": "Brazier_03",
+          "MatchValue": "Off",
+          "Radius": 100.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_REMOVED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Brazier_03",
+          "TagValue": "Off",
+          "MatchKey": "Brazier_03",
+          "MatchValue": "On",
+          "Radius": 100.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "SFX_Avatar_Powers_Enable",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Brazier_3": "Empty"
+      }
+    },
+    "Brazier2": {
+      "Position": {
+        "X": 88.0,
+        "Y": 63.0,
+        "Z": 90.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": 0.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 2.0,
+          "Z": 1.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_Brazier_NL_Token"
+          ],
+          "ToBlockType": "Zelda_Brazier_Lit",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_REMOVED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_Brazier_Lit"
+          ],
+          "ToBlockType": "Zelda_Brazier_NL_Token",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Brazier_04",
+          "TagValue": "On",
+          "MatchKey": "Brazier_04",
+          "MatchValue": "Off",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_REMOVED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Brazier_04",
+          "TagValue": "Off",
+          "MatchKey": "Brazier_04",
+          "MatchValue": "On",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "SFX_Avatar_Powers_Enable",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Brazier_4": "Empty"
+      }
+    },
+    "tv_ta33zb": {
+      "Position": {
+        "X": 116.0,
+        "Y": 109.5,
+        "Z": 185.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": 0.0,
+            "Y": -10.0,
+            "Z": 8.0
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": false,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "SetWeather",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Weather": "Zelda_City_Of_Hyrule",
+          "PlayerOnly": false,
+          "ResetWeather": true
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_le4tsz": {
+      "Position": {
+        "X": 164.0,
+        "Y": 65.5,
+        "Z": 35.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.0,
+          "Y": -2.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 2.0,
+          "Y": 2.5,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_Passage_Door_Closed"
+          ],
+          "ToBlockType": "Zelda_Passage_Door",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_REMOVED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_Passage_Door"
+          ],
+          "ToBlockType": "Zelda_Passage_Door_Closed",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "Zelda_Wall_Door_Crumble",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_REMOVED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "Zelda_Push_Block_Movement",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "FinalDoor": "Empty"
+      }
+    },
+    "tv_8nbx5r": {
+      "Position": {
+        "X": 109.0,
+        "Y": 105.0,
+        "Z": 158.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": 0.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 2.0,
+          "Z": 1.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Message": "You look strong for a kid. How much can you lift?"
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.20000000298023224,
+          "SoundEvent": "SFX_Trork_Exertion",
+          "Volume": 1.0,
+          "Pitch": 1.100000023841858
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 1.0,
+          "Operation": "Remove",
+          "TagKey": "Speak",
+          "TagValue": "Empty",
+          "MatchKey": "GuardDialogue2",
+          "MatchValue": "",
+          "Radius": 10.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "GuardDialogue2": "Empty"
+      }
+    },
+    "tv_wfqgj8": {
+      "Position": {
+        "X": 50.0,
+        "Y": 68.0,
+        "Z": 89.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -3.0,
+          "Y": 0.0,
+          "Z": -3.0
+        },
+        "Max": {
+          "X": 3.0,
+          "Y": 6.0,
+          "Z": 3.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "TagCondition",
+          "Event": "ENTER",
+          "Source": "Self",
+          "TagKey": "ItsOut",
+          "TagValue": "",
+          "MatchKey": "",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "EXIT",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Remove",
+          "TagKey": "ItsOut",
+          "TagValue": "Empty",
+          "MatchKey": "Secret",
+          "MatchValue": "",
+          "Radius": 1.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Message": "That ornamental shelf should open. Do you have a light? It's pitch dark inside and you can't see without one."
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 4.0,
+          "Message": "If you're ready, Let's go! Push the shelf to the side."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 4.199999809265137,
+          "SoundEvent": "Zelda_Lets_Go",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Secret": "Empty",
+        "ItsOut": "Empty"
+      }
+    },
+    "tv_kg2i9o": {
+      "Position": {
+        "X": 50.0,
+        "Y": 64.5,
+        "Z": 124.75
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -0.25
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 0.25
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": 157.0,
+            "Y": 5.0,
+            "Z": 3.25
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": true,
+          "Rotation": {
+            "X": 180.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "SetMusic",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MusicContainer": "Zelda_Dungeon_Music",
+          "ClearMusic": false
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_agq9f1": {
+      "Position": {
+        "X": 88.0,
+        "Y": 69.5,
+        "Z": 226.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": 30.0,
+            "Y": 46.5,
+            "Z": -193.5
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": false,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "SetWeather",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Weather": "Zelda_City_Of_Hyrule_Heavy_Rain",
+          "PlayerOnly": false,
+          "ResetWeather": true
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_4ka6yl": {
+      "Position": {
+        "X": 92.0,
+        "Y": 109.0,
+        "Z": 118.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -6.0,
+          "Y": -1.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 6.0,
+          "Y": 1.0,
+          "Z": 1.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Message": "Look for a way into the Castle"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_cww30j": {
+      "Position": {
+        "X": 113.5,
+        "Y": 86.5,
+        "Z": 34.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -0.5,
+          "Y": -0.5,
+          "Z": -2.0
+        },
+        "Max": {
+          "X": 0.5,
+          "Y": 0.5,
+          "Z": 2.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "ItemCondition",
+          "Event": "ENTER",
+          "Item": "Zelda_Open_Token",
+          "Location": "Inventory",
+          "Quantity": 1,
+          "Consume": true
+        },
+        {
+          "Type": "ItemCondition",
+          "Event": "EXIT",
+          "Item": "Zelda_Open_Token",
+          "Location": "Inventory",
+          "Quantity": 1,
+          "Consume": true
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_p7b79j": {
+      "Position": {
+        "X": 142.5,
+        "Y": 106.0,
+        "Z": 202.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.5,
+          "Y": -1.0,
+          "Z": -4.0
+        },
+        "Max": {
+          "X": 2.5,
+          "Y": 1.0,
+          "Z": 4.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "RandomChanceCondition",
+          "Event": "ENTER",
+          "Chance": 0.20000000298023224
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Speak",
+          "TagValue": "Empty",
+          "MatchKey": "GuardDialogue1",
+          "MatchValue": "",
+          "Radius": 100.0,
+          "Center": "Volume"
+        }
+      ],
+      "RejectionEffects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Chance",
+          "TagValue": "Empty",
+          "MatchKey": "Choice2",
+          "MatchValue": "",
+          "Radius": 100.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_6peluw": {
+      "Position": {
+        "X": 207.0,
+        "Y": 69.5,
+        "Z": 126.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": -157.0,
+            "Y": -5.0,
+            "Z": 1.25
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": true,
+          "Rotation": {
+            "X": 180.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_mao4sd": {
+      "Position": {
+        "X": 180.0,
+        "Y": 64.5,
+        "Z": 4.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ShowEventTitle",
+          "Event": "EXIT",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "PrimaryTitle": "Sanctuary Passage",
+          "SecondaryTitle": "Chapter One: Zelda's Rescue",
+          "IsMajor": true,
+          "Icon": "",
+          "Duration": 4.0,
+          "FadeInDuration": 1.5,
+          "FadeOutDuration": 1.5
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_x6xz60": {
+      "Position": {
+        "X": 163.0,
+        "Y": 68.0,
+        "Z": 61.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -4.0,
+          "Y": -4.0,
+          "Z": -22.5
+        },
+        "Max": {
+          "X": 4.0,
+          "Y": 4.0,
+          "Z": 22.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "DisableVolume",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "Checkpoint1",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "DisableVolume",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "Checkpoint2",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "DisableVolume",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "Checkpoint3",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "DisableVolume",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "Princess_Safe",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "EnableVolume",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "Hyrule_Header",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "EnableVolume",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "Princess_Not_Safe",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "SetMusic",
+          "Event": "EXIT",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MusicContainer": "Zelda_Overworld_Mus",
+          "ClearMusic": true
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Speak",
+          "TagValue": "Empty",
+          "MatchKey": "LoyalSage",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_oai5iq": {
+      "Position": {
+        "X": 162.0,
+        "Y": 63.5,
+        "Z": 30.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -4.0,
+          "Y": -0.5,
+          "Z": -3.0
+        },
+        "Max": {
+          "X": 4.0,
+          "Y": 0.5,
+          "Z": 3.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "TriggerNpcMarkers",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MarkerType": "Zelda_Rat_Trigger",
+          "MatchTag": "",
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Spawner": "Empty"
+      }
+    },
+    "tv_3ye7tq": {
+      "Position": {
+        "X": 118.0,
+        "Y": 116.0,
+        "Z": 31.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.0,
+          "Y": -2.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 2.0,
+          "Y": 2.0,
+          "Z": 1.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": -30.0,
+            "Y": -46.5,
+            "Z": 192.5
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": false,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "SetWeather",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Weather": "Zelda_City_Of_Hyrule_Morning_Evening",
+          "PlayerOnly": false,
+          "ResetWeather": true
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_0kwgl3": {
+      "Position": {
+        "X": 190.0,
+        "Y": 64.5,
+        "Z": 71.75
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -0.25
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 0.25
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": -20.0,
+            "Y": 0.0,
+            "Z": 87.0
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": false,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_mw9jtg": {
+      "Position": {
+        "X": 50.0,
+        "Y": 64.5,
+        "Z": 59.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -0.25
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 0.25
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": 0.0,
+            "Y": 4.5,
+            "Z": 10.0
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": false,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_6ouako": {
+      "Position": {
+        "X": 171.5625,
+        "Y": 68.125,
+        "Z": 204.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -0.5625,
+          "Y": -5.125,
+          "Z": -20.5
+        },
+        "Max": {
+          "X": 0.5625,
+          "Y": 5.125,
+          "Z": 20.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Remove",
+          "TagKey": "CLOSE",
+          "TagValue": "Empty",
+          "MatchKey": "D01",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Remove",
+          "TagKey": "Spawn",
+          "TagValue": "Empty",
+          "MatchKey": "Spawner",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Remove",
+          "TagKey": "Spawn",
+          "TagValue": "Empty",
+          "MatchKey": "Spawner2",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Remove",
+          "TagKey": "CLOSE",
+          "TagValue": "Empty",
+          "MatchKey": "D02",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Remove",
+          "TagKey": "Open",
+          "TagValue": "Empty",
+          "MatchKey": "FinalDoor",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "EnableVolume",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "D01START",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "EnableVolume",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "D02START",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_ecxzx0": {
+      "Position": {
+        "X": 146.0,
+        "Y": 64.0,
+        "Z": 176.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "TriggerNpcMarkers",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MarkerType": "Zelda_Hyrule_Knight_Green_Token",
+          "MatchTag": "",
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Spawner2": "Empty"
+      }
+    },
+    "tv_rjn5u4": {
+      "Position": {
+        "X": 109.0,
+        "Y": 106.0,
+        "Z": 158.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "RandomChanceCondition",
+          "Event": "TAG_ADDED",
+          "Chance": 0.25
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Speak",
+          "TagValue": "Empty",
+          "MatchKey": "GuardDialogue2",
+          "MatchValue": "",
+          "Radius": 10.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 1.0,
+          "Operation": "Remove",
+          "TagKey": "Chance",
+          "TagValue": "Empty",
+          "MatchKey": "Choice2",
+          "MatchValue": "",
+          "Radius": 10.0,
+          "Center": "Volume"
+        }
+      ],
+      "RejectionEffects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Chance",
+          "TagValue": "Empty",
+          "MatchKey": "Choice3",
+          "MatchValue": "",
+          "Radius": 10.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 1.0,
+          "Operation": "Remove",
+          "TagKey": "Chance",
+          "TagValue": "Empty",
+          "MatchKey": "Choice2",
+          "MatchValue": "",
+          "Radius": 10.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Choice2": "Empty"
+      }
+    },
+    "tv_jhr37o": {
+      "Position": {
+        "X": 66.0,
+        "Y": 116.0,
+        "Z": 31.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.0,
+          "Y": -2.0,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 2.0,
+          "Y": 2.0,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": -54.0,
+            "Y": -46.5,
+            "Z": 192.0
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": false,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "SetWeather",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Weather": "Zelda_City_Of_Hyrule_Morning_Evening",
+          "PlayerOnly": false,
+          "ResetWeather": true
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_zc43h2": {
+      "Position": {
+        "X": 164.0,
+        "Y": 64.0,
+        "Z": 24.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Message": "Sanctuary is just beyond that door. Pull the switch over there."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "Zelda_HMMM",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_ii15dt": {
+      "Position": {
+        "X": 154.0,
+        "Y": 114.5,
+        "Z": 135.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -9.0,
+          "Y": -9.5,
+          "Z": -82.0
+        },
+        "Max": {
+          "X": 9.0,
+          "Y": 9.5,
+          "Z": 82.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "Zelda_Failed",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Message": "You cannot access this area"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_qrrm2o": {
+      "Position": {
+        "X": 109.0,
+        "Y": 105.0,
+        "Z": 158.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": 0.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 2.0,
+          "Z": 1.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "RandomChanceCondition",
+          "Event": "ENTER",
+          "Chance": 0.20000000298023224
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Speak",
+          "TagValue": "Empty",
+          "MatchKey": "GuardDialogue1",
+          "MatchValue": "",
+          "Radius": 100.0,
+          "Center": "Volume"
+        }
+      ],
+      "RejectionEffects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Chance",
+          "TagValue": "Empty",
+          "MatchKey": "Choice2",
+          "MatchValue": "",
+          "Radius": 100.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_oz3vki": {
+      "Position": {
+        "X": 146.0,
+        "Y": 63.5,
+        "Z": 172.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -8.0,
+          "Y": -0.5,
+          "Z": -7.0
+        },
+        "Max": {
+          "X": 8.0,
+          "Y": 0.5,
+          "Z": 7.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "ItemCondition",
+          "Event": "TICK",
+          "Item": "Zelda_Open_Token",
+          "Location": "Inventory",
+          "Quantity": 3,
+          "Consume": false
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Remove",
+          "TagKey": "CLOSE",
+          "TagValue": "Empty",
+          "MatchKey": "D02",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "DisableVolume",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "D02START",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_efhxly": {
+      "Position": {
+        "X": 212.0,
+        "Y": 64.5,
+        "Z": 71.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": -140.0,
+            "Y": 0.0,
+            "Z": -63.0
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": true,
+          "Rotation": {
+            "X": 180.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_bp6l7u": {
+      "Position": {
+        "X": 174.5,
+        "Y": 64.0,
+        "Z": 104.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -3.5,
+          "Y": -1.0,
+          "Z": -3.5
+        },
+        "Max": {
+          "X": 3.5,
+          "Y": 1.0,
+          "Z": 3.5
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "ItemCondition",
+          "Event": "TICK",
+          "Item": "Zelda_Open_Token",
+          "Location": "Inventory",
+          "Quantity": 1,
+          "Consume": false
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "On",
+          "TagValue": "Empty",
+          "MatchKey": "Brazier_2",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Brazier_02",
+          "TagValue": "On",
+          "MatchKey": "Brazier_02",
+          "MatchValue": "Off",
+          "Radius": 50.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "Header1": {
+      "Position": {
+        "X": 116.0,
+        "Y": 108.0,
+        "Z": 189.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.0,
+          "Y": 0.0,
+          "Z": -2.0
+        },
+        "Max": {
+          "X": 2.0,
+          "Y": 4.0,
+          "Z": 2.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ShowEventTitle",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "PrimaryTitle": "Chapter One: Zelda's Rescue",
+          "SecondaryTitle": "RetroPlusAssetPack Presents",
+          "IsMajor": true,
+          "Icon": "",
+          "Duration": 4.0,
+          "FadeInDuration": 1.5,
+          "FadeOutDuration": 1.5
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Hyrule_Header": "Empty"
+      }
+    },
+    "Header2": {
+      "Position": {
+        "X": 131.0,
+        "Y": 88.0,
+        "Z": 40.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -4.0,
+          "Y": -3.0,
+          "Z": -3.0
+        },
+        "Max": {
+          "X": 4.0,
+          "Y": 3.0,
+          "Z": 3.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ShowEventTitle",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "PrimaryTitle": "Passage to the Courtyard",
+          "SecondaryTitle": "Chapter One: Zelda's Rescue",
+          "IsMajor": true,
+          "Icon": "",
+          "Duration": 4.0,
+          "FadeInDuration": 1.5,
+          "FadeOutDuration": 1.5
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Hyrule_Header": "Empty"
+      }
+    },
+    "Header3": {
+      "Position": {
+        "X": 53.0,
+        "Y": 63.0,
+        "Z": 220.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -3.0,
+          "Y": 0.0,
+          "Z": -3.0
+        },
+        "Max": {
+          "X": 3.0,
+          "Y": 6.0,
+          "Z": 3.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ShowEventTitle",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "PrimaryTitle": "Hyrule Castle",
+          "SecondaryTitle": "Chapter One: Zelda's Rescue",
+          "IsMajor": true,
+          "Icon": "",
+          "Duration": 4.0,
+          "FadeInDuration": 1.5,
+          "FadeOutDuration": 1.5
+        },
+        {
+          "Type": "DisableVolume",
+          "Event": "EXIT",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "Hyrule_Header",
+          "MatchValue": "",
+          "Radius": 0.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Hyrule_Header": "Empty"
+      }
+    },
+    "tv_2g6vdd": {
+      "Position": {
+        "X": 131.0,
+        "Y": 87.0,
+        "Z": 34.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -4.0,
+          "Y": -1.0,
+          "Z": -2.5
+        },
+        "Max": {
+          "X": 4.0,
+          "Y": 1.0,
+          "Z": 2.5
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "ItemCondition",
+          "Event": "ENTER",
+          "Item": "Zelda_Fighters_Sword",
+          "Location": "Inventory",
+          "Quantity": 1,
+          "Consume": false
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "SKIP",
+          "TagValue": "Empty",
+          "MatchKey": "Uncle",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Remove",
+          "TagKey": "GIVE",
+          "TagValue": "Empty",
+          "MatchKey": "Loot",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "DisableVolume",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "UncleDialogue",
+          "MatchValue": "",
+          "Radius": 10.0,
+          "Center": "Volume"
+        }
+      ],
+      "RejectionEffects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Remove",
+          "TagKey": "SKIP",
+          "TagValue": "Empty",
+          "MatchKey": "Uncle",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "EnableVolume",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "UncleDialogue",
+          "MatchValue": "",
+          "Radius": 10.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "Header4": {
+      "Position": {
+        "X": 50.0,
+        "Y": 63.0,
+        "Z": 113.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -3.0,
+          "Y": 0.0,
+          "Z": -3.0
+        },
+        "Max": {
+          "X": 3.0,
+          "Y": 6.0,
+          "Z": 3.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ShowEventTitle",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "PrimaryTitle": "Hyrule Castle Throne Room",
+          "SecondaryTitle": "Chapter One: Zelda's Rescue",
+          "IsMajor": true,
+          "Icon": "",
+          "Duration": 4.0,
+          "FadeInDuration": 1.5,
+          "FadeOutDuration": 1.5
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Hyrule_Header": "Empty"
+      }
+    },
+    "Header5": {
+      "Position": {
+        "X": 112.5,
+        "Y": 110.0,
+        "Z": 71.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -9.5,
+          "Y": -2.0,
+          "Z": -24.0
+        },
+        "Max": {
+          "X": 9.5,
+          "Y": 2.0,
+          "Z": 24.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ShowEventTitle",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "PrimaryTitle": "Hyrule Castle Gardens",
+          "SecondaryTitle": "Chapter One: Zelda's Rescue",
+          "IsMajor": true,
+          "Icon": "",
+          "Duration": 4.0,
+          "FadeInDuration": 1.5,
+          "FadeOutDuration": 1.5
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Hyrule_Header": "Empty"
+      }
+    },
+    "tv_c65wt6": {
+      "Position": {
+        "X": 113.0,
+        "Y": 65.5,
+        "Z": 87.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.0,
+          "Y": -2.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 2.0,
+          "Y": 2.5,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_Dungeon_Door_Closed"
+          ],
+          "ToBlockType": "Zelda_Dungeon_Door",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_REMOVED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_Dungeon_Door"
+          ],
+          "ToBlockType": "Zelda_Dungeon_Door_Closed",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "Zelda_Push_Block_Movement",
+          "Volume": 4.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "Zelda_Locked_Door_Opening",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_REMOVED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "Zelda_Push_Block_Movement",
+          "Volume": 4.0,
+          "Pitch": 1.0
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "SewerDoor": "Empty",
+        "Open": "Empty"
+      }
+    },
+    "tv_2q5qja": {
+      "Position": {
+        "X": 109.0,
+        "Y": 105.0,
+        "Z": 158.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": 0.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 2.0,
+          "Z": 1.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Message": "You can often find valuables in chests."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "SFX_Trork_Exertion",
+          "Volume": 1.0,
+          "Pitch": 1.100000023841858
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 1.0,
+          "Operation": "Remove",
+          "TagKey": "Speak",
+          "TagValue": "Empty",
+          "MatchKey": "GuardDialogue4",
+          "MatchValue": "",
+          "Radius": 10.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "GuardDialogue4": "Empty"
+      }
+    },
+    "tv_dydt0d": {
+      "Position": {
+        "X": 170.0,
+        "Y": 65.5,
+        "Z": 108.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.0,
+          "Y": -2.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 2.0,
+          "Y": 2.5,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_Dungeon_Door_Closed"
+          ],
+          "ToBlockType": "Zelda_Dungeon_Door",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_REMOVED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_Dungeon_Door"
+          ],
+          "ToBlockType": "Zelda_Dungeon_Door_Closed",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "Zelda_Push_Block_Movement",
+          "Volume": 4.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_REMOVED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "Zelda_Push_Block_Movement",
+          "Volume": 4.0,
+          "Pitch": 1.0
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "SewerDoor": "Empty",
+        "Open": "Empty"
+      }
+    },
+    "tv_9h4hz6": {
+      "Position": {
+        "X": 48.5,
+        "Y": 106.0,
+        "Z": 216.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -3.5,
+          "Y": -1.0,
+          "Z": -3.5
+        },
+        "Max": {
+          "X": 3.5,
+          "Y": 1.0,
+          "Z": 3.5
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "RandomChanceCondition",
+          "Event": "ENTER",
+          "Chance": 0.20000000298023224
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Speak",
+          "TagValue": "Empty",
+          "MatchKey": "GuardDialogue1",
+          "MatchValue": "",
+          "Radius": 100.0,
+          "Center": "Volume"
+        }
+      ],
+      "RejectionEffects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Chance",
+          "TagValue": "Empty",
+          "MatchKey": "Choice2",
+          "MatchValue": "",
+          "Radius": 100.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_7h8k7r": {
+      "Position": {
+        "X": 109.0,
+        "Y": 105.0,
+        "Z": 158.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": 0.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 2.0,
+          "Z": 1.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "RandomChanceCondition",
+          "Event": "TAG_ADDED",
+          "Chance": 0.5
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Speak",
+          "TagValue": "Empty",
+          "MatchKey": "GuardDialogue4",
+          "MatchValue": "",
+          "Radius": 10.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Remove",
+          "TagKey": "Chance",
+          "TagValue": "Empty",
+          "MatchKey": "Choice4",
+          "MatchValue": "",
+          "Radius": 10.0,
+          "Center": "Volume"
+        }
+      ],
+      "RejectionEffects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Speak",
+          "TagValue": "Empty",
+          "MatchKey": "GuardDialogue5",
+          "MatchValue": "",
+          "Radius": 10.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 1.0,
+          "Operation": "Remove",
+          "TagKey": "Chance",
+          "TagValue": "Empty",
+          "MatchKey": "Choice4",
+          "MatchValue": "",
+          "Radius": 10.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Choice4": "Empty"
+      }
+    },
+    "tv_9av5c7": {
+      "Position": {
+        "X": 175.5,
+        "Y": 65.0,
+        "Z": 31.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.5,
+          "Y": -2.0,
+          "Z": -4.0
+        },
+        "Max": {
+          "X": 2.5,
+          "Y": 2.0,
+          "Z": 4.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "ItemCondition",
+          "Event": "TICK",
+          "Item": "Zelda_Open_Token",
+          "Location": "Inventory",
+          "Quantity": 1,
+          "Consume": false
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Remove",
+          "TagKey": "Open",
+          "TagValue": "Empty",
+          "MatchKey": "FinalDoor",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Spawn",
+          "TagValue": "Empty",
+          "MatchKey": "Spawner",
+          "MatchValue": "",
+          "Radius": 20.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "Spawn": {
+      "Position": {
+        "X": 113.0,
+        "Y": 100.0,
+        "Z": 185.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.0,
+          "Y": -1.0,
+          "Z": -2.0
+        },
+        "Max": {
+          "X": 2.0,
+          "Y": 1.0,
+          "Z": 2.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "EntityEffect",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Effect": "Link_Body_Swap",
+          "Mode": "Apply",
+          "Duration": -1.0
+        },
+        {
+          "Type": "SetGameMode",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "GameMode": "Adventure"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Activate": "Empty",
+        "World_Spawn1": "Empty"
+      }
+    },
+    "tv_0n68ye": {
+      "Position": {
+        "X": 118.5,
+        "Y": 86.375,
+        "Z": 34.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -0.5,
+          "Y": -0.625,
+          "Z": -2.0
+        },
+        "Max": {
+          "X": 0.5,
+          "Y": 0.625,
+          "Z": 2.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "ItemCondition",
+          "Event": "ENTER",
+          "Item": "Zelda_Open_Token",
+          "Location": "Inventory",
+          "Quantity": 1,
+          "Consume": true
+        },
+        {
+          "Type": "ItemCondition",
+          "Event": "EXIT",
+          "Item": "Zelda_Open_Token",
+          "Location": "Inventory",
+          "Quantity": 1,
+          "Consume": true
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Remove",
+          "TagKey": "GIVE",
+          "TagValue": "Empty",
+          "MatchKey": "Loot",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_fsvokg": {
+      "Position": {
+        "X": 127.0,
+        "Y": 63.5,
+        "Z": 174.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -8.0,
+          "Y": -0.5,
+          "Z": -5.0
+        },
+        "Max": {
+          "X": 8.0,
+          "Y": 0.5,
+          "Z": 5.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "ItemCondition",
+          "Event": "TICK",
+          "Item": "Zelda_Open_Token",
+          "Location": "Inventory",
+          "Quantity": 2,
+          "Consume": false
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "DisableVolume",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "D01START",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Remove",
+          "TagKey": "CLOSE",
+          "TagValue": "Empty",
+          "MatchKey": "D01",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_vtk571": {
+      "Position": {
+        "X": 136.5,
+        "Y": 65.0,
+        "Z": 172.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -0.5,
+          "Y": -3.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 0.5,
+          "Y": 3.0,
+          "Z": 1.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "ItemCondition",
+          "Event": "ENTER",
+          "Item": "Zelda_Open_Token",
+          "Location": "Inventory",
+          "Quantity": 2,
+          "Consume": true
+        },
+        {
+          "Type": "ItemCondition",
+          "Event": "ENTER",
+          "Item": "Zelda_Open_Token",
+          "Location": "Inventory",
+          "Quantity": 1,
+          "Consume": true
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_j6xz7f": {
+      "Position": {
+        "X": 129.0,
+        "Y": 64.5,
+        "Z": 62.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 0.5
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "ItemCondition",
+          "Event": "ENTER",
+          "Item": "Zelda_Dungeon_Small_Key",
+          "Location": "Inventory",
+          "Quantity": 2,
+          "Consume": true
+        },
+        {
+          "Type": "ItemCondition",
+          "Event": "EXIT",
+          "Item": "Zelda_Dungeon_Small_Key",
+          "Location": "Inventory",
+          "Quantity": 1,
+          "Consume": true
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_lejoul": {
+      "Position": {
+        "X": 152.0,
+        "Y": 64.0,
+        "Z": 173.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "TriggerNpcMarkers",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MarkerType": "Zelda_Hyrule_Knight_Green_Token",
+          "MatchTag": "",
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Spawner2": "Empty"
+      }
+    },
+    "tv_w4h67s": {
+      "Position": {
+        "X": 152.5,
+        "Y": 65.0,
+        "Z": 31.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.5,
+          "Y": -2.0,
+          "Z": -4.0
+        },
+        "Max": {
+          "X": 2.5,
+          "Y": 2.0,
+          "Z": 4.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "ItemCondition",
+          "Event": "TICK",
+          "Item": "Zelda_Open_Token2",
+          "Location": "Inventory",
+          "Quantity": 1,
+          "Consume": false
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Open",
+          "TagValue": "Empty",
+          "MatchKey": "FinalDoor",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Remove",
+          "TagKey": "Spawn",
+          "TagValue": "Empty",
+          "MatchKey": "Spawner",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_sfjj91": {
+      "Position": {
+        "X": 53.0,
+        "Y": 69.5,
+        "Z": 173.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": -3.0,
+            "Y": -5.0,
+            "Z": -59.0
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": false,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_ar36rc": {
+      "Position": {
+        "X": 53.0,
+        "Y": 64.5,
+        "Z": 223.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": 39.0,
+            "Y": 46.0,
+            "Z": -162.0
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": false,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "SetMusic",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MusicContainer": "Zelda_Song_Falling_Rain",
+          "ClearMusic": true
+        },
+        {
+          "Type": "SetWeather",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Weather": "Zelda_City_Of_Hyrule_Heavy_Rain",
+          "PlayerOnly": false,
+          "ResetWeather": true
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_pvyzf8": {
+      "Position": {
+        "X": 127.0,
+        "Y": 66.5,
+        "Z": 173.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -7.0,
+          "Y": -3.5,
+          "Z": -3.0
+        },
+        "Max": {
+          "X": 7.0,
+          "Y": 3.5,
+          "Z": 3.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "TriggerNpcMarkers",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MarkerType": "Zelda_Hyrule_Knight_Green_Token",
+          "MatchTag": "",
+          "Center": "Volume"
+        },
+        {
+          "Type": "RunRootInteraction",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "RootInteraction": "Zelda_Checkpoint_SpawnSet",
+          "InteractionType": "Use"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Spawner": "Empty"
+      }
+    },
+    "tv_83vyzy": {
+      "Position": {
+        "X": 89.5,
+        "Y": 65.0,
+        "Z": 92.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -3.5,
+          "Y": -2.0,
+          "Z": -4.0
+        },
+        "Max": {
+          "X": 3.5,
+          "Y": 2.0,
+          "Z": 4.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "ItemCondition",
+          "Event": "TICK",
+          "Item": "Zelda_Open_Token",
+          "Location": "Inventory",
+          "Quantity": 1,
+          "Consume": false
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "On",
+          "TagValue": "Empty",
+          "MatchKey": "Brazier_4",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_cas9b3": {
+      "Position": {
+        "X": 115.0,
+        "Y": 100.5,
+        "Z": 195.75
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.0,
+          "Y": -1.5,
+          "Z": -0.75
+        },
+        "Max": {
+          "X": 2.0,
+          "Y": 1.5,
+          "Z": 0.75
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": 0.0,
+            "Y": 8.0,
+            "Z": -8.0
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": false,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "SetWeather",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Weather": "Zelda_City_Of_Hyrule_Heavy_Rain",
+          "PlayerOnly": false,
+          "ResetWeather": true
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_jshzfe": {
+      "Position": {
+        "X": 115.0,
+        "Y": 100.0,
+        "Z": 191.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -9.0,
+          "Y": -1.0,
+          "Z": -4.0
+        },
+        "Max": {
+          "X": 9.0,
+          "Y": 1.0,
+          "Z": 4.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "PlayVfx",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "ParticleSystem": "Magic_Sparks_GS",
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "AtEntity": false,
+          "Scale": 1.0,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Duration": 10.0
+        },
+        {
+          "Type": "PlayVfx",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "ParticleSystem": "Magic_Sparks_GS",
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "AtEntity": false,
+          "Scale": 2.0,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          },
+          "Duration": 10.0
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Remove",
+          "TagKey": "OPEN",
+          "TagValue": "Empty",
+          "MatchKey": "THRONE_PASSAGE",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "DisableVolume",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "Princess_Safe",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "EnableVolume",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "Princess_Not_Safe",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "SetMusic",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MusicContainer": "Zelda_Song_Falling_Rain",
+          "ClearMusic": false
+        },
+        {
+          "Type": "ShowEventTitle",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "PrimaryTitle": "A Link to the Past",
+          "SecondaryTitle": "The Legend of Zelda",
+          "IsMajor": true,
+          "Icon": "",
+          "Duration": 4.0,
+          "FadeInDuration": 1.5,
+          "FadeOutDuration": 1.5
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_clnm0u": {
+      "Position": {
+        "X": 140.5,
+        "Y": 109.0,
+        "Z": 46.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.5,
+          "Y": -1.0,
+          "Z": -4.0
+        },
+        "Max": {
+          "X": 2.5,
+          "Y": 1.0,
+          "Z": 4.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Message": "Link: Hmmm, Thats a suspicious looking bush."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "BLOCK_BROKEN",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "Zelda_Locked_Door_Opening",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_bxkej9": {
+      "Position": {
+        "X": 25.0,
+        "Y": 114.5,
+        "Z": 124.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -10.0,
+          "Y": -9.5,
+          "Z": -93.0
+        },
+        "Max": {
+          "X": 10.0,
+          "Y": 9.5,
+          "Z": 93.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "Zelda_Failed",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Message": "You cannot access this area"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_1mtdeg": {
+      "Position": {
+        "X": 116.0,
+        "Y": 88.0,
+        "Z": 34.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.0,
+          "Y": -2.0,
+          "Z": -2.0
+        },
+        "Max": {
+          "X": 2.0,
+          "Y": 2.0,
+          "Z": 2.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "ItemCondition",
+          "Event": "TICK",
+          "Item": "Zelda_Open_Token",
+          "Location": "Inventory",
+          "Quantity": 1,
+          "Consume": false
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "SKIP",
+          "TagValue": "Empty",
+          "MatchKey": "Uncle",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "GIVE",
+          "TagValue": "Empty",
+          "MatchKey": "Loot",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_qzwi5a": {
+      "Position": {
+        "X": 109.0,
+        "Y": 105.0,
+        "Z": 158.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": 0.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 2.0,
+          "Z": 1.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Message": "Us soldiers have been around, kid."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.20000000298023224,
+          "SoundEvent": "SFX_Trork_Exertion",
+          "Volume": 1.0,
+          "Pitch": 1.100000023841858
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 4.0,
+          "Message": "You can learn a lot from us."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 4.199999809265137,
+          "SoundEvent": "SFX_Trork_Exertion",
+          "Volume": 1.0,
+          "Pitch": 1.100000023841858
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 8.0,
+          "Message": "But you already know that!"
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 8.199999809265137,
+          "SoundEvent": "SFX_Trork_Exertion",
+          "Volume": 1.0,
+          "Pitch": 1.100000023841858
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 10.0,
+          "Operation": "Remove",
+          "TagKey": "Speak",
+          "TagValue": "Empty",
+          "MatchKey": "GuardDialogue5",
+          "MatchValue": "",
+          "Radius": 10.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "GuardDialogue5": "Empty"
+      }
+    },
+    "tv_wql73z": {
+      "Position": {
+        "X": 139.5,
+        "Y": 64.5,
+        "Z": 172.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -0.5,
+          "Y": -1.5,
+          "Z": -6.5
+        },
+        "Max": {
+          "X": 0.5,
+          "Y": 1.5,
+          "Z": 6.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "CLOSE",
+          "TagValue": "Empty",
+          "MatchKey": "D02",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Spawn",
+          "TagValue": "Empty",
+          "MatchKey": "Spawner2",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "D02START": "Empty"
+      }
+    },
+    "tv_qyvfxr": {
+      "Position": {
+        "X": 35.5,
+        "Y": 110.0,
+        "Z": 63.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -3.5,
+          "Y": -2.0,
+          "Z": -9.0
+        },
+        "Max": {
+          "X": 3.5,
+          "Y": 2.0,
+          "Z": 9.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Message": "Hey kid! What are you doing out here? There's a big storm coming in, you should get home."
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_6ic22m": {
+      "Position": {
+        "X": 50.0,
+        "Y": 72.0,
+        "Z": 67.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -3.0,
+          "Y": -3.0,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 3.0,
+          "Y": 3.0,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_ThroneRoom_Door_Static"
+          ],
+          "ToBlockType": "Zelda_ThroneRoom_Door",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_REMOVED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_ThroneRoom_Door"
+          ],
+          "ToBlockType": "Zelda_ThroneRoom_Door_Static",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "ItsOut",
+          "TagValue": "Empty",
+          "MatchKey": "Secret",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_REMOVED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Remove",
+          "TagKey": "ItsOut",
+          "TagValue": "Empty",
+          "MatchKey": "Secret",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "THRONE_PASSAGE": "Empty",
+        "OPEN": "Empty"
+      }
+    },
+    "tv_hcf3uc": {
+      "Position": {
+        "X": 149.0,
+        "Y": 64.0,
+        "Z": 168.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "TriggerNpcMarkers",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MarkerType": "Zelda_Hyrule_Knight_Green_Token",
+          "MatchTag": "",
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Spawner2": "Empty"
+      }
+    },
+    "tv_52mi8f": {
+      "Position": {
+        "X": 170.0,
+        "Y": 65.0,
+        "Z": 113.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -3.0,
+          "Y": -2.0,
+          "Z": -1.0
+        },
+        "Max": {
+          "X": 3.0,
+          "Y": 2.0,
+          "Z": 1.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Brazier_01",
+          "TagValue": "Off",
+          "MatchKey": "Brazier_01",
+          "MatchValue": "On",
+          "Radius": 100.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Remove",
+          "TagKey": "On",
+          "TagValue": "Empty",
+          "MatchKey": "Brazier_1",
+          "MatchValue": "",
+          "Radius": 100.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Remove",
+          "TagKey": "On",
+          "TagValue": "Empty",
+          "MatchKey": "Brazier_2",
+          "MatchValue": "",
+          "Radius": 100.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Remove",
+          "TagKey": "On",
+          "TagValue": "Empty",
+          "MatchKey": "Brazier_3",
+          "MatchValue": "",
+          "Radius": 100.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Remove",
+          "TagKey": "On",
+          "TagValue": "Empty",
+          "MatchKey": "Brazier_4",
+          "MatchValue": "",
+          "Radius": 100.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Brazier_02",
+          "TagValue": "Off",
+          "MatchKey": "Brazier_02",
+          "MatchValue": "On",
+          "Radius": 100.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Brazier_03",
+          "TagValue": "Off",
+          "MatchKey": "Brazier_03",
+          "MatchValue": "On",
+          "Radius": 100.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Brazier_04",
+          "TagValue": "Off",
+          "MatchKey": "Brazier_04",
+          "MatchValue": "On",
+          "Radius": 100.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Open",
+          "TagValue": "Empty",
+          "MatchKey": "SewerDoor",
+          "MatchValue": "",
+          "Radius": 100.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "EnableVolume",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "Door_Trigger",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Message": "After passing through these sewers, we will be very close to Sanctuary!"
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.20000000298023224,
+          "SoundEvent": "Zelda_HMMM",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 3.0,
+          "Message": "Let's be careful!"
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 3.200000047683716,
+          "SoundEvent": "Zelda_Link_Grunt",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "Checkpoint1": {
+      "Position": {
+        "X": 92.0,
+        "Y": 111.0,
+        "Z": 57.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.0,
+          "Y": -2.0,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 2.0,
+          "Y": 2.0,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": -39.0,
+            "Y": -47.0,
+            "Z": 164.0
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": false,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Activate",
+          "TagValue": "Empty",
+          "MatchKey": "World_Spawn1",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "EnableVolume",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "Checkpoint1",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "SetWeather",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Weather": "Zelda_City_Of_Hyrule_Morning_Evening",
+          "PlayerOnly": false,
+          "ResetWeather": true
+        },
+        {
+          "Type": "SetMusic",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MusicContainer": "Zelda_Hyrule_Castle_Mus",
+          "ClearMusic": false
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "Checkpoint2": {
+      "Position": {
+        "X": 207.0,
+        "Y": 70.5,
+        "Z": 147.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -3.0,
+          "Y": -2.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 3.0,
+          "Y": 2.5,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "SetMusic",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MusicContainer": "Zelda_Dungeon_Music",
+          "ClearMusic": false
+        },
+        {
+          "Type": "ShowEventTitle",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "PrimaryTitle": "Castle Dungeon",
+          "SecondaryTitle": "Chapter One: Zelda's Rescue",
+          "IsMajor": true,
+          "Icon": "",
+          "Duration": 4.0,
+          "FadeInDuration": 1.5,
+          "FadeOutDuration": 1.5
+        },
+        {
+          "Type": "EnableVolume",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "Checkpoint2",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "DisableVolume",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "Checkpoint1",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_xjzr2a": {
+      "Position": {
+        "X": 174.5,
+        "Y": 64.0,
+        "Z": 91.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -3.5,
+          "Y": -1.0,
+          "Z": -3.5
+        },
+        "Max": {
+          "X": 3.5,
+          "Y": 1.0,
+          "Z": 3.5
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "ItemCondition",
+          "Event": "TICK",
+          "Item": "Zelda_Open_Token",
+          "Location": "Inventory",
+          "Quantity": 1,
+          "Consume": false
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "On",
+          "TagValue": "Empty",
+          "MatchKey": "Brazier_1",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TICK",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Brazier_01",
+          "TagValue": "On",
+          "MatchKey": "Brazier_01",
+          "MatchValue": "Off",
+          "Radius": 50.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "Checkpoint3": {
+      "Position": {
+        "X": 170.0,
+        "Y": 64.5,
+        "Z": 106.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.0,
+          "Y": -1.5,
+          "Z": -1.5
+        },
+        "Max": {
+          "X": 2.0,
+          "Y": 1.5,
+          "Z": 1.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Remove",
+          "TagKey": "Open",
+          "TagValue": "Empty",
+          "MatchKey": "SewerDoor",
+          "MatchValue": "",
+          "Radius": 100.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "Zelda_Push_Block_Movement",
+          "Volume": 4.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "DisableVolume",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "Checkpoint2",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "EnableVolume",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "Checkpoint3",
+          "MatchValue": "",
+          "Radius": 250.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "ShowEventTitle",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "PrimaryTitle": "Sewer Passage",
+          "SecondaryTitle": "Chapter One: Zelda's Rescue",
+          "IsMajor": true,
+          "Icon": "",
+          "Duration": 4.0,
+          "FadeInDuration": 1.5,
+          "FadeOutDuration": 1.5
+        },
+        {
+          "Type": "DisableVolume",
+          "Event": "EXIT",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "MatchKey": "Hyrule_Header",
+          "MatchValue": "",
+          "Radius": 0.0,
+          "Center": "Volume"
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 2.0,
+          "Message": "Oh no! We are trapped. There must be a way out."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 2.200000047683716,
+          "SoundEvent": "Zelda_Sigh",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Door_Trigger": "Empty",
+        "Hyrule_Header": "Empty"
+      }
+    },
+    "tv_64fdiu": {
+      "Position": {
+        "X": 72.0,
+        "Y": 64.5,
+        "Z": 6.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": 140.0,
+            "Y": 0.0,
+            "Z": 67.0
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": true,
+          "Rotation": {
+            "X": 180.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_bfrt23": {
+      "Position": {
+        "X": 129.0,
+        "Y": 64.5,
+        "Z": 9.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": 51.0,
+            "Y": 0.0,
+            "Z": -4.0
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": true,
+          "Rotation": {
+            "X": 180.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_lh7tz2": {
+      "Position": {
+        "X": 120.5,
+        "Y": 106.0,
+        "Z": 212.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.5,
+          "Y": -1.0,
+          "Z": -2.5
+        },
+        "Max": {
+          "X": 2.5,
+          "Y": 1.0,
+          "Z": 2.5
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "RandomChanceCondition",
+          "Event": "ENTER",
+          "Chance": 0.20000000298023224
+        }
+      ],
+      "Effects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Speak",
+          "TagValue": "Empty",
+          "MatchKey": "GuardDialogue1",
+          "MatchValue": "",
+          "Radius": 100.0,
+          "Center": "Volume"
+        }
+      ],
+      "RejectionEffects": [
+        {
+          "Type": "ModifyTags",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Operation": "Set",
+          "TagKey": "Chance",
+          "TagValue": "Empty",
+          "MatchKey": "Choice2",
+          "MatchValue": "",
+          "Radius": 100.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_5576ir": {
+      "Position": {
+        "X": 127.0,
+        "Y": 65.5,
+        "Z": 179.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.0,
+          "Y": -2.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 2.0,
+          "Y": 2.5,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_Dungeon_Door"
+          ],
+          "ToBlockType": "Zelda_Dungeon_Door_Closed",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "ReplaceBlockType",
+          "Event": "TAG_REMOVED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "FromBlockTypes": [
+            "Zelda_Dungeon_Door_Closed"
+          ],
+          "ToBlockType": "Zelda_Dungeon_Door",
+          "Bounds": "Shape",
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0,
+          "Offset": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "SoundEvent": "Zelda_Push_Block_Movement",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "D01": "Empty"
+      }
+    },
+    "tv_vujoal": {
+      "Position": {
+        "X": 173.0,
+        "Y": 64.0,
+        "Z": 40.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.0,
+          "Z": -1.5
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.0,
+          "Z": 1.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.20000000298023224,
+          "Message": "Loyal Sage: Princess Zelda, you are safe! Is this your doing, Link? "
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 0.4000000059604645,
+          "SoundEvent": "SFX_NPC_Voice",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 4.199999809265137,
+          "Message": "Zelda: Yes, it was Link who helped me escape from the dungeon! When I was captive the wizard said, \"Once I have finished with you, the final one, the seal of the wise men will open.\""
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 4.400000095367432,
+          "SoundEvent": "Zelda_Sigh",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 6.0,
+          "SoundEvent": "Zelda_Link_Grunt",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 8.199999809265137,
+          "Message": "Zelda: Link, you must not let the land of Hyrule fall into the wizard's clutches."
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 12.199999809265137,
+          "Message": "Zelda: If he releases the seal of the seven wise men, evil power will overwhelm this land."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 12.399999618530273,
+          "SoundEvent": "Zelda_Sigh",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 16.200000762939453,
+          "Message": "Zelda: Before that happens..."
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 18.200000762939453,
+          "Message": "Zelda: before it's too late... destroy the wizard before he destroys all of Hyrule!"
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 22.200000762939453,
+          "Message": "You can do it!"
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 22.299999237060547,
+          "SoundEvent": "Zelda_Lets_Go",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 26.200000762939453,
+          "Message": "Loyal Sage: I sense that a mighty evil force guides the wizard's actions and augments his magical power."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 26.399999618530273,
+          "SoundEvent": "SFX_NPC_Voice",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 30.200000762939453,
+          "Message": "Loyal Sage: The only weapon potent enough to defeat the wizard is the legendary Master Sword."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 30.399999618530273,
+          "SoundEvent": "SFX_NPC_Voice",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 34.20000076293945,
+          "Message": "Loyal Sage: It is said that the village elder is a descendant of one of the seven wise men. Maybe he can tell you more..."
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 34.400001525878906,
+          "SoundEvent": "Zelda_Link_Grunt",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 38.20000076293945,
+          "Message": "Loyal Sage: I will mark his house on your map. But watch your every move! I am certain that the castle soldiers will be looking for you now! ...   ...   ..."
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 42.20000076293945,
+          "Message": "Loyal Sage: I will hide Princess Zelda here. Do not worry! Seek the elder!"
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 42.400001525878906,
+          "SoundEvent": "SFX_NPC_Voice",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 46.20000076293945,
+          "Message": "Loyal Sage: Meet the elder of the village and get the Master Sword."
+        },
+        {
+          "Type": "SendMessage",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 50.20000076293945,
+          "Message": "ZELDA: Link, be careful out there! I know you can save Hyrule!"
+        },
+        {
+          "Type": "PlaySound",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 50.400001525878906,
+          "SoundEvent": "Zelda_Lets_Go",
+          "Volume": 1.0,
+          "Pitch": 1.0
+        },
+        {
+          "Type": "ModifyTags",
+          "Event": "TAG_ADDED",
+          "Interval": 0.0,
+          "Delay": 51.0,
+          "Operation": "Remove",
+          "TagKey": "Speak",
+          "TagValue": "Empty",
+          "MatchKey": "LoyalSage",
+          "MatchValue": "",
+          "Radius": 50.0,
+          "Center": "Volume"
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "LoyalSage": "Empty"
+      }
+    },
+    "tv_uqwgwz": {
+      "Position": {
+        "X": 188.0,
+        "Y": 64.5,
+        "Z": 101.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": -8.0
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": true,
+          "Rotation": {
+            "X": 180.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_1jtwil": {
+      "Position": {
+        "X": 172.0,
+        "Y": 63.5,
+        "Z": 31.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -0.5,
+          "Z": -4.0
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 0.5,
+          "Z": 4.0
+        }
+      },
+      "Conditions": [
+        {
+          "Type": "ItemCondition",
+          "Event": "ENTER",
+          "Item": "Zelda_Open_Token",
+          "Location": "Inventory",
+          "Quantity": 1,
+          "Consume": true
+        },
+        {
+          "Type": "ItemCondition",
+          "Event": "EXIT",
+          "Item": "Zelda_Open_Token",
+          "Location": "InHand",
+          "Quantity": 1,
+          "Consume": true
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "tv_5a791k": {
+      "Position": {
+        "X": 170.0,
+        "Y": 64.5,
+        "Z": 160.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": 20.0,
+            "Y": 0.0,
+            "Z": -87.0
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": false,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false
+    },
+    "BeforePrincess": {
+      "Position": {
+        "X": 198.0,
+        "Y": 64.5,
+        "Z": 89.5
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -1.0,
+          "Y": -1.5,
+          "Z": -0.5
+        },
+        "Max": {
+          "X": 1.0,
+          "Y": 1.5,
+          "Z": 0.5
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.0,
+          "Position": {
+            "X": -66.0,
+            "Y": 0.0,
+            "Z": 55.5
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": true,
+          "Rotation": {
+            "X": 180.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": true,
+      "KeepLoaded": false,
+      "Tags": {
+        "Princess_Not_Safe": "Empty"
+      }
+    },
+    "Checkpoint1T": {
+      "Position": {
+        "X": 113.0,
+        "Y": 100.0,
+        "Z": 185.0
+      },
+      "Shape": {
+        "Type": "Box",
+        "Min": {
+          "X": -2.0,
+          "Y": -1.0,
+          "Z": -2.0
+        },
+        "Max": {
+          "X": 2.0,
+          "Y": 1.0,
+          "Z": 2.0
+        }
+      },
+      "Effects": [
+        {
+          "Type": "Teleport",
+          "Event": "ENTER",
+          "Interval": 0.0,
+          "Delay": 0.05000000074505806,
+          "Position": {
+            "X": -21.0,
+            "Y": 11.0,
+            "Z": -127.5
+          },
+          "World": "",
+          "ResetVelocity": true,
+          "RelativeToEntity": false,
+          "RelativeToVolume": true,
+          "UseRotation": true,
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0
+          }
+        }
+      ],
+      "TargetTypes": [
+        "Player"
+      ],
+      "Enabled": false,
+      "KeepLoaded": false,
+      "Tags": {
+        "Checkpoint1": "Empty"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "Type": "Variant",
+  "Reference": "Template_Temple",
+  "Modify": {
+    "Appearance": "Zelda_Sahasrahlas_Grandson",
+    "GreetAnimation": "Wave",
+    "MotionStatic": true
+  },
+  "Parameters": {
+    "NameTranslationKey": {
+      "Value": "server.npcRoles.Zelda_Priest.name",
+      "Description": "Translation key for NPC name display"
+    }
+  }
+}

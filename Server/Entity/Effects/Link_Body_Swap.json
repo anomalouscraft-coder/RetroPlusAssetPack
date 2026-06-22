@@ -1,0 +1,7 @@
+{
+  "ModelChange": "Zelda_Link",
+  "Infinite": true,
+  "RemovalBehavior": "Infinite",
+  "ValueType": "Percent",
+  "OverlapBehavior": "Ignore"
+}

@@ -1,0 +1,33 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Rupee_Green.name"
+  },
+  "Variant": true,
+  "Parent": "Zelda_Rupee_Green",
+  "Icon": "Icons/ItemsGenerated/Rupee_Pumpkin.png",
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Plant_Crop_Pumpkin_Item",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Zelda_Rupee_Green",
+        "Quantity": 8
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "LinksWorkbench",
+        "Categories": [
+          "Link_Rupees"
+        ]
+      }
+    ],
+    "OutputQuantity": 8
+  },
+  "ItemLevel": 10
+}

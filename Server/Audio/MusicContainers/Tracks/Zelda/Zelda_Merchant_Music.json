@@ -1,0 +1,8 @@
+{
+  "Type": "SingleTrack",
+  "Track": "Music/Zelda/Zelda_Shop_Music.ogg",
+  "Volume": -15,
+  "NameTranslationKey": "server.music.Zelda_Merchant_Music.name",
+  "LoopCount": 0,
+  "TransitionType": "Immediate"
+}

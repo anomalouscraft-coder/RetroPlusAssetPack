@@ -1,0 +1,97 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Rupee_Green.name",
+    "Description": "server.items.Zelda_Rupee.description"
+  },
+  "ItemLevel": 1,
+  "MaxStack": 500,
+  "Icon": "Icons/ItemsGenerated/Zelda_Rupee_Green.png",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Misc"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Rock_Stone",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Artifacts"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Group": "Stone",
+    "Flags": {},
+    "BlockParticleSetId": "Crystal",
+    "ParticleColor": "#0d7c00",
+    "BlockSoundSetId": "Crystal",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Misc/Zelda_Rupee_Green_Texture.png"
+      }
+    ],
+    "CustomModel": "Items/Misc/Zelda_Rupee.blockymodel",
+    "CustomModelScale": 0.3,
+    "Looping": true,
+    "Support": {
+      "Down": [
+        {
+          "FaceType": "Full"
+        }
+      ]
+    },
+    "VariantRotation": "None",
+    "RandomRotation": "YawStep1",
+    "Gathering": {
+      "Harvest": {
+        "ItemId": "Zelda_Rupee_Green"
+      }
+    },
+    "HitboxType": "Zelda_Rupee",
+    "CustomModelAnimation": "Items/Misc/Zelda_Rupee_Animation.blockyanim"
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Rock"
+    },
+    {
+      "Id": "Rock_Stone"
+    }
+  ],
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Items_Gems",
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      0,
+      -82
+    ]
+  },
+  "UsePlayerAnimations": true,
+  "SubCategory": "Rupees"
+}

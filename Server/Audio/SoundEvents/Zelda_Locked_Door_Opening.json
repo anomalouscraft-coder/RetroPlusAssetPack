@@ -1,0 +1,35 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Movement/Roll/Slide_04.ogg"
+      ]
+    },
+    {
+      "Files": [
+        "Sounds/Movement/Roll/Slide_03.ogg"
+      ],
+      "StartDelay": 0.2
+    },
+    {
+      "Files": [
+        "Sounds/Movement/Roll/Slide_02.ogg"
+      ],
+      "StartDelay": 0.4
+    },
+    {
+      "Files": [
+        "Sounds/Movement/Roll/Slide_01.ogg"
+      ],
+      "StartDelay": 0.6
+    },
+    {
+      "Files": [
+        "Sounds/LTTP_Secret.ogg"
+      ],
+      "Volume": -20
+    }
+  ],
+  "Pitch": -2.208,
+  "Parent": "SFX_Attn_Moderate"
+}

@@ -1,0 +1,94 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Clouds.name"
+  },
+  "ItemLevel": 25,
+  "MaxStack": 100,
+  "Icon": "Icons/ItemsGenerated/Zelda_Mountain_Clouds.png",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Nature"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "Recipe": {
+    "Input": [
+      {
+        "Quantity": 3,
+        "ItemId": "Zelda_Rupee_Green"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Nature"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "Group": "Stone",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks"
+      }
+    },
+    "BlockParticleSetId": "Leaves",
+    "ParticleColor": "#026705",
+    "BlockSoundSetId": "Stone",
+    "DrawType": "Model",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Nature/Clouds/Clouds.png"
+      }
+    ],
+    "CustomModel": "Items/Nature/Clouds/clouds.blockymodel",
+    "PlacementSettings": {
+      "AllowRotationKey": true,
+      "RotationMode": "Default",
+      "BlockPreviewVisibility": "AlwaysVisible"
+    },
+    "VariantRotation": "NESW",
+    "CustomModelScale": 4,
+    "HitboxType": "Zelda_Mountain_Clouds",
+    "Light": {
+      "Color": "#507"
+    }
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Rock"
+    },
+    {
+      "Id": "Rock_Stone"
+    }
+  ],
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "SubCategory": "Misc",
+  "IconProperties": {
+    "Scale": 0.2,
+    "Rotation": [
+      24,
+      54,
+      16
+    ],
+    "Translation": [
+      -1,
+      -4
+    ]
+  },
+  "Scale": 0.1
+}

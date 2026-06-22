@@ -1,0 +1,7 @@
+{
+  "Type": "SingleTrack",
+  "Track": "Music/Zelda/Death_Mountain.ogg",
+  "Volume": 4,
+  "NameTranslationKey": "server.music.Zelda_Death_Mountain.name",
+  "LoopCount": 0
+}

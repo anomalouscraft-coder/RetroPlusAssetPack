@@ -1,0 +1,32 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Rupee_Green.name"
+  },
+  "Variant": true,
+  "Parent": "Zelda_Rupee_Green",
+  "ItemLevel": 3,
+  "Icon": "Icons/ItemsGenerated/Rupee_Life_Essence.png",
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Ingredient_Life_Essence",
+        "Quantity": 2
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Zelda_Rupee_Green",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "LinksWorkbench",
+        "Categories": [
+          "Link_Rupees"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Rupee_Green.name"
+  },
+  "Variant": true,
+  "Parent": "Zelda_Rupee_Green",
+  "ItemLevel": 3,
+  "Icon": "Icons/ItemsGenerated/Rupee_Wheat.png",
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Plant_Crop_Wheat_Item",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Zelda_Rupee_Green",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "LinksWorkbench",
+        "Categories": [
+          "Link_Rupees"
+        ]
+      }
+    ],
+    "OutputQuantity": 1
+  }
+}

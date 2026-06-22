@@ -1,0 +1,56 @@
+{
+  "UserMarkers": [
+    {
+      "Id": "user_shared_91c6a0da-0083-4af2-a550-d57b0a15c297",
+      "X": -21.0,
+      "Z": -153.0,
+      "Name": "Shop",
+      "Icon": "UserE.png",
+      "ColorTint": "#1880ff",
+      "CreatedByUuid": {
+        "$binary": "Q++IffSURz+effNt2sPhKQ==",
+        "$type": "04"
+      },
+      "CreatedByName": "AnomalousCraft"
+    },
+    {
+      "Id": "user_shared_71468082-3d91-4166-bf05-eeff05427261",
+      "X": 8.0,
+      "Z": -240.0,
+      "Name": "Village Elder",
+      "Icon": "UserA.png",
+      "ColorTint": "#ece133",
+      "CreatedByUuid": {
+        "$binary": "Q++IffSURz+effNt2sPhKQ==",
+        "$type": "04"
+      },
+      "CreatedByName": "AnomalousCraft"
+    },
+    {
+      "Id": "user_shared_afa37855-dc85-41ec-b4e9-b6331c81de45",
+      "X": 33.0,
+      "Z": -94.0,
+      "Name": "Guessing Game",
+      "Icon": "UserE.png",
+      "ColorTint": "#ff1399",
+      "CreatedByUuid": {
+        "$binary": "Q++IffSURz+effNt2sPhKQ==",
+        "$type": "04"
+      },
+      "CreatedByName": "AnomalousCraft"
+    },
+    {
+      "Id": "user_shared_a65df491-32e5-4a3c-97ce-fcac81bd4392",
+      "X": 179.0,
+      "Z": -221.0,
+      "Name": "Zelda: ALTTP Ch.01",
+      "Icon": "UserD.png",
+      "ColorTint": "#ff1399",
+      "CreatedByUuid": {
+        "$binary": "Q++IffSURz+effNt2sPhKQ==",
+        "$type": "04"
+      },
+      "CreatedByName": "AnomalousCraft"
+    }
+  ]
+}

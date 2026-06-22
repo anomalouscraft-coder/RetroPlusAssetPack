@@ -1,0 +1,15 @@
+{
+  "Model": "NPC_Spawn_Marker",
+  "NPCs": [
+    {
+      "Name": "Zelda_Hyrule_Knight_Green_Token",
+      "Weight": 100,
+      "SpawnAfterGameTime": "P1D",
+      "RealtimeRespawnTime": 0
+    }
+  ],
+  "ExclusionRadius": 1,
+  "MaxDropHeight": 4,
+  "DeactivationDistance": 100,
+  "ManualTrigger": true
+}

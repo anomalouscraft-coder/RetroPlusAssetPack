@@ -1,0 +1,93 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Stairs_DryDirt.name"
+  },
+  "ItemLevel": 27,
+  "MaxStack": 100,
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Stairs"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "CustomModel": "Items/Stairs/Dungeon_Stairs.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Stairs/DryDirt_Stairs.png",
+        "Weight": 30
+      }
+    ],
+    "Group": "Roof",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks"
+      }
+    },
+    "VariantRotation": "NESW",
+    "BlockParticleSetId": "Stone",
+    "Supporting": {
+      "Down": [
+        {}
+      ],
+      "North": [
+        {}
+      ]
+    },
+    "ParticleColor": "#916834",
+    "BlockSoundSetId": "Stone",
+    "HitboxType": "Zelda_Dungeon_Stairs_GoldStone",
+    "CustomModelScale": 2,
+    "Light": {
+      "Color": "#544"
+    }
+  },
+  "IconProperties": {
+    "Scale": 0.25,
+    "Rotation": [
+      16,
+      19,
+      0
+    ],
+    "Translation": [
+      14,
+      -45
+    ]
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_Stairs_DryDirt.png",
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ],
+    "SubType": [
+      "Roof"
+    ]
+  },
+  "Scale": 0.2,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "SubCategory": "Dungeon",
+  "Recipe": {
+    "Input": [
+      {
+        "Quantity": 1,
+        "ItemId": "Zelda_Rupee_Red"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Stairs"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  }
+}

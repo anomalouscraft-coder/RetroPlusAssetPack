@@ -1,0 +1,4342 @@
+{
+  "nodes": [
+    {
+      "id": "1",
+      "name": "bone",
+      "position": {"x": 0, "y": 28, "z": 0},
+      "orientation": {"x": 0, "y": 0.70711, "z": 0, "w": 0.70711},
+      "shape": {
+        "type": "none",
+        "offset": {"x": 0, "y": 0, "z": 0},
+        "stretch": {"x": 1, "y": 1, "z": 1},
+        "settings": {
+          "isPiece": false
+        },
+        "textureLayout": {},
+        "unwrapMode": "custom",
+        "visible": true,
+        "doubleSided": false,
+        "shadingMode": "flat"
+      },
+      "children": [
+        {
+          "id": "2",
+          "name": "Band_Middle",
+          "position": {"x": 0, "y": 8, "z": 0},
+          "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+          "shape": {
+            "type": "none",
+            "offset": {"x": 0, "y": 0, "z": 0},
+            "stretch": {"x": 1, "y": 1, "z": 1},
+            "settings": {
+              "isPiece": false
+            },
+            "textureLayout": {},
+            "unwrapMode": "custom",
+            "visible": true,
+            "doubleSided": false,
+            "shadingMode": "flat"
+          },
+          "children": [
+            {
+              "id": "3",
+              "name": "Left",
+              "position": {"x": -4, "y": 0, "z": 15},
+              "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "quad",
+                "offset": {"x": -4, "y": 4, "z": 0},
+                "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                "settings": {
+                  "isPiece": false,
+                  "size": {"x": 8, "y": 8},
+                  "normal": "+Z"
+                },
+                "textureLayout": {
+                  "front": {
+                    "offset": {"x": 19, "y": 137},
+                    "mirror": {"x": false, "y": false},
+                    "angle": 0
+                  }
+                },
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": true,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "4",
+                  "name": "Left--C1",
+                  "position": {"x": -4, "y": -4, "z": 0},
+                  "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 0, "y": 4, "z": 0},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 6, "y": 6},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 14, "y": 137},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "5",
+          "name": "Band_Middle2",
+          "position": {"x": 0, "y": 66, "z": -27},
+          "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+          "shape": {
+            "type": "none",
+            "offset": {"x": 0, "y": 0, "z": 0},
+            "stretch": {"x": 1, "y": 1, "z": 1},
+            "settings": {
+              "isPiece": false
+            },
+            "textureLayout": {},
+            "unwrapMode": "custom",
+            "visible": true,
+            "doubleSided": false,
+            "shadingMode": "flat"
+          },
+          "children": [
+            {
+              "id": "6",
+              "name": "Right10",
+              "position": {"x": 4, "y": 0, "z": 15},
+              "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "7",
+                  "name": "Left--C1",
+                  "position": {"x": 0, "y": -2, "z": 0},
+                  "orientation": {"x": -0.00873, "y": 0, "z": 0, "w": 0.99996},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 4, "y": 4.4, "z": 0.2},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 9},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 35, "y": 63},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "8",
+                  "name": "Right--C2",
+                  "position": {"x": 8, "y": 0, "z": 0},
+                  "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 1.5, "y": 2.4, "z": 0.2},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 5, "y": 9},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 43, "y": 63},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "9",
+              "name": "CenterSplit10",
+              "position": {"x": 0, "y": 0, "z": 15},
+              "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "10",
+                  "name": "Left--C1",
+                  "position": {"x": 0, "y": 0, "z": 0},
+                  "orientation": {"x": -0.00873, "y": 0, "z": 0, "w": 0.99996},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -2, "y": 2.9, "z": 0.2},
+                    "stretch": {"x": 1.1875, "y": 1.05, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 8},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 27, "y": 65},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "11",
+                  "name": "Right--C2",
+                  "position": {"x": 4, "y": 0, "z": 0},
+                  "orientation": {"x": -0.00873, "y": 0, "z": 0, "w": 0.99996},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -2, "y": 2.9, "z": 0.2},
+                    "stretch": {"x": 1.1875, "y": 1.05, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 8},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 31, "y": 65},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "12",
+              "name": "Left10",
+              "position": {"x": -4, "y": 0, "z": 15},
+              "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "13",
+                  "name": "Right--C1",
+                  "position": {"x": 0, "y": 0, "z": 0},
+                  "orientation": {"x": -0.00873, "y": 0, "z": 0, "w": 0.99996},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -4, "y": 2.4, "z": 0.2},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 9},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 19, "y": 63},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "14",
+                  "name": "Left--C2",
+                  "position": {"x": -8, "y": 0, "z": 0},
+                  "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 0, "y": 2.4, "z": 0.2},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 6, "y": 9},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 14, "y": 63},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "15",
+          "name": "Band_Middle3",
+          "position": {"x": 0, "y": 72, "z": -12},
+          "orientation": {"x": -0.02181, "y": 0, "z": 0, "w": 0.99976},
+          "shape": {
+            "type": "none",
+            "offset": {"x": 0, "y": 0, "z": 0},
+            "stretch": {"x": 1, "y": 1, "z": 1},
+            "settings": {
+              "isPiece": false
+            },
+            "textureLayout": {},
+            "unwrapMode": "custom",
+            "visible": true,
+            "doubleSided": false,
+            "shadingMode": "flat"
+          },
+          "children": [
+            {
+              "id": "16",
+              "name": "Right11",
+              "position": {"x": 4, "y": -6, "z": 0},
+              "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "17",
+                  "name": "Left--C1",
+                  "position": {"x": 0, "y": 6, "z": 0},
+                  "orientation": {"x": -0.02618, "y": 0.00872, "z": 0.00023, "w": 0.99962},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 4, "y": 4.9, "z": 0.2},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 8},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 35, "y": 55},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "18",
+                  "name": "Right--C2",
+                  "position": {"x": 8, "y": 0, "z": 0},
+                  "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 1.5, "y": 10.4, "z": 0.2},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 5, "y": 9},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 43, "y": 54},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "19",
+              "name": "CenterSplit11",
+              "position": {"x": 0, "y": 0, "z": 0},
+              "orientation": {"x": -0.0349, "y": 0, "z": 0, "w": 0.99939},
+              "shape": {
+                "type": "quad",
+                "offset": {"x": -2, "y": 4.9, "z": 0.2},
+                "stretch": {"x": 1.2, "y": 1.2, "z": 1.1375},
+                "settings": {
+                  "isPiece": false,
+                  "size": {"x": 4, "y": 8},
+                  "normal": "+Z"
+                },
+                "textureLayout": {
+                  "front": {
+                    "offset": {"x": 27, "y": 56},
+                    "mirror": {"x": false, "y": false},
+                    "angle": 0
+                  }
+                },
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": true,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "20",
+                  "name": "Right--C1",
+                  "position": {"x": 6, "y": -10.9, "z": -0.2},
+                  "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -2, "y": 10.9, "z": 0.2},
+                    "stretch": {"x": 1.2, "y": 1.2, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 8},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 31, "y": 56},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "21",
+              "name": "Left11",
+              "position": {"x": -4, "y": -6, "z": 0},
+              "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "22",
+                  "name": "Right--C1",
+                  "position": {"x": 0, "y": 6, "z": 0},
+                  "orientation": {"x": -0.02618, "y": -0.00872, "z": -0.00023, "w": 0.99962},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -4, "y": 4.9, "z": 0.2},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 8},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 19, "y": 55},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "23",
+                  "name": "Left--C2",
+                  "position": {"x": -8, "y": 0, "z": 0},
+                  "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 0, "y": 10.4, "z": 0.2},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 6, "y": 9},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 14, "y": 54},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "24",
+          "name": "Band_Middle4",
+          "position": {"x": 0, "y": 72, "z": -12},
+          "orientation": {"x": -0.02181, "y": 0, "z": 0, "w": 0.99976},
+          "shape": {
+            "type": "none",
+            "offset": {"x": 0, "y": 0, "z": 0},
+            "stretch": {"x": 1, "y": 1, "z": 1},
+            "settings": {
+              "isPiece": false
+            },
+            "textureLayout": {},
+            "unwrapMode": "custom",
+            "visible": true,
+            "doubleSided": false,
+            "shadingMode": "flat"
+          },
+          "children": [
+            {
+              "id": "25",
+              "name": "Right12",
+              "position": {"x": 4, "y": -6, "z": 0},
+              "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "26",
+                  "name": "Left--C1",
+                  "position": {"x": 0.27382, "y": 14.92787, "z": -0.13671},
+                  "orientation": {"x": -0.1132, "y": 0.00867, "z": 0.00099, "w": 0.99353},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 3.9, "y": 7, "z": -0.1},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 14},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 35, "y": 41},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "27",
+                  "name": "Right--C2",
+                  "position": {"x": 8, "y": 0, "z": 0},
+                  "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 1.5, "y": 16.4, "z": 0.2},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 5, "y": 3},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 43, "y": 51},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "28",
+              "name": "CenterSplit12",
+              "position": {"x": 0, "y": 8.8, "z": -0.4},
+              "orientation": {"x": -0.09585, "y": 0, "z": 0, "w": 0.9954},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "29",
+                  "name": "Left--C1",
+                  "position": {"x": -0.0197, "y": -0.32905, "z": -0.13407},
+                  "orientation": {"x": -0.00873, "y": 0, "z": 0, "w": 0.99996},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -1.9803, "y": 8.02905, "z": 0.23407},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 15},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 27, "y": 40},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "30",
+                  "name": "Right--C2",
+                  "position": {"x": 2, "y": 0.2, "z": 0.1},
+                  "orientation": {"x": -0.00873, "y": 0, "z": 0, "w": 0.99996},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 0, "y": 7.5, "z": 0},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 15},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 31, "y": 40},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "31",
+              "name": "Left12",
+              "position": {"x": -4, "y": -6, "z": 0},
+              "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "32",
+                  "name": "Right--C1",
+                  "position": {"x": -0.12606, "y": 14.99797, "z": -0.14851},
+                  "orientation": {"x": -0.1132, "y": -0.00434, "z": -0.00049, "w": 0.99356},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -4, "y": 6.9, "z": -0.2},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 14},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 19, "y": 41},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "33",
+                  "name": "Left--C2",
+                  "position": {"x": -8, "y": 0, "z": 0},
+                  "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 0, "y": 16.4, "z": 0.2},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 6, "y": 3},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 14, "y": 51},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "34",
+          "name": "Band_Top-Top-Bottom",
+          "position": {"x": 0, "y": 35.4, "z": -13},
+          "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+          "shape": {
+            "type": "none",
+            "offset": {"x": 0, "y": 0, "z": 0},
+            "stretch": {"x": 1, "y": 1, "z": 1},
+            "settings": {
+              "isPiece": false
+            },
+            "textureLayout": {},
+            "unwrapMode": "custom",
+            "visible": true,
+            "doubleSided": false,
+            "shadingMode": "flat"
+          },
+          "children": [
+            {
+              "id": "35",
+              "name": "Right6",
+              "position": {"x": 4, "y": 0, "z": 15},
+              "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              }
+            },
+            {
+              "id": "36",
+              "name": "CenterSplit6",
+              "position": {"x": 0, "y": 0, "z": 15},
+              "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+              "shape": {
+                "type": "quad",
+                "offset": {"x": -2, "y": 4, "z": 0},
+                "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                "settings": {
+                  "isPiece": false,
+                  "size": {"x": 4, "y": 8},
+                  "normal": "+Z"
+                },
+                "textureLayout": {
+                  "front": {
+                    "offset": {"x": 27, "y": 103},
+                    "mirror": {"x": false, "y": false},
+                    "angle": 0
+                  }
+                },
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": true,
+                "shadingMode": "flat"
+              }
+            },
+            {
+              "id": "37",
+              "name": "Left6",
+              "position": {"x": -4, "y": 0, "z": 15},
+              "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "quad",
+                "offset": {"x": -4, "y": 4, "z": 0},
+                "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                "settings": {
+                  "isPiece": false,
+                  "size": {"x": 8, "y": 8},
+                  "normal": "+Z"
+                },
+                "textureLayout": {
+                  "front": {
+                    "offset": {"x": 19, "y": 101},
+                    "mirror": {"x": false, "y": false},
+                    "angle": 0
+                  }
+                },
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": true,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "38",
+                  "name": "Left--C1",
+                  "position": {"x": -4, "y": -4, "z": 0},
+                  "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 0, "y": 3.5, "z": 0},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 6, "y": 7},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 14, "y": 102},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "39",
+          "name": "Bow",
+          "position": {"x": 0, "y": 16, "z": 16},
+          "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+          "shape": {
+            "type": "none",
+            "offset": {"x": 0, "y": 0, "z": 0},
+            "stretch": {"x": 1, "y": 1, "z": 1},
+            "settings": {
+              "isPiece": false
+            },
+            "textureLayout": {},
+            "unwrapMode": "custom",
+            "visible": true,
+            "doubleSided": false,
+            "shadingMode": "flat"
+          },
+          "children": [
+            {
+              "id": "40",
+              "name": "Band_Top-Bottom",
+              "position": {"x": 0, "y": 0, "z": 0},
+              "orientation": {"x": -0.23769, "y": 0, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "41",
+                  "name": "Right3",
+                  "position": {"x": 4, "y": 0, "z": -1},
+                  "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "none",
+                    "offset": {"x": 0, "y": 0, "z": 0},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false
+                    },
+                    "textureLayout": {},
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "42",
+                  "name": "CenterSplit3",
+                  "position": {"x": 0, "y": 0, "z": -1},
+                  "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+                  "shape": {
+                    "type": "none",
+                    "offset": {"x": 0, "y": 0, "z": 0},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false
+                    },
+                    "textureLayout": {},
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "43",
+                  "name": "Left3",
+                  "position": {"x": -4, "y": 0, "z": -1},
+                  "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -4, "y": 4, "z": 0},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 8},
+                      "normal": "+Z"
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 19, "y": 129},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  },
+                  "children": [
+                    {
+                      "id": "44",
+                      "name": "Left--C1",
+                      "position": {"x": -4, "y": -4, "z": 0},
+                      "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": 0, "y": 4.5, "z": 0},
+                        "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 6, "y": 7},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 14, "y": 129},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "45",
+              "name": "Band_Top-Top",
+              "position": {"x": 0, "y": 12.4, "z": -10.4},
+              "orientation": {"x": -0.23769, "y": 0, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "46",
+                  "name": "Right5",
+                  "position": {"x": 4, "y": 0.6, "z": 0.4},
+                  "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "none",
+                    "offset": {"x": 0, "y": 0, "z": 0},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false
+                    },
+                    "textureLayout": {},
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "47",
+                  "name": "CenterSplit5",
+                  "position": {"x": 0, "y": 0.6, "z": 0.4},
+                  "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -2, "y": 3.3, "z": -0.3},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 8},
+                      "normal": "+Z"
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 27, "y": 111},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "48",
+                  "name": "Left5",
+                  "position": {"x": -4, "y": 0.6, "z": 0.4},
+                  "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "none",
+                    "offset": {"x": 0, "y": 0, "z": 0},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false
+                    },
+                    "textureLayout": {},
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  },
+                  "children": [
+                    {
+                      "id": "49",
+                      "name": "Right--C1",
+                      "position": {"x": 0, "y": 0, "z": 0},
+                      "orientation": {"x": 0.00873, "y": 0.01745, "z": -0.00015, "w": 0.99981},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": -4.1, "y": 3.3, "z": -0.3},
+                        "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 8, "y": 12},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 19, "y": 109},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    },
+                    {
+                      "id": "50",
+                      "name": "Left--C2",
+                      "position": {"x": -8, "y": 0, "z": 0},
+                      "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": 0, "y": 3.3, "z": 0},
+                        "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 6, "y": 12},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 14, "y": 109},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "51",
+              "name": "Band_Top-Middle",
+              "position": {"x": 0, "y": 6.6, "z": -4.7},
+              "orientation": {"x": -0.38268, "y": 0, "z": 0, "w": 0.92388},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "52",
+                  "name": "Right4",
+                  "position": {"x": 4, "y": -7.6, "z": 0},
+                  "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "none",
+                    "offset": {"x": 0, "y": 0, "z": 0},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false
+                    },
+                    "textureLayout": {},
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "53",
+                  "name": "CenterSplit4",
+                  "position": {"x": 0, "y": -7.6, "z": 0},
+                  "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+                  "shape": {
+                    "type": "none",
+                    "offset": {"x": 0, "y": 0, "z": 0},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false
+                    },
+                    "textureLayout": {},
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "54",
+                  "name": "Left4",
+                  "position": {"x": -4, "y": -7.6, "z": 0},
+                  "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -4, "y": 11.6, "z": 0.1},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 8},
+                      "normal": "+Z"
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 19, "y": 121},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  },
+                  "children": [
+                    {
+                      "id": "55",
+                      "name": "Left--C1",
+                      "position": {"x": -4, "y": -11.6, "z": -0.1},
+                      "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": 0, "y": 12.1, "z": 0.2},
+                        "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 6, "y": 7},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 14, "y": 121},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "56",
+          "name": "Bow2",
+          "position": {"x": 0, "y": 44, "z": 3},
+          "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+          "shape": {
+            "type": "none",
+            "offset": {"x": 0, "y": 0, "z": 0},
+            "stretch": {"x": 1, "y": 1, "z": 1},
+            "settings": {
+              "isPiece": false
+            },
+            "textureLayout": {},
+            "unwrapMode": "custom",
+            "visible": true,
+            "doubleSided": false,
+            "shadingMode": "flat"
+          },
+          "children": [
+            {
+              "id": "57",
+              "name": "Band_Top-Bottom2",
+              "position": {"x": 0, "y": 0, "z": 0},
+              "orientation": {"x": -0.23769, "y": 0, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "58",
+                  "name": "Right7",
+                  "position": {"x": 4, "y": 0, "z": -1},
+                  "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "none",
+                    "offset": {"x": 0, "y": 0, "z": 0},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false
+                    },
+                    "textureLayout": {},
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "59",
+                  "name": "CenterSplit7",
+                  "position": {"x": 0, "y": 0, "z": -1},
+                  "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -2, "y": 3.7, "z": -0.2},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 8},
+                      "normal": "+Z"
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 27, "y": 94},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  },
+                  "children": [
+                    {
+                      "id": "60",
+                      "name": "Right--C1",
+                      "position": {"x": 6, "y": -3.7, "z": 0.2},
+                      "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": -2, "y": 3.7, "z": -0.2},
+                        "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 4, "y": 8},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 31, "y": 94},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "61",
+                  "name": "Left7",
+                  "position": {"x": -4, "y": 0, "z": -1},
+                  "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -4, "y": 3.7, "z": -0.2},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 8},
+                      "normal": "+Z"
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 19, "y": 93},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  },
+                  "children": [
+                    {
+                      "id": "62",
+                      "name": "Left--C1",
+                      "position": {"x": -4, "y": -3.7, "z": 0.2},
+                      "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": 0, "y": 4.2, "z": -0.2},
+                        "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 6, "y": 7},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 14, "y": 95},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "63",
+              "name": "Band_Top-Top2",
+              "position": {"x": 0, "y": 12.4, "z": -10.4},
+              "orientation": {"x": -0.23769, "y": 0, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "64",
+                  "name": "Right8",
+                  "position": {"x": 4, "y": 0.6, "z": 0.4},
+                  "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "none",
+                    "offset": {"x": 0, "y": 0, "z": 0},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false
+                    },
+                    "textureLayout": {},
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  },
+                  "children": [
+                    {
+                      "id": "65",
+                      "name": "Left--C1",
+                      "position": {"x": 0, "y": 0, "z": 0},
+                      "orientation": {"x": 0, "y": -0.00873, "z": 0, "w": 0.99996},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": 4.1, "y": 3.5, "z": -0.5},
+                        "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 8, "y": 13},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 35, "y": 72},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    },
+                    {
+                      "id": "66",
+                      "name": "Right--C2",
+                      "position": {"x": 8, "y": 0, "z": 0},
+                      "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": 1.5, "y": 3.5, "z": -0.3},
+                        "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 5, "y": 13},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 43, "y": 73},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "67",
+                  "name": "CenterSplit8",
+                  "position": {"x": 0, "y": 0.6, "z": 0.4},
+                  "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -2, "y": 4, "z": -0.5},
+                    "stretch": {"x": 1.2, "y": 1.05, "z": 1.0125},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 10},
+                      "normal": "+Z"
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 27, "y": 74},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  },
+                  "children": [
+                    {
+                      "id": "68",
+                      "name": "Right--C1",
+                      "position": {"x": 4, "y": -5, "z": 0},
+                      "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": 0, "y": 5, "z": 0},
+                        "stretch": {"x": 1.2, "y": 1.05, "z": 1.0125},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 4, "y": 10},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 31, "y": 74},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "69",
+                  "name": "Left8",
+                  "position": {"x": -4, "y": 0.6, "z": 0.4},
+                  "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "none",
+                    "offset": {"x": 0, "y": 0, "z": 0},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false
+                    },
+                    "textureLayout": {},
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  },
+                  "children": [
+                    {
+                      "id": "70",
+                      "name": "Right--C1",
+                      "position": {"x": 0, "y": 0, "z": 0},
+                      "orientation": {"x": 0.00873, "y": 0, "z": 0, "w": 0.99996},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": -4.1, "y": 3.5, "z": -0.5},
+                        "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 8, "y": 13},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 19, "y": 72},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    },
+                    {
+                      "id": "71",
+                      "name": "Left--C2",
+                      "position": {"x": -8, "y": 0, "z": 0},
+                      "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": 0, "y": 3.5, "z": -0.3},
+                        "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 6, "y": 13},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 14, "y": 73},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "72",
+              "name": "Band_Top-Middle2",
+              "position": {"x": 0, "y": 6.6, "z": -4.7},
+              "orientation": {"x": -0.38268, "y": 0, "z": 0, "w": 0.92388},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "73",
+                  "name": "Right9",
+                  "position": {"x": 4, "y": -7.6, "z": 0},
+                  "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 4, "y": 11.3, "z": -0.1},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 8},
+                      "normal": "+Z"
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 35, "y": 85},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "74",
+                  "name": "CenterSplit9",
+                  "position": {"x": 0, "y": -7.6, "z": 0},
+                  "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -2, "y": 11.3, "z": -0.1},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 8},
+                      "normal": "+Z"
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 27, "y": 85},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  },
+                  "children": [
+                    {
+                      "id": "75",
+                      "name": "Right--C1",
+                      "position": {"x": 6, "y": -11.3, "z": 0.1},
+                      "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": -2, "y": 11.3, "z": -0.1},
+                        "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 4, "y": 8},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 31, "y": 85},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "76",
+                  "name": "Left9",
+                  "position": {"x": -4, "y": -7.6, "z": 0},
+                  "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -4, "y": 11.3, "z": -0.1},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 8},
+                      "normal": "+Z"
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 19, "y": 85},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  },
+                  "children": [
+                    {
+                      "id": "77",
+                      "name": "Left--C1",
+                      "position": {"x": -4, "y": -11.3, "z": 0.1},
+                      "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": 0, "y": 11.8, "z": 0},
+                        "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 6, "y": 7},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 14, "y": 87},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "78",
+          "name": "Band_Bottom",
+          "position": {"x": 0, "y": 8, "z": 15},
+          "orientation": {"x": 0.23769, "y": 0, "z": 0, "w": 0.97134},
+          "shape": {
+            "type": "none",
+            "offset": {"x": 0, "y": 0, "z": 0},
+            "stretch": {"x": 1, "y": 1, "z": 1},
+            "settings": {
+              "isPiece": false
+            },
+            "textureLayout": {},
+            "unwrapMode": "custom",
+            "visible": true,
+            "doubleSided": false,
+            "shadingMode": "flat"
+          },
+          "children": [
+            {
+              "id": "79",
+              "name": "Right2",
+              "position": {"x": 4, "y": -8, "z": 0},
+              "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              }
+            },
+            {
+              "id": "80",
+              "name": "CenterSplit2",
+              "position": {"x": 0, "y": 0, "z": 0},
+              "orientation": {"x": 0.10887, "y": 0, "z": 0, "w": 0.99406},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              }
+            },
+            {
+              "id": "81",
+              "name": "Left2",
+              "position": {"x": -4, "y": -8, "z": 0},
+              "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "82",
+                  "name": "Right--C1",
+                  "position": {"x": 0, "y": 8, "z": 0},
+                  "orientation": {"x": 0.10887, "y": 0, "z": 0, "w": 0.99406},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -4, "y": -4, "z": 0},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 8},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 19, "y": 145},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "83",
+                  "name": "Left--C2",
+                  "position": {"x": -8, "y": 8, "z": 0},
+                  "orientation": {"x": 0.10575, "y": 0.23627, "z": -0.02588, "w": 0.96557},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 0.5, "y": -4.3, "z": 0},
+                    "stretch": {"x": 1.575, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 7, "y": 7},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 13, "y": 144},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "84",
+      "name": "Block3",
+      "position": {"x": 0, "y": 0, "z": 0},
+      "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+      "shape": {
+        "type": "box",
+        "offset": {"x": 0, "y": 112, "z": -32},
+        "stretch": {"x": 1, "y": 1, "z": 1},
+        "settings": {
+          "isPiece": false,
+          "size": {"x": 32, "y": 32, "z": 32}
+        },
+        "textureLayout": {
+          "back": {
+            "offset": {"x": 0, "y": 203},
+            "mirror": {"x": false, "y": false},
+            "angle": 0
+          },
+          "right": {
+            "offset": {"x": 0, "y": 203},
+            "mirror": {"x": false, "y": false},
+            "angle": 0
+          },
+          "front": {
+            "offset": {"x": 0, "y": 203},
+            "mirror": {"x": false, "y": false},
+            "angle": 0
+          },
+          "left": {
+            "offset": {"x": 0, "y": 203},
+            "mirror": {"x": false, "y": false},
+            "angle": 0
+          },
+          "top": {
+            "offset": {"x": 32, "y": 235},
+            "mirror": {"x": true, "y": true},
+            "angle": 0
+          },
+          "bottom": {
+            "offset": {"x": 32, "y": 203},
+            "mirror": {"x": true, "y": false},
+            "angle": 0
+          }
+        },
+        "unwrapMode": "custom",
+        "visible": false,
+        "doubleSided": false,
+        "shadingMode": "flat"
+      },
+      "children": [
+        {
+          "id": "85",
+          "name": "cube--C1",
+          "position": {"x": 0, "y": -112, "z": 32},
+          "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+          "shape": {
+            "type": "box",
+            "offset": {"x": 0, "y": 16.5, "z": 0},
+            "stretch": {"x": 1, "y": 1, "z": 1},
+            "settings": {
+              "isPiece": false,
+              "size": {"x": 32, "y": 33, "z": 32},
+              "isStaticBox": true
+            },
+            "textureLayout": {
+              "back": {
+                "offset": {"x": 48, "y": 198},
+                "mirror": {"x": false, "y": false},
+                "angle": 180
+              },
+              "right": {
+                "offset": {"x": 48, "y": 198},
+                "mirror": {"x": false, "y": false},
+                "angle": 180
+              },
+              "front": {
+                "offset": {"x": 48, "y": 198},
+                "mirror": {"x": false, "y": false},
+                "angle": 180
+              },
+              "left": {
+                "offset": {"x": 48, "y": 198},
+                "mirror": {"x": false, "y": false},
+                "angle": 180
+              },
+              "top": {
+                "offset": {"x": 16, "y": 133},
+                "mirror": {"x": true, "y": true},
+                "angle": 180
+              },
+              "bottom": {
+                "offset": {"x": 16, "y": 165},
+                "mirror": {"x": true, "y": false},
+                "angle": 180
+              }
+            },
+            "unwrapMode": "custom",
+            "visible": true,
+            "doubleSided": false,
+            "shadingMode": "flat"
+          }
+        },
+        {
+          "id": "86",
+          "name": "cube--C2",
+          "position": {"x": -32, "y": -80, "z": 64},
+          "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+          "shape": {
+            "type": "box",
+            "offset": {"x": 0, "y": 80, "z": -32},
+            "stretch": {"x": 1, "y": 1, "z": 1},
+            "settings": {
+              "isPiece": false,
+              "size": {"x": 32, "y": 32, "z": 32},
+              "isStaticBox": true
+            },
+            "textureLayout": {
+              "back": {
+                "offset": {"x": 0, "y": 203},
+                "mirror": {"x": false, "y": false},
+                "angle": 0
+              },
+              "right": {
+                "offset": {"x": 0, "y": 203},
+                "mirror": {"x": false, "y": false},
+                "angle": 0
+              },
+              "front": {
+                "offset": {"x": 0, "y": 203},
+                "mirror": {"x": false, "y": false},
+                "angle": 0
+              },
+              "left": {
+                "offset": {"x": 0, "y": 203},
+                "mirror": {"x": false, "y": false},
+                "angle": 0
+              },
+              "top": {
+                "offset": {"x": 32, "y": 235},
+                "mirror": {"x": true, "y": true},
+                "angle": 0
+              },
+              "bottom": {
+                "offset": {"x": 32, "y": 203},
+                "mirror": {"x": true, "y": false},
+                "angle": 0
+              }
+            },
+            "unwrapMode": "custom",
+            "visible": false,
+            "doubleSided": false,
+            "shadingMode": "flat"
+          }
+        }
+      ]
+    },
+    {
+      "id": "87",
+      "name": "bone2",
+      "position": {"x": 0, "y": 28, "z": 0},
+      "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+      "shape": {
+        "type": "none",
+        "offset": {"x": 0, "y": 0, "z": 0},
+        "stretch": {"x": 1, "y": 1, "z": 1},
+        "settings": {
+          "isPiece": false
+        },
+        "textureLayout": {},
+        "unwrapMode": "custom",
+        "visible": true,
+        "doubleSided": false,
+        "shadingMode": "flat"
+      },
+      "children": [
+        {
+          "id": "88",
+          "name": "Band_Middle9",
+          "position": {"x": 0, "y": 8, "z": 0},
+          "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+          "shape": {
+            "type": "none",
+            "offset": {"x": 0, "y": 0, "z": 0},
+            "stretch": {"x": 1, "y": 1, "z": 1},
+            "settings": {
+              "isPiece": false
+            },
+            "textureLayout": {},
+            "unwrapMode": "custom",
+            "visible": true,
+            "doubleSided": false,
+            "shadingMode": "flat"
+          },
+          "children": [
+            {
+              "id": "89",
+              "name": "Right25",
+              "position": {"x": 4, "y": 0, "z": 15},
+              "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "quad",
+                "offset": {"x": 4, "y": 4, "z": 0},
+                "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                "settings": {
+                  "isPiece": false,
+                  "size": {"x": 8, "y": 8},
+                  "normal": "+Z"
+                },
+                "textureLayout": {
+                  "front": {
+                    "offset": {"x": 35, "y": 137},
+                    "mirror": {"x": false, "y": false},
+                    "angle": 0
+                  }
+                },
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": true,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "90",
+                  "name": "Right--C1",
+                  "position": {"x": 4, "y": -4, "z": 0},
+                  "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 2, "y": 4, "z": 0},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 6, "y": 6},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 43, "y": 137},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "91",
+              "name": "CenterSplit26",
+              "position": {"x": 0, "y": 0, "z": 15},
+              "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              }
+            },
+            {
+              "id": "92",
+              "name": "Left25",
+              "position": {"x": -4, "y": 0, "z": 15},
+              "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              }
+            }
+          ]
+        },
+        {
+          "id": "93",
+          "name": "Band_Middle10",
+          "position": {"x": 0, "y": 66, "z": -27},
+          "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+          "shape": {
+            "type": "none",
+            "offset": {"x": 0, "y": 0, "z": 0},
+            "stretch": {"x": 1, "y": 1, "z": 1},
+            "settings": {
+              "isPiece": false
+            },
+            "textureLayout": {},
+            "unwrapMode": "custom",
+            "visible": true,
+            "doubleSided": false,
+            "shadingMode": "flat"
+          },
+          "children": [
+            {
+              "id": "94",
+              "name": "Right26",
+              "position": {"x": 4, "y": 0, "z": 15},
+              "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "95",
+                  "name": "Left--C1",
+                  "position": {"x": 0, "y": -2, "z": 0},
+                  "orientation": {"x": -0.00873, "y": 0, "z": 0, "w": 0.99996},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 4, "y": 4.4, "z": 0.2},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 9},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 35, "y": 63},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "96",
+                  "name": "Right--C2",
+                  "position": {"x": 8, "y": 0, "z": 0},
+                  "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 2, "y": 2.4, "z": 0.2},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 6, "y": 9},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 43, "y": 63},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "97",
+              "name": "CenterSplit27",
+              "position": {"x": 0, "y": 0, "z": 15},
+              "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "98",
+                  "name": "Left--C1",
+                  "position": {"x": 0, "y": 0, "z": 0},
+                  "orientation": {"x": -0.00873, "y": 0, "z": 0, "w": 0.99996},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -2, "y": 2.9, "z": 0.2},
+                    "stretch": {"x": 1.15, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 8},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 27, "y": 65},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "99",
+                  "name": "Right--C2",
+                  "position": {"x": 4, "y": 0, "z": 0},
+                  "orientation": {"x": -0.00873, "y": 0, "z": 0, "w": 0.99996},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -2, "y": 2.9, "z": 0.2},
+                    "stretch": {"x": 1.125, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 8},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 31, "y": 65},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "100",
+              "name": "Left26",
+              "position": {"x": -4, "y": 0, "z": 15},
+              "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "101",
+                  "name": "Right--C1",
+                  "position": {"x": 0, "y": 0, "z": 0},
+                  "orientation": {"x": -0.00873, "y": 0, "z": 0, "w": 0.99996},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -4, "y": 2.4, "z": 0.2},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 9},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 19, "y": 63},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "102",
+                  "name": "Left--C2",
+                  "position": {"x": -8, "y": 0, "z": 0},
+                  "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -2, "y": 2.4, "z": 0.2},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 6, "y": 9},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 14, "y": 63},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "103",
+          "name": "Band_Middle11",
+          "position": {"x": 0, "y": 72, "z": -12},
+          "orientation": {"x": -0.02181, "y": 0, "z": 0, "w": 0.99976},
+          "shape": {
+            "type": "none",
+            "offset": {"x": 0, "y": 0, "z": 0},
+            "stretch": {"x": 1, "y": 1, "z": 1},
+            "settings": {
+              "isPiece": false
+            },
+            "textureLayout": {},
+            "unwrapMode": "custom",
+            "visible": true,
+            "doubleSided": false,
+            "shadingMode": "flat"
+          },
+          "children": [
+            {
+              "id": "104",
+              "name": "Right27",
+              "position": {"x": 4, "y": -6, "z": 0},
+              "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "105",
+                  "name": "Left--C1",
+                  "position": {"x": 0, "y": 6, "z": 0},
+                  "orientation": {"x": -0.02618, "y": 0.00872, "z": 0.00023, "w": 0.99962},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 4, "y": 4.9, "z": 0.2},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 8},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 35, "y": 55},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "106",
+                  "name": "Right--C2",
+                  "position": {"x": 8, "y": 0, "z": 0},
+                  "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 2, "y": 10.4, "z": 0.2},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 6, "y": 9},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 43, "y": 54},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "107",
+              "name": "CenterSplit28",
+              "position": {"x": 0, "y": 0, "z": 0},
+              "orientation": {"x": -0.0349, "y": 0, "z": 0, "w": 0.99939},
+              "shape": {
+                "type": "quad",
+                "offset": {"x": -2, "y": 4.9, "z": 0.2},
+                "stretch": {"x": 1.0125, "y": 1.025, "z": 1.1375},
+                "settings": {
+                  "isPiece": false,
+                  "size": {"x": 4, "y": 8},
+                  "normal": "+Z"
+                },
+                "textureLayout": {
+                  "front": {
+                    "offset": {"x": 27, "y": 56},
+                    "mirror": {"x": false, "y": false},
+                    "angle": 0
+                  }
+                },
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": true,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "108",
+                  "name": "Right--C1",
+                  "position": {"x": 6, "y": -10.9, "z": -0.2},
+                  "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -2, "y": 10.9, "z": 0.2},
+                    "stretch": {"x": 1.0125, "y": 1.025, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 8},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 31, "y": 56},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "109",
+              "name": "Left27",
+              "position": {"x": -4, "y": -6, "z": 0},
+              "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "110",
+                  "name": "Right--C1",
+                  "position": {"x": 0, "y": 6, "z": 0},
+                  "orientation": {"x": -0.02618, "y": -0.00872, "z": -0.00023, "w": 0.99962},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -4, "y": 4.9, "z": 0.2},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 8},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 19, "y": 55},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "111",
+                  "name": "Left--C2",
+                  "position": {"x": -8, "y": 0, "z": 0},
+                  "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -2, "y": 10.4, "z": 0.2},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 6, "y": 9},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 14, "y": 54},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "112",
+          "name": "Band_Middle12",
+          "position": {"x": 0, "y": 72, "z": -12},
+          "orientation": {"x": -0.02181, "y": 0, "z": 0, "w": 0.99976},
+          "shape": {
+            "type": "none",
+            "offset": {"x": 0, "y": 0, "z": 0},
+            "stretch": {"x": 1, "y": 1, "z": 1},
+            "settings": {
+              "isPiece": false
+            },
+            "textureLayout": {},
+            "unwrapMode": "custom",
+            "visible": true,
+            "doubleSided": false,
+            "shadingMode": "flat"
+          },
+          "children": [
+            {
+              "id": "113",
+              "name": "Right28",
+              "position": {"x": 4, "y": -6, "z": 0},
+              "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "114",
+                  "name": "Left--C1",
+                  "position": {"x": 0.27382, "y": 14.92787, "z": -0.13671},
+                  "orientation": {"x": -0.1132, "y": 0.00867, "z": 0.00099, "w": 0.99353},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 3.9, "y": 7, "z": -0.1},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 14},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 35, "y": 41},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "115",
+                  "name": "Right--C2",
+                  "position": {"x": 8, "y": 0, "z": 0},
+                  "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 2, "y": 16.4, "z": 0.2},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 6, "y": 3},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 43, "y": 51},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "116",
+              "name": "CenterSplit29",
+              "position": {"x": 0, "y": 8.8, "z": -0.4},
+              "orientation": {"x": -0.09585, "y": 0, "z": 0, "w": 0.9954},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "117",
+                  "name": "Left--C1",
+                  "position": {"x": -0.0197, "y": -0.32905, "z": -0.13407},
+                  "orientation": {"x": -0.00873, "y": 0, "z": 0, "w": 0.99996},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -1.9803, "y": 8.02905, "z": 0.23407},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 15},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 27, "y": 40},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "118",
+                  "name": "Right--C2",
+                  "position": {"x": 2, "y": 0.2, "z": 0.1},
+                  "orientation": {"x": -0.00873, "y": 0, "z": 0, "w": 0.99996},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 0, "y": 7.5, "z": 0},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 15},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 31, "y": 40},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "119",
+              "name": "Left28",
+              "position": {"x": -4, "y": -6, "z": 0},
+              "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "120",
+                  "name": "Right--C1",
+                  "position": {"x": -0.12606, "y": 14.99797, "z": -0.14851},
+                  "orientation": {"x": -0.1132, "y": -0.00434, "z": -0.00049, "w": 0.99356},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -4, "y": 6.9, "z": -0.2},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 14},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 19, "y": 41},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "121",
+                  "name": "Left--C2",
+                  "position": {"x": -8, "y": 0, "z": 0},
+                  "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -2, "y": 16.4, "z": 0.2},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 6, "y": 3},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 14, "y": 51},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "122",
+          "name": "Band_Top-Top-Bottom3",
+          "position": {"x": 0, "y": 35.4, "z": -13},
+          "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+          "shape": {
+            "type": "none",
+            "offset": {"x": 0, "y": 0, "z": 0},
+            "stretch": {"x": 1, "y": 1, "z": 1},
+            "settings": {
+              "isPiece": false
+            },
+            "textureLayout": {},
+            "unwrapMode": "custom",
+            "visible": true,
+            "doubleSided": false,
+            "shadingMode": "flat"
+          },
+          "children": [
+            {
+              "id": "123",
+              "name": "Right29",
+              "position": {"x": 4, "y": 0, "z": 15},
+              "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "quad",
+                "offset": {"x": 4, "y": 4, "z": 0},
+                "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                "settings": {
+                  "isPiece": false,
+                  "size": {"x": 8, "y": 8},
+                  "normal": "+Z"
+                },
+                "textureLayout": {
+                  "front": {
+                    "offset": {"x": 35, "y": 101},
+                    "mirror": {"x": false, "y": false},
+                    "angle": 0
+                  }
+                },
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": true,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "124",
+                  "name": "Right--C1",
+                  "position": {"x": 4, "y": -4, "z": 0},
+                  "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 2, "y": 3.5, "z": 0},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 6, "y": 7},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 43, "y": 102},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "125",
+              "name": "CenterSplit30",
+              "position": {"x": 0, "y": 0, "z": 15},
+              "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+              "shape": {
+                "type": "quad",
+                "offset": {"x": 2, "y": 4, "z": 0},
+                "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                "settings": {
+                  "isPiece": false,
+                  "size": {"x": 4, "y": 8},
+                  "normal": "+Z"
+                },
+                "textureLayout": {
+                  "front": {
+                    "offset": {"x": 31, "y": 103},
+                    "mirror": {"x": false, "y": false},
+                    "angle": 0
+                  }
+                },
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": true,
+                "shadingMode": "flat"
+              }
+            },
+            {
+              "id": "126",
+              "name": "Left29",
+              "position": {"x": -4, "y": 0, "z": 15},
+              "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              }
+            }
+          ]
+        },
+        {
+          "id": "127",
+          "name": "Bow5",
+          "position": {"x": 0, "y": 16, "z": 16},
+          "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+          "shape": {
+            "type": "none",
+            "offset": {"x": 0, "y": 0, "z": 0},
+            "stretch": {"x": 1, "y": 1, "z": 1},
+            "settings": {
+              "isPiece": false
+            },
+            "textureLayout": {},
+            "unwrapMode": "custom",
+            "visible": true,
+            "doubleSided": false,
+            "shadingMode": "flat"
+          },
+          "children": [
+            {
+              "id": "128",
+              "name": "Band_Top-Bottom5",
+              "position": {"x": 0, "y": 0, "z": 0},
+              "orientation": {"x": -0.23769, "y": 0, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "129",
+                  "name": "Right30",
+                  "position": {"x": 4, "y": 0, "z": -1},
+                  "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 4, "y": 4, "z": 0},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 8},
+                      "normal": "+Z"
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 35, "y": 129},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  },
+                  "children": [
+                    {
+                      "id": "130",
+                      "name": "Right--C1",
+                      "position": {"x": 4, "y": -4, "z": 0},
+                      "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": 2, "y": 4.5, "z": 0},
+                        "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 6, "y": 7},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 43, "y": 129},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "131",
+                  "name": "CenterSplit31",
+                  "position": {"x": 0, "y": 0, "z": -1},
+                  "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+                  "shape": {
+                    "type": "none",
+                    "offset": {"x": 0, "y": 0, "z": 0},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false
+                    },
+                    "textureLayout": {},
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "132",
+                  "name": "Left30",
+                  "position": {"x": -4, "y": 0, "z": -1},
+                  "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "none",
+                    "offset": {"x": 0, "y": 0, "z": 0},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false
+                    },
+                    "textureLayout": {},
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "133",
+              "name": "Band_Top-Top5",
+              "position": {"x": 0, "y": 12.4, "z": -10.4},
+              "orientation": {"x": -0.23769, "y": 0, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "134",
+                  "name": "Right31",
+                  "position": {"x": 4, "y": 0.6, "z": 0.4},
+                  "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "none",
+                    "offset": {"x": 0, "y": 0, "z": 0},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false
+                    },
+                    "textureLayout": {},
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  },
+                  "children": [
+                    {
+                      "id": "135",
+                      "name": "Left--C1",
+                      "position": {"x": 0, "y": 0, "z": 0},
+                      "orientation": {"x": 0, "y": -0.01745, "z": 0, "w": 0.99985},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": 4.1, "y": 3.3, "z": -0.3},
+                        "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 8, "y": 12},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 35, "y": 109},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    },
+                    {
+                      "id": "136",
+                      "name": "Right--C2",
+                      "position": {"x": 8, "y": 0, "z": 0},
+                      "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": 2, "y": 3.3, "z": 0},
+                        "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 6, "y": 12},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 43, "y": 109},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "137",
+                  "name": "CenterSplit32",
+                  "position": {"x": 0, "y": 0.6, "z": 0.4},
+                  "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 2, "y": 3.3, "z": -0.3},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 8},
+                      "normal": "+Z"
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 31, "y": 111},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "138",
+                  "name": "Left31",
+                  "position": {"x": -4, "y": 0.6, "z": 0.4},
+                  "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "none",
+                    "offset": {"x": 0, "y": 0, "z": 0},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false
+                    },
+                    "textureLayout": {},
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "139",
+              "name": "Band_Top-Middle5",
+              "position": {"x": 0, "y": 6.6, "z": -4.7},
+              "orientation": {"x": -0.38268, "y": 0, "z": 0, "w": 0.92388},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "140",
+                  "name": "Right32",
+                  "position": {"x": 4, "y": -7.6, "z": 0},
+                  "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 4, "y": 11.6, "z": 0.1},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 8},
+                      "normal": "+Z"
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 35, "y": 121},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  },
+                  "children": [
+                    {
+                      "id": "141",
+                      "name": "Right--C1",
+                      "position": {"x": 4, "y": -11.6, "z": -0.1},
+                      "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": 2, "y": 12.1, "z": 0.2},
+                        "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 6, "y": 7},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 43, "y": 121},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "142",
+                  "name": "CenterSplit33",
+                  "position": {"x": 0, "y": -7.6, "z": 0},
+                  "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+                  "shape": {
+                    "type": "none",
+                    "offset": {"x": 0, "y": 0, "z": 0},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false
+                    },
+                    "textureLayout": {},
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "143",
+                  "name": "Left32",
+                  "position": {"x": -4, "y": -7.6, "z": 0},
+                  "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "none",
+                    "offset": {"x": 0, "y": 0, "z": 0},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false
+                    },
+                    "textureLayout": {},
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "144",
+          "name": "Bow6",
+          "position": {"x": 0, "y": 44, "z": 3},
+          "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+          "shape": {
+            "type": "none",
+            "offset": {"x": 0, "y": 0, "z": 0},
+            "stretch": {"x": 1, "y": 1, "z": 1},
+            "settings": {
+              "isPiece": false
+            },
+            "textureLayout": {},
+            "unwrapMode": "custom",
+            "visible": true,
+            "doubleSided": false,
+            "shadingMode": "flat"
+          },
+          "children": [
+            {
+              "id": "145",
+              "name": "Band_Top-Bottom6",
+              "position": {"x": 0, "y": 0, "z": 0},
+              "orientation": {"x": -0.23769, "y": 0, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "146",
+                  "name": "Right33",
+                  "position": {"x": 4, "y": 0, "z": -1},
+                  "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 4, "y": 3.7, "z": -0.2},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 8},
+                      "normal": "+Z"
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 35, "y": 93},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  },
+                  "children": [
+                    {
+                      "id": "147",
+                      "name": "Right--C1",
+                      "position": {"x": 4, "y": -3.7, "z": 0.2},
+                      "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": 2, "y": 4.2, "z": -0.2},
+                        "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 6, "y": 7},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 43, "y": 95},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "148",
+                  "name": "CenterSplit34",
+                  "position": {"x": 0, "y": 0, "z": -1},
+                  "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -2, "y": 3.7, "z": -0.2},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 8},
+                      "normal": "+Z"
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 27, "y": 94},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  },
+                  "children": [
+                    {
+                      "id": "149",
+                      "name": "Right--C1",
+                      "position": {"x": 6, "y": -3.7, "z": 0.2},
+                      "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": -2, "y": 3.7, "z": -0.2},
+                        "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 4, "y": 8},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 31, "y": 94},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "150",
+                  "name": "Left33",
+                  "position": {"x": -4, "y": 0, "z": -1},
+                  "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "none",
+                    "offset": {"x": 0, "y": 0, "z": 0},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false
+                    },
+                    "textureLayout": {},
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "151",
+              "name": "Band_Top-Top6",
+              "position": {"x": 0, "y": 12.4, "z": -10.4},
+              "orientation": {"x": -0.23769, "y": 0, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "152",
+                  "name": "Right34",
+                  "position": {"x": 4, "y": 0.6, "z": 0.4},
+                  "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "none",
+                    "offset": {"x": 0, "y": 0, "z": 0},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false
+                    },
+                    "textureLayout": {},
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  },
+                  "children": [
+                    {
+                      "id": "153",
+                      "name": "Left--C1",
+                      "position": {"x": 0, "y": 0, "z": 0},
+                      "orientation": {"x": 0, "y": -0.00873, "z": 0, "w": 0.99996},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": 4.1, "y": 3.5, "z": -0.5},
+                        "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 8, "y": 13},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 35, "y": 72},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    },
+                    {
+                      "id": "154",
+                      "name": "Right--C2",
+                      "position": {"x": 8, "y": 0, "z": 0},
+                      "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": 2, "y": 3.5, "z": -0.3},
+                        "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 6, "y": 13},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 43, "y": 73},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "155",
+                  "name": "CenterSplit35",
+                  "position": {"x": 0, "y": 0.6, "z": 0.4},
+                  "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -2, "y": 4, "z": -0.5},
+                    "stretch": {"x": 1.0625, "y": 1.1875, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 10},
+                      "normal": "+Z"
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 27, "y": 74},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  },
+                  "children": [
+                    {
+                      "id": "156",
+                      "name": "Right--C1",
+                      "position": {"x": 4, "y": -5, "z": 0},
+                      "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": 0, "y": 5, "z": 0},
+                        "stretch": {"x": 1.1375, "y": 1.15, "z": 1.1625},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 4, "y": 10},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 31, "y": 74},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "157",
+                  "name": "Left34",
+                  "position": {"x": -4, "y": 0.6, "z": 0.4},
+                  "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "none",
+                    "offset": {"x": 0, "y": 0, "z": 0},
+                    "stretch": {"x": 1, "y": 1, "z": 1},
+                    "settings": {
+                      "isPiece": false
+                    },
+                    "textureLayout": {},
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": false,
+                    "shadingMode": "flat"
+                  },
+                  "children": [
+                    {
+                      "id": "158",
+                      "name": "Right--C1",
+                      "position": {"x": 0, "y": 0, "z": 0},
+                      "orientation": {"x": 0.00873, "y": 0, "z": 0, "w": 0.99996},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": -4.1, "y": 3.5, "z": -0.5},
+                        "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 8, "y": 13},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 19, "y": 72},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    },
+                    {
+                      "id": "159",
+                      "name": "Left--C2",
+                      "position": {"x": -8, "y": 0, "z": 0},
+                      "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": -2, "y": 3.5, "z": -0.3},
+                        "stretch": {"x": 1.275, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 6, "y": 13},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 14, "y": 73},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "160",
+              "name": "Band_Top-Middle6",
+              "position": {"x": 0, "y": 6.6, "z": -4.7},
+              "orientation": {"x": -0.38268, "y": 0, "z": 0, "w": 0.92388},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "161",
+                  "name": "Right35",
+                  "position": {"x": 4, "y": -7.6, "z": 0},
+                  "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 4, "y": 11.3, "z": -0.1},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 8},
+                      "normal": "+Z"
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 35, "y": 85},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  },
+                  "children": [
+                    {
+                      "id": "162",
+                      "name": "Right--C1",
+                      "position": {"x": 4, "y": -11.3, "z": 0.1},
+                      "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": 2, "y": 11.8, "z": 0},
+                        "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 6, "y": 7},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 43, "y": 87},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "163",
+                  "name": "CenterSplit36",
+                  "position": {"x": 0, "y": -7.6, "z": 0},
+                  "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -2, "y": 11.3, "z": -0.1},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 4, "y": 8},
+                      "normal": "+Z"
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 27, "y": 85},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  },
+                  "children": [
+                    {
+                      "id": "164",
+                      "name": "Right--C1",
+                      "position": {"x": 6, "y": -11.3, "z": 0.1},
+                      "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+                      "shape": {
+                        "type": "quad",
+                        "offset": {"x": -2, "y": 11.3, "z": -0.1},
+                        "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                        "settings": {
+                          "isPiece": false,
+                          "size": {"x": 4, "y": 8},
+                          "normal": "+Z",
+                          "isStaticBox": true
+                        },
+                        "textureLayout": {
+                          "front": {
+                            "offset": {"x": 31, "y": 85},
+                            "mirror": {"x": false, "y": false},
+                            "angle": 0
+                          }
+                        },
+                        "unwrapMode": "custom",
+                        "visible": true,
+                        "doubleSided": true,
+                        "shadingMode": "flat"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "165",
+                  "name": "Left35",
+                  "position": {"x": -4, "y": -7.6, "z": 0},
+                  "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": -4, "y": 11.3, "z": -0.1},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 8},
+                      "normal": "+Z"
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 19, "y": 85},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "166",
+          "name": "Band_Bottom3",
+          "position": {"x": 0, "y": 8, "z": 15},
+          "orientation": {"x": 0.23769, "y": 0, "z": 0, "w": 0.97134},
+          "shape": {
+            "type": "none",
+            "offset": {"x": 0, "y": 0, "z": 0},
+            "stretch": {"x": 1, "y": 1, "z": 1},
+            "settings": {
+              "isPiece": false
+            },
+            "textureLayout": {},
+            "unwrapMode": "custom",
+            "visible": true,
+            "doubleSided": false,
+            "shadingMode": "flat"
+          },
+          "children": [
+            {
+              "id": "167",
+              "name": "Right36",
+              "position": {"x": 4, "y": -8, "z": 0},
+              "orientation": {"x": 0, "y": 0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              },
+              "children": [
+                {
+                  "id": "168",
+                  "name": "Left--C1",
+                  "position": {"x": 0, "y": 8, "z": 0},
+                  "orientation": {"x": 0.10887, "y": 0, "z": 0, "w": 0.99406},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 4, "y": -4, "z": 0},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 8, "y": 8},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 35, "y": 145},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                },
+                {
+                  "id": "169",
+                  "name": "Right--C2",
+                  "position": {"x": 8, "y": 8, "z": 0},
+                  "orientation": {"x": 0.10575, "y": -0.23627, "z": 0.02588, "w": 0.96557},
+                  "shape": {
+                    "type": "quad",
+                    "offset": {"x": 2, "y": -4.3, "z": 0},
+                    "stretch": {"x": 1.1375, "y": 1.1375, "z": 1.1375},
+                    "settings": {
+                      "isPiece": false,
+                      "size": {"x": 6, "y": 7},
+                      "normal": "+Z",
+                      "isStaticBox": true
+                    },
+                    "textureLayout": {
+                      "front": {
+                        "offset": {"x": 43, "y": 144},
+                        "mirror": {"x": false, "y": false},
+                        "angle": 0
+                      }
+                    },
+                    "unwrapMode": "custom",
+                    "visible": true,
+                    "doubleSided": true,
+                    "shadingMode": "flat"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "170",
+              "name": "CenterSplit37",
+              "position": {"x": 0, "y": 0, "z": 0},
+              "orientation": {"x": 0.10887, "y": 0, "z": 0, "w": 0.99406},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              }
+            },
+            {
+              "id": "171",
+              "name": "Left36",
+              "position": {"x": -4, "y": -8, "z": 0},
+              "orientation": {"x": 0, "y": -0.23769, "z": 0, "w": 0.97134},
+              "shape": {
+                "type": "none",
+                "offset": {"x": 0, "y": 0, "z": 0},
+                "stretch": {"x": 1, "y": 1, "z": 1},
+                "settings": {
+                  "isPiece": false
+                },
+                "textureLayout": {},
+                "unwrapMode": "custom",
+                "visible": true,
+                "doubleSided": false,
+                "shadingMode": "flat"
+              }
+            }
+          ]
+        },
+        {
+          "id": "172",
+          "name": "CenterSplit38",
+          "position": {"x": 0, "y": -28, "z": 15},
+          "orientation": {"x": 0, "y": 0, "z": 0, "w": 1},
+          "shape": {
+            "type": "none",
+            "offset": {"x": 0, "y": 0, "z": 0},
+            "stretch": {"x": 1, "y": 1, "z": 1},
+            "settings": {
+              "isPiece": false
+            },
+            "textureLayout": {},
+            "unwrapMode": "custom",
+            "visible": true,
+            "doubleSided": false,
+            "shadingMode": "flat"
+          }
+        }
+      ]
+    }
+  ],
+  "format": "prop",
+  "lod": "auto"
+}

@@ -1,0 +1,29 @@
+{
+  "Container": {
+    "Type": "Multiple",
+    "Containers": [
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Zelda_Big_Key"
+        }
+      },
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Zelda_Health_Heart",
+          "QuantityMin": 10,
+          "QuantityMax": 25
+        }
+      },
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Zelda_Rupee_Green",
+          "QuantityMin": 50,
+          "QuantityMax": 300
+        }
+      }
+    ]
+  }
+}

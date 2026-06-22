@@ -1,0 +1,86 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Castle_Outside_Pillar.name"
+  },
+  "ItemLevel": 26,
+  "MaxStack": 100,
+  "Icon": "Icons/ItemsGenerated/Zelda_Castle_Outside_Pillar.png",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Outside_Deco"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "Recipe": {
+    "Input": [
+      {
+        "Quantity": 1,
+        "ItemId": "Zelda_Rupee_Red"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Deco"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Group": "Stone",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "ParticleColor": "#615d44",
+    "BlockSoundSetId": "Cloth",
+    "CustomModel": "Items/Decore_Outside/Castle/Castle_Outside_Pillar.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Decore_Outside/Castle/Castle_Outside_Pillar.png"
+      }
+    ],
+    "CustomModelScale": 2,
+    "HitboxType": "Zelda_Castle_Outside_Pillar",
+    "VariantRotation": "NESW"
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Rock"
+    },
+    {
+      "Id": "Rock_Stone"
+    }
+  ],
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "SubCategory": "Castle",
+  "IconProperties": {
+    "Scale": 0.2,
+    "Rotation": [
+      4,
+      23,
+      1
+    ],
+    "Translation": [
+      10,
+      -74
+    ]
+  },
+  "Scale": 0.1
+}

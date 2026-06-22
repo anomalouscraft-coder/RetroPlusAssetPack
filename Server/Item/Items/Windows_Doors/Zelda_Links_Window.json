@@ -1,0 +1,90 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Links_Window.name"
+  },
+  "ItemLevel": 20,
+  "MaxStack": 100,
+  "Icon": "Icons/ItemsGenerated/Zelda_Links_Window.png",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Windows_Doors"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "Recipe": {
+    "Input": [
+      {
+        "Quantity": 1,
+        "ItemId": "Zelda_Rupee_Blue"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Windows_Doors"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "Group": "Stone",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "ParticleColor": "#615d44",
+    "BlockSoundSetId": "Stone",
+    "DrawType": "Model",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Master_Textures/Master_Wood_Items.png"
+      }
+    ],
+    "CustomModel": "Items/Windows_Doors/Zelda_TwoWideWindowFrame.blockymodel",
+    "PlacementSettings": {
+      "AllowRotationKey": true,
+      "RotationMode": "Default",
+      "BlockPreviewVisibility": "AlwaysVisible"
+    },
+    "VariantRotation": "NESW",
+    "HitboxType": "Zelda_OneByTwo"
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Rock"
+    },
+    {
+      "Id": "Rock_Stone"
+    }
+  ],
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "SubCategory": "Village",
+  "IconProperties": {
+    "Scale": 0.3,
+    "Rotation": [
+      3,
+      20,
+      0
+    ],
+    "Translation": [
+      11,
+      -87
+    ]
+  },
+  "Scale": 0.2
+}

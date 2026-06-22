@@ -1,0 +1,60 @@
+{
+  "ItemLevel": 1,
+  "MaxStack": 100,
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Misc"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "IconProperties": {
+    "Scale": 0.6,
+    "Rotation": [
+      9,
+      81,
+      16
+    ],
+    "Translation": [
+      -3,
+      -17
+    ]
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_Bomb.png",
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ],
+    "SubType": [
+      "Roof"
+    ]
+  },
+  "Scale": 0.8,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Rock_Stone",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Foundation"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  },
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Bomb.name"
+  },
+  "SubCategory": "Keys",
+  "Model": "Items/Misc/Zelda_Bomb.blockymodel",
+  "Texture": "Items/Misc/Bomb.png"
+}

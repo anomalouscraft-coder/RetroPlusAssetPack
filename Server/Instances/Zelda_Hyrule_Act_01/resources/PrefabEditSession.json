@@ -1,0 +1,56 @@
+{
+  "WorldName": "prefabEditor-AnomalousCraft",
+  "WorldArrivedFrom": "3cbe6b8e-aa66-4163-8507-e86fa8f915e1",
+  "TransformArrivedFrom": {
+    "X": 0.5,
+    "Y": 80.0,
+    "Z": 0.5,
+    "Pitch": 0.0,
+    "Yaw": 3.2416434288024902,
+    "Roll": 0.0
+  },
+  "WorldCreatorUUID": "43ef887d-f494-473f-9e7d-f36ddac3e129",
+  "SpawnPoint": [
+    238,
+    127,
+    271
+  ],
+  "LoadedPrefabMetadata": [
+    {
+      "Path": "C:\\Users\\plemo\\AppData\\Roaming\\Hytale\\UserData\\Mods\\Zelda\\Server\\Prefabs\\Zelda_Hyrule_Act_01.prefab.json",
+      "MinPoint": [
+        0,
+        55,
+        0
+      ],
+      "MaxPoint": [
+        238,
+        127,
+        271
+      ],
+      "AnchorPoint": [
+        119,
+        55,
+        135
+      ],
+      "PastePosition": [
+        119,
+        55,
+        135
+      ],
+      "AnchorEntityUuid": "94ff547e-2786-3817-b3b0-2c49866e0c6b",
+      "AnchorEntityPosition": [
+        119,
+        55,
+        135
+      ],
+      "OriginalFileAnchor": [
+        0,
+        0,
+        0
+      ],
+      "Uuid": "c18a5e43-7380-45fd-8d53-f5460d81c4ac",
+      "Dirty": true
+    }
+  ]
+}

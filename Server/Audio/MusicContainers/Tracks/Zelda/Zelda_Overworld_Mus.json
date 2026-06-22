@@ -1,0 +1,6 @@
+{
+  "Type": "SingleTrack",
+  "Track": "Music/_general/overworld.ogg",
+  "NameTranslationKey": "server.music.Zelda_Hyrule_Field_Music.name",
+  "LoopCount": 0
+}

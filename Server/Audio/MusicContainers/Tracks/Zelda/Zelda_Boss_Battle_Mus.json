@@ -1,0 +1,7 @@
+{
+  "Type": "SingleTrack",
+  "Track": "Music/Zelda/Boss_Battle_Music.ogg",
+  "Volume": 4,
+  "NameTranslationKey": "server.music.Zelda_Boss_Battle.name",
+  "LoopCount": 0
+}

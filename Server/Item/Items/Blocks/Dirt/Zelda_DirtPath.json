@@ -1,0 +1,103 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_DirtPath.name"
+  },
+  "ItemLevel": 1001,
+  "MaxStack": 100,
+  "Icon": "Icons/ItemsGenerated/Zelda_DirtPath.png",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Blocks"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Soil",
+  "Recipe": {
+    "Input": [
+      {
+        "Quantity": 1,
+        "ItemId": "Zelda_Rupee_Green"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Blocks"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Cube",
+    "Group": "Stone",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks"
+      }
+    },
+    "BlockParticleSetId": "Dirt",
+    "Textures": [
+      {
+        "Sides": "Items/Blocks/Dirt/Zelda_DirtPath_01.png",
+        "UpDown": "Items/Blocks/Dirt/Zelda_DirtPath_01.png",
+        "Weight": 100
+      },
+      {
+        "Sides": "Items/Blocks/Dirt/Zelda_DirtPath_01.png",
+        "UpDown": "Items/Blocks/Dirt/Zelda_DirtPath_02.png",
+        "Weight": 5
+      },
+      {
+        "Sides": "Items/Blocks/Dirt/Zelda_DirtPath_01.png",
+        "UpDown": "Items/Blocks/Dirt/Zelda_DirtPath_03.png",
+        "Weight": 4
+      },
+      {
+        "Sides": "Items/Blocks/Dirt/Zelda_DirtPath_01.png",
+        "UpDown": "Items/Blocks/Dirt/Zelda_DirtPath_04.png",
+        "Weight": 1
+      },
+      {
+        "Sides": "Items/Blocks/Dirt/Zelda_DirtPath_01.png",
+        "UpDown": "Items/Blocks/Dirt/Zelda_DirtPath_05.png",
+        "Weight": 3
+      },
+      {
+        "Sides": "Items/Blocks/Dirt/Zelda_DirtPath_01.png",
+        "UpDown": "Items/Blocks/Dirt/Zelda_DirtPath_06.png",
+        "Weight": 2
+      }
+    ],
+    "ParticleColor": "#615244",
+    "BlockSoundSetId": "Dirt",
+    "TransitionTexture": "Items/Blocks/Dirt/Transitions/Zelda_DirtPath_Transition.png",
+    "TransitionToGroups": [
+      "Gravel",
+      "Stone",
+      "Wood",
+      "Cobble"
+    ]
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Rock"
+    },
+    {
+      "Id": "Rock_Stone"
+    }
+  ],
+  "Tags": {
+    "Type": [
+      "Soil"
+    ],
+    "Family": [
+      "Dirt"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "SubCategory": "Dirt"
+}

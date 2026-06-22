@@ -1,0 +1,106 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Teleporter.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_Hyrule.png",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Teleporters"
+  ],
+  "BlockType": {
+    "DrawType": "Model",
+    "Material": "Solid",
+    "Opacity": "Transparent",
+    "CustomModel": "Items/Teleporters/InstanceTeleporter.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Teleporters/Cave_Opening_Hyrule.png",
+        "Weight": 1
+      }
+    ],
+    "HitboxType": "Zelda_Instance_Cave",
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "VariantRotation": "NESW",
+    "BlockEntity": {
+      "Components": {
+        "BlockMapMarker": {
+          "Name": "server.items.Forgotten_Temple_Portal_Enter.name",
+          "Icon": "Temple_Gateway.png"
+        }
+      }
+    },
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Bench"
+      }
+    },
+    "Interactions": {
+      "CollisionEnter": {
+        "Interactions": [
+          {
+            "Type": "TeleportInstance",
+            "InstanceName": "Zelda_Hyrule",
+            "PositionOffset": {
+              "X": 0,
+              "Y": 0,
+              "Z": 0
+            },
+            "Rotation": {
+              "Pitch": 0,
+              "Yaw": 0,
+              "Roll": 0
+            },
+            "PersonalReturnPoint": true,
+            "CloseOnBlockRemove": false,
+            "Next": {
+              "Type": "Simple",
+              "Effects": {
+                "LocalSoundEventId": "SFX_Portal_Neutral_Teleport_Local"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "ParticleColor": "#4f3723",
+    "CustomModelScale": 2,
+    "CubeShadingMode": "Flat"
+  },
+  "PlayerAnimationsId": "Block",
+  "Tags": {
+    "Type": [
+      "Portal"
+    ]
+  },
+  "Quality": "Technical",
+  "IconProperties": {
+    "Scale": 0.3,
+    "Rotation": [
+      16,
+      11,
+      0
+    ],
+    "Translation": [
+      13,
+      -37
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "Scale": 0.3,
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Zelda_Rupee_Green",
+        "Quantity": 100
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Categories": [
+          "Link_Teleporters"
+        ]
+      }
+    ]
+  }
+}

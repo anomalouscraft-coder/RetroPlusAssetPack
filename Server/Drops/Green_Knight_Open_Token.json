@@ -1,0 +1,17 @@
+{
+  "Container": {
+    "Type": "Multiple",
+    "Containers": [
+      {
+        "Type": "Droplist",
+        "DroplistId": "Green_Knight_Open_Token"
+      },
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Zelda_Open_Token"
+        }
+      }
+    ]
+  }
+}

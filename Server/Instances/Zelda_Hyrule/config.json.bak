@@ -1,0 +1,64 @@
+{
+  "Version": 4,
+  "UUID": {
+    "$binary": "OdxP+yvkSWaAkR1vshoBAg==",
+    "$type": "04"
+  },
+  "Seed": 1781186339451,
+  "SpawnProvider": {
+    "Id": "Global",
+    "SpawnPoint": {
+      "X": 201.5,
+      "Y": 114,
+      "Z": -101.5,
+      "Pitch": -12.622064590454102,
+      "Yaw": -154.1310577392578,
+      "Roll": 0.0
+    }
+  },
+  "WorldGen": {
+    "Type": "Void",
+    "Name": "Zelda_Dungeon_Act1",
+    "Tint": "#5b9e28",
+    "Environment": "Zelda_Peaceful_Env"
+  },
+  "WorldMap": {
+    "Type": "WorldGen"
+  },
+  "ChunkStorage": {
+    "Type": "Hytale"
+  },
+  "ChunkConfig": {},
+  "IsTicking": true,
+  "IsBlockTicking": true,
+  "IsPvpEnabled": false,
+  "IsFallDamageEnabled": true,
+  "IsGameTimePaused": true,
+  "GameTime": "0001-01-01T14:00:00Z",
+  "ForcedWeather": "Skylands_Mushroom_Forest_Cloudy",
+  "RequiredPlugins": {},
+  "GameMode": "Creative",
+  "IsSpawningNPC": true,
+  "IsSpawnMarkersEnabled": true,
+  "IsAllNPCFrozen": false,
+  "GameplayConfig": "ZeldaDungeons",
+  "IsCompassUpdating": true,
+  "IsSavingPlayers": false,
+  "IsUnloadingChunks": true,
+  "IsObjectiveMarkersEnabled": false,
+  "DeleteOnUniverseStart": false,
+  "DeleteOnRemove": false,
+  "DisabledFluidTickers": [],
+  "ResourceStorage": {
+    "Type": "Hytale"
+  },
+  "Death": {
+      "RespawnController": {
+        "Type": "HomeOrSpawnPoint"
+      },
+      "ItemsLossMode": "None",
+      "ItemsAmountLossPercentage": 0.0,
+      "ItemsDurabilityLossPercentage": 0.0
+    },
+  "Plugin": {}
+}

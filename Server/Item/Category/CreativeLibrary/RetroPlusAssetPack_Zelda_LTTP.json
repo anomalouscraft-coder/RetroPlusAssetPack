@@ -1,0 +1,364 @@
+{
+  "Icon": "Icons/ItemCategories/RetroPlus_Zelda.png",
+  "Order": 9,
+  "Children": [
+    {
+      "Id": "Blocks",
+      "Name": "server.items.ui.itemcategory.Retro_Blocks",
+      "Icon": "Icons/ItemCategories/Blocks.png",
+      "SubCategories": [
+        {
+          "Id": "Dirt",
+          "Name": "Dirt",
+          "Description": "Dirt and Grass",
+          "Order": 1
+        },
+        {
+          "Id": "Wood",
+          "Name": "Wood",
+          "Description": "Wood Planks",
+          "Order": 2
+        },
+        {
+          "Id": "Brick",
+          "Name": "Brick",
+          "Description": "Castle and Dungeon Bricks",
+          "Order": 4
+        },
+        {
+          "Id": "Stone",
+          "Name": "Stone",
+          "Description": "Stone Blocks",
+          "Order": 5
+        },
+        {
+          "Id": "Cobble",
+          "Name": "Cobble",
+          "Description": "Cobblestone",
+          "Order": 3
+        },
+        {
+          "Id": "Carpet",
+          "Name": "Carpet",
+          "Description": "Hylian Carpets",
+          "Order": 6
+        },
+        {
+          "Id": "Tile",
+          "Name": "Tile",
+          "Description": "Hylian Tile",
+          "Order": 7
+        },
+        {
+          "Id": "Plaster",
+          "Name": "Plaster",
+          "Description": "Plaster Gradients",
+          "Order": 8
+        },
+        {
+          "Id": "Castle",
+          "Name": "Castle",
+          "Description": "Castle Blocks",
+          "Order": 9
+        },
+        {
+          "Id": "Bridge",
+          "Name": "Bridge",
+          "Description": "Bridge Blocks",
+          "Order": 10
+        }
+      ]
+    },
+    {
+      "Id": "Walls",
+      "Name": "server.items.ui.itemcategory.Retro_Walls",
+      "Icon": "Icons/ItemCategories/Build-Walls.png",
+      "SubCategories": [
+        {
+          "Id": "CaveWalls",
+          "Name": "CaveWalls",
+          "Description": "Dirt and Cave Walls",
+          "Order": 1
+        },
+        {
+          "Id": "Village",
+          "Name": "Village",
+          "Description": "Village House Walls",
+          "Order": 2
+        },
+        {
+          "Id": "Castle",
+          "Name": "Castle",
+          "Description": "Castle and Dungeon Walls",
+          "Order": 3
+        },
+        {
+          "Id": "Corner",
+          "Name": "Corner",
+          "Description": "Corner Blocks",
+          "Order": 4
+        },
+        {
+          "Id": "Pillars",
+          "Name": "Pillars",
+          "Description": "Pillars",
+          "Order": 5
+        },
+        {
+          "Id": "Bridge",
+          "Name": "Bridge",
+          "Description": "Bridge Walls",
+          "Order": 6
+        },
+        {
+          "Id": "Railing",
+          "Name": "Railing",
+          "Description": "Railings",
+          "Order": 7
+        },
+        {
+          "Id": "Hedges",
+          "Name": "Hedges",
+          "Description": "Hedges",
+          "Order": 8
+        }
+      ],
+      "Order": 1
+    },
+    {
+      "Id": "Roof",
+      "Name": "server.items.ui.itemcategory.Retro_Roof",
+      "Icon": "Icons/ItemCategories/Build-Roofs.png",
+      "SubCategories": [
+        {
+          "Id": "Simple",
+          "Name": "Simple",
+          "Description": "Simple Roof can double as a bridge",
+          "Order": 1
+        },
+        {
+          "Id": "Castle",
+          "Name": "Castle",
+          "Description": "Castle and Palace Roof items",
+          "Order": 3
+        },
+        {
+          "Id": "Village",
+          "Name": "Village",
+          "Description": "Village Roofs",
+          "Order": 2
+        }
+      ],
+      "Order": 2
+    },
+    {
+      "Id": "Stairs",
+      "Name": "server.items.ui.itemcategory.Retro_Stairs",
+      "Icon": "Icons/ItemCategories/Build-Stairs.png",
+      "SubCategories": [
+        {
+          "Id": "Outside",
+          "Name": "Outside Stairs",
+          "Description": "Stairs for Outside"
+        },
+        {
+          "Id": "Dungeon",
+          "Name": "Dungeon Stairs",
+          "Description": "Stairs for Dungeons"
+        }
+      ],
+      "Order": 3
+    },
+    {
+      "Id": "Windows_Doors",
+      "Name": "server.items.ui.itemcategory.Retro_Windows_Doors",
+      "Icon": "Icons/ItemCategories/Doors.png",
+      "SubCategories": [
+        {
+          "Id": "DFrames",
+          "Name": "Dungeon Door Frames",
+          "Description": "Door Frames for Dungeons",
+          "Order": 2
+        },
+        {
+          "Id": "DWalls",
+          "Name": "Dungeon Door Wall",
+          "Description": "Walls With Doors",
+          "Order": 3
+        },
+        {
+          "Id": "Village",
+          "Name": "Village Windows And Doors",
+          "Description": "Windows and Doors Designed for Village Houses",
+          "Order": 4
+        },
+        {
+          "Id": "Windows",
+          "Name": "Windows and Doors",
+          "Description": "Actual Windows and doors not just the frame",
+          "Order": 1
+        }
+      ],
+      "Order": 4
+    },
+    {
+      "Id": "Nature",
+      "Name": "server.items.ui.itemcategory.Retro_Nature",
+      "Icon": "Icons/ItemCategories/Natural-Vegetal.png",
+      "SubCategories": [
+        {
+          "Id": "Barrier",
+          "Name": "Barrier",
+          "Description": "Land Barriers",
+          "Order": 1
+        },
+        {
+          "Id": "Bushes",
+          "Name": "Bushes",
+          "Description": "Bushes",
+          "Order": 3
+        },
+        {
+          "Id": "Stones",
+          "Name": "Stones",
+          "Description": "Rocks, Stones, and Boulders",
+          "Order": 2
+        },
+        {
+          "Id": "Trees",
+          "Name": "Trees",
+          "Description": "Trees Large and Small",
+          "Order": 4
+        },
+        {
+          "Id": "Misc",
+          "Name": "Random Nature",
+          "Description": "Random Nature Items",
+          "Order": 5
+        }
+      ],
+      "Order": 5
+    },
+    {
+      "Id": "Outside_Deco",
+      "Name": "server.items.ui.itemcategory.Retro_Outside_Deco",
+      "Icon": "Icons/ItemCategories/Signs.png",
+      "SubCategories": [
+        {
+          "Id": "Village",
+          "Name": "Village",
+          "Description": "Outside Village Deco",
+          "Order": 1
+        },
+        {
+          "Id": "Castle",
+          "Name": "Castle",
+          "Description": "Outside Castle Deco",
+          "Order": 2
+        },
+        {
+          "Id": "Exploration",
+          "Name": "Exploration",
+          "Description": "Things you would see in the wilderness",
+          "Order": 3
+        }
+      ],
+      "Order": 7
+    },
+    {
+      "Id": "Inside_Deco",
+      "Name": "server.items.ui.itemcategory.Retro_Inside_Deco",
+      "Icon": "Icons/ItemCategories/Shelves.png",
+      "SubCategories": [
+        {
+          "Id": "Village",
+          "Name": "Village",
+          "Description": "Village House Deco",
+          "Order": 1
+        },
+        {
+          "Id": "Castle",
+          "Name": "Castle",
+          "Description": "Castle Deco",
+          "Order": 2
+        },
+        {
+          "Id": "Floor",
+          "Name": "Floor",
+          "Description": "Floor Edging",
+          "Order": 3
+        },
+        {
+          "Id": "Misc",
+          "Name": "Misc",
+          "Description": "Map Tools",
+          "Order": 4
+        }
+      ],
+      "Order": 6
+    },
+    {
+      "Id": "Teleporters",
+      "Name": "server.items.ui.itemcategory.Retro_Teleporters",
+      "Icon": "Icons/ItemCategories/Portal.png",
+      "SubCategories": [
+        {
+          "Id": "Doors",
+          "Name": "Doorways",
+          "Description": "Doorway Style Teleporters"
+        },
+        {
+          "Id": "Holes",
+          "Name": "Holes",
+          "Description": "Teleporters that you fall into"
+        }
+      ],
+      "Order": 8
+    },
+    {
+      "Id": "Misc",
+      "Name": "server.items.ui.itemcategory.Retro_Misc",
+      "Icon": "Icons/ItemCategories/Natural-Ore.png",
+      "SubCategories": [
+        {
+          "Id": "Rupees",
+          "Name": "Rupees",
+          "Description": "Rupees"
+        },
+        {
+          "Id": "Hearts",
+          "Name": "Hearts",
+          "Description": "Hearts"
+        },
+        {
+          "Id": "Medallions",
+          "Name": "Magic Medallions",
+          "Description": "Magical Medallions (Not Functional)"
+        },
+        {
+          "Id": "SevenCrystals",
+          "Name": "Seven Crystals",
+          "Description": "The seven Maiden Crystals"
+        },
+        {
+          "Id": "Keys",
+          "Name": "Keys",
+          "Description": "Keys"
+        },
+        {
+          "Id": "TreasureChests",
+          "Name": "TreasureChests",
+          "Description": "TreasureChests"
+        }
+      ],
+      "Order": 9
+    },
+    {
+      "Id": "Weapons",
+      "Name": "server.items.ui.itemcategory.Retro_Weapons",
+      "Icon": "Icons/ItemCategories/Items-Weapons.png"
+    }
+  ],
+  "Name": "Retro Zelda",
+  "Id": "Retro_Zelda"
+}

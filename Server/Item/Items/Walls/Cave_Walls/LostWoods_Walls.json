@@ -1,0 +1,159 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_LostWoods_Wall.name"
+  },
+  "ItemLevel": 14,
+  "MaxStack": 100,
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Walls"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "CustomModel": "Items/Walls/Cave_Walls/Lost_Woods_Wall.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Walls/Cave_Walls/Swampcliff.png",
+        "Weight": 3
+      }
+    ],
+    "Group": "Roof",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks",
+        "ItemId": "Rock_Stone_Cobble_Roof_Steep"
+      }
+    },
+    "VariantRotation": "NESW",
+    "BlockParticleSetId": "Stone",
+    "Supporting": {
+      "Down": [
+        {}
+      ],
+      "North": [
+        {}
+      ]
+    },
+    "ParticleColor": "#94713a",
+    "BlockSoundSetId": "Stone",
+    "State": {
+      "Definitions": {
+        "Corner_Right": {
+          "CustomModel": "Items/Walls/Cave_Walls/Lost_Woods_Wall_Right_Corner.blockymodel",
+          "HitboxType": "Cliff_Type2_No_Clip",
+          "FlipType": "OrthogonalInverse",
+          "Supporting": {
+            "Down": [
+              {}
+            ]
+          }
+        },
+        "Corner_Left": {
+          "CustomModel": "Items/Walls/Cave_Walls/Lost_Woods_Wall_Left_Corner.blockymodel",
+          "HitboxType": "Cliff_Type2_No_Clip",
+          "FlipType": "Orthogonal",
+          "Supporting": {
+            "Down": [
+              {}
+            ]
+          }
+        },
+        "Inverted_Corner_Right": {
+          "CustomModel": "Items/Walls/Cave_Walls/Lost_Woods_Wall_Right_Inverted.blockymodel",
+          "HitboxType": "Cliff_Type2_No_Clip",
+          "FlipType": "OrthogonalInverse",
+          "Supporting": {
+            "Down": [
+              {}
+            ]
+          }
+        },
+        "Inverted_Corner_Left": {
+          "CustomModel": "Items/Walls/Cave_Walls/Lost_Woods_Wall_Left_Inverted.blockymodel",
+          "HitboxType": "Cliff_Type2_No_Clip",
+          "FlipType": "Orthogonal",
+          "Supporting": {
+            "Down": [
+              {}
+            ]
+          }
+        }
+      }
+    },
+    "ConnectedBlockRuleSet": {
+      "Type": "Roof",
+      "Regular": {
+        "Straight": {
+          "State": "default"
+        },
+        "Corner_Right": {
+          "State": "Corner_Right"
+        },
+        "Corner_Left": {
+          "State": "Corner_Left"
+        },
+        "Inverted_Corner_Right": {
+          "State": "Inverted_Corner_Right"
+        },
+        "Inverted_Corner_Left": {
+          "State": "Inverted_Corner_Left"
+        }
+      },
+      "MaterialName": "Roof_Steep"
+    },
+    "HitboxType": "Cliff_Type2_No_Clip",
+    "Light": {
+      "Radius": 0,
+      "Color": "#544"
+    }
+  },
+  "IconProperties": {
+    "Scale": 0.2,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      0,
+      -63
+    ]
+  },
+  "Icon": "Icons/ItemsGenerated/LostWoods_Walls.png",
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ],
+    "SubType": [
+      "Roof"
+    ]
+  },
+  "Scale": 0.2,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "SubCategory": "CaveWalls",
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Rock_Stone",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Walls"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  }
+}

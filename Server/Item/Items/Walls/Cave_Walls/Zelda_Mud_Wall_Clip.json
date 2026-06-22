@@ -1,0 +1,182 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Mud_Wall_Clip.name"
+  },
+  "ItemLevel": 19,
+  "MaxStack": 100,
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Walls"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "CustomModel": "Items/Walls/Cave_Walls/New_Rock_Face.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Walls/Cave_Walls/Zelda_Mud_Wall.png",
+        "Weight": 1
+      },
+      {
+        "Texture": "Items/Walls/Cave_Walls/Zelda_Mud_Wall_2.png",
+        "Weight": 1
+      },
+      {
+        "Texture": "Items/Walls/Cave_Walls/Zelda_Mud_Wall_3.png",
+        "Weight": 1
+      },
+      {
+        "Texture": "Items/Walls/Cave_Walls/Zelda_Mud_Wall_4.png",
+        "Weight": 1
+      },
+      {
+        "Texture": "Items/Walls/Cave_Walls/Zelda_Mud_Wall_5.png"
+      },
+      {
+        "Texture": "Items/Walls/Cave_Walls/Zelda_Mud_Wall_6.png"
+      },
+      {
+        "Texture": "Items/Walls/Cave_Walls/Zelda_Mud_Wall_7.png"
+      },
+      {
+        "Texture": "Items/Walls/Cave_Walls/Zelda_Mud_Wall_8.png"
+      }
+    ],
+    "Group": "Roof",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks",
+        "ItemId": "Zelda_Mud_Wall_Clip"
+      }
+    },
+    "VariantRotation": "NESW",
+    "BlockParticleSetId": "Stone",
+    "Supporting": {
+      "Down": [
+        {}
+      ],
+      "North": [
+        {}
+      ]
+    },
+    "ParticleColor": "#615d44",
+    "BlockSoundSetId": "Stone",
+    "State": {
+      "Definitions": {
+        "Corner_Right": {
+          "CustomModel": "Items/Walls/Cave_Walls/New_Rock_Face_Corner_Right.blockymodel",
+          "HitboxType": "Cliff_Type1",
+          "FlipType": "OrthogonalInverse",
+          "Supporting": {
+            "Down": [
+              {}
+            ]
+          }
+        },
+        "Corner_Left": {
+          "CustomModel": "Items/Walls/Cave_Walls/New_Rock_Face_Corner_Left.blockymodel",
+          "HitboxType": "Cliff_Type1",
+          "FlipType": "Orthogonal",
+          "Supporting": {
+            "Down": [
+              {}
+            ]
+          }
+        },
+        "Inverted_Corner_Right": {
+          "CustomModel": "Items/Walls/Cave_Walls/New_Rock_Face_Inverted_Right.blockymodel",
+          "HitboxType": "Cliff_Type1",
+          "FlipType": "OrthogonalInverse",
+          "Supporting": {
+            "Down": [
+              {}
+            ]
+          }
+        },
+        "Inverted_Corner_Left": {
+          "CustomModel": "Items/Walls/Cave_Walls/New_Rock_Face_Inverted_Left.blockymodel",
+          "HitboxType": "Cliff_Type1",
+          "FlipType": "Orthogonal",
+          "Supporting": {
+            "Down": [
+              {}
+            ]
+          }
+        }
+      }
+    },
+    "ConnectedBlockRuleSet": {
+      "Type": "Roof",
+      "Regular": {
+        "Straight": {
+          "State": "default"
+        },
+        "Corner_Right": {
+          "State": "Corner_Right"
+        },
+        "Corner_Left": {
+          "State": "Corner_Left"
+        },
+        "Inverted_Corner_Right": {
+          "State": "Inverted_Corner_Right"
+        },
+        "Inverted_Corner_Left": {
+          "State": "Inverted_Corner_Left"
+        }
+      },
+      "MaterialName": "Roof_Steep"
+    },
+    "HitboxType": "Cliff_Type1",
+    "Light": {
+      "Color": "#544"
+    }
+  },
+  "IconProperties": {
+    "Scale": 0.2,
+    "Rotation": [
+      0,
+      21,
+      0
+    ],
+    "Translation": [
+      0,
+      -63
+    ]
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_Mud_Wall_Clip.png",
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ],
+    "SubType": [
+      "Roof"
+    ]
+  },
+  "Scale": 0.2,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "SubCategory": "CaveWalls",
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Rock_Stone",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Walls"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  }
+}

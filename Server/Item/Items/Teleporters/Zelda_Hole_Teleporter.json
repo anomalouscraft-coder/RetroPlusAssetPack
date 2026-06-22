@@ -1,0 +1,78 @@
+{
+  "Icon": "Icons/ItemsGenerated/Zelda_Hole_Teleporter.png",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Teleporters"
+  ],
+  "MaxStack": 10,
+  "PlayerAnimationsId": "Block",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "CustomModel": "Items/Teleporters/Hole_Teleporter.blockymodel",
+    "Flags": {
+      "IsUsable": true
+    },
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Benches"
+      }
+    },
+    "BlockEntity": {
+      "Components": {
+        "Teleporter": {
+          "WarpNameWordList": "Runes"
+        },
+        "TrackedPlacement": {}
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "ParticleColor": "#4e534c",
+    "VariantRotation": "NESW",
+    "HitboxType": "Zelda_Cave_Entrance",
+    "CustomModelScale": 1.9,
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Teleporters/Zelda_Hole_Portal.png"
+      }
+    ]
+  },
+  "IconProperties": {
+    "Scale": 0.4,
+    "Rotation": [
+      34,
+      14,
+      0
+    ],
+    "Translation": [
+      18,
+      -17
+    ]
+  },
+  "ItemLevel": 30,
+  "Recipe": {
+    "TimeSeconds": 2,
+    "Input": [
+      {
+        "ItemId": "Zelda_Rupee_Red",
+        "Quantity": 2
+      }
+    ],
+    "OutputQuantity": 1,
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Teleporters"
+        ]
+      }
+    ]
+  },
+  "Quality": "Rare",
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Teleporter.name"
+  },
+  "Scale": 0.2
+}

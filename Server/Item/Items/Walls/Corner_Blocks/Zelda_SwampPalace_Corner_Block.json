@@ -1,0 +1,93 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_SwampPalace_Corner_Block.name"
+  },
+  "ItemLevel": 14,
+  "MaxStack": 100,
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Walls"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "CustomModel": "Items/Walls/Corners/Zelda_Corner_Block_Model_Bricks.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Walls/Castle/Tall/Swamp_Palace_Tall.png",
+        "Weight": 3
+      }
+    ],
+    "Group": "Roof",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks"
+      }
+    },
+    "VariantRotation": "NESW",
+    "BlockParticleSetId": "Stone",
+    "Supporting": {
+      "Down": [
+        {}
+      ],
+      "North": [
+        {}
+      ]
+    },
+    "ParticleColor": "#94713a",
+    "BlockSoundSetId": "Stone",
+    "Light": {
+      "Radius": 0,
+      "Color": "#600"
+    },
+    "CustomModelScale": 1
+  },
+  "IconProperties": {
+    "Scale": 0.6,
+    "Rotation": [
+      5,
+      45,
+      5
+    ],
+    "Translation": [
+      1,
+      -18
+    ]
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_SwampPalace_Corner_Block.png",
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ],
+    "SubType": [
+      "Roof"
+    ]
+  },
+  "Scale": 1,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "SubCategory": "Corner",
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Rock_Stone",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Walls"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  }
+}

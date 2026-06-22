@@ -1,0 +1,105 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Village_House_Wall.name"
+  },
+  "ItemLevel": 3,
+  "MaxStack": 100,
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Inside_Deco"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "CustomModel": "Items/Decore_Inside/Village/Zelda_FirePlace.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Decore_Inside/Village/FirePlace.png",
+        "Weight": 20
+      }
+    ],
+    "Group": "Roof",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks",
+        "ItemId": "Rock_Stone_Cobble_Roof_Steep"
+      }
+    },
+    "VariantRotation": "NESW",
+    "BlockParticleSetId": "Stone",
+    "Supporting": {
+      "Down": [
+        {}
+      ],
+      "North": [
+        {}
+      ]
+    },
+    "ParticleColor": "#94713a",
+    "BlockSoundSetId": "Campfire",
+    "State": {
+      "Definitions": {}
+    },
+    "HitboxType": "Zelda_Village_FirePlace",
+    "CustomModelScale": 2,
+    "Particles": [
+      {
+        "SystemId": "Campfire_New_Cartoon",
+        "TargetNodeName": "Target"
+      }
+    ],
+    "CustomModelAnimation": "Items/Decore_Inside/Village/Zelda_Fireplace_Animation.blockyanim",
+    "Looping": true,
+    "Light": {
+      "Color": "#fff"
+    }
+  },
+  "IconProperties": {
+    "Scale": 0.3,
+    "Rotation": [
+      15,
+      21,
+      0
+    ],
+    "Translation": [
+      3,
+      -39
+    ]
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_Village_FirePlace.png",
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ],
+    "SubType": [
+      "Roof"
+    ]
+  },
+  "Scale": 0.2,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "Recipe": {
+    "Input": [
+      {
+        "Quantity": 1,
+        "ItemId": "Zelda_Rupee_Red"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Deco"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  },
+  "SubCategory": "Village"
+}

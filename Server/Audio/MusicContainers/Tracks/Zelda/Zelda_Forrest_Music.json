@@ -1,0 +1,7 @@
+{
+  "Type": "SingleTrack",
+  "Track": "Music/Zelda/Forrest_Music.ogg",
+  "Volume": 4,
+  "NameTranslationKey": "server.music.Zelda_Forrest_Music.name",
+  "LoopCount": 0
+}

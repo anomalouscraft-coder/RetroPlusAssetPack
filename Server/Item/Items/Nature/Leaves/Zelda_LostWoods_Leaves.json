@@ -1,0 +1,150 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Leaves.name"
+  },
+  "ItemLevel": 24,
+  "MaxStack": 100,
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Nature"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "CustomModel": "Items/Nature/Leaves/Leaves.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Nature/Leaves/Leaf_01.png",
+        "Weight": 5
+      },
+      {
+        "Texture": "Items/Nature/Leaves/Leaf_02.png",
+        "Weight": 5
+      },
+      {
+        "Texture": "Items/Nature/Leaves/Leaf_03.png",
+        "Weight": 5
+      },
+      {
+        "Texture": "Items/Nature/Leaves/Leaf_04.png",
+        "Weight": 5
+      },
+      {
+        "Texture": "Items/Nature/Leaves/Leaf_05.png",
+        "Weight": 3
+      },
+      {
+        "Texture": "Items/Nature/Leaves/Leaf_06.png",
+        "Weight": 3
+      },
+      {
+        "Texture": "Items/Nature/Leaves/Leaf_07.png",
+        "Weight": 3
+      },
+      {
+        "Texture": "Items/Nature/Leaves/Leaf_08.png",
+        "Weight": 3
+      },
+      {
+        "Texture": "Items/Nature/Leaves/Leaf_09.png",
+        "Weight": 3
+      },
+      {
+        "Texture": "Items/Nature/Leaves/Leaf_10.png",
+        "Weight": 3
+      },
+      {
+        "Texture": "Items/Nature/Leaves/Leaf_11.png",
+        "Weight": 2
+      },
+      {
+        "Texture": "Items/Nature/Leaves/Leaf_12.png",
+        "Weight": 2
+      },
+      {
+        "Texture": "Items/Nature/Leaves/Leaf_13.png",
+        "Weight": 2
+      },
+      {
+        "Texture": "Items/Nature/Leaves/Leaf_14.png",
+        "Weight": 2
+      },
+      {
+        "Texture": "Items/Nature/Leaves/Leaf_15.png",
+        "Weight": 1
+      }
+    ],
+    "Group": "Roof",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks",
+        "ItemId": "Rock_Stone_Cobble_Roof_Steep"
+      }
+    },
+    "VariantRotation": "NESW",
+    "BlockParticleSetId": "Stone",
+    "Supporting": {
+      "Down": [
+        {}
+      ],
+      "North": [
+        {}
+      ]
+    },
+    "ParticleColor": "#916834",
+    "BlockSoundSetId": "Stone",
+    "HitboxType": "Zelda_LostWoods_Leaves",
+    "CustomModelScale": 1,
+    "Light": {
+      "Color": "#544"
+    }
+  },
+  "IconProperties": {
+    "Scale": 2,
+    "Rotation": [
+      63,
+      37,
+      28
+    ],
+    "Translation": [
+      8,
+      7
+    ]
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_LostWoods_Leaves.png",
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ],
+    "SubType": [
+      "Roof"
+    ]
+  },
+  "Scale": 0.6,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "SubCategory": "Misc",
+  "Recipe": {
+    "Input": [
+      {
+        "Quantity": 1,
+        "ItemId": "Zelda_Rupee_Green"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Nature"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  }
+}

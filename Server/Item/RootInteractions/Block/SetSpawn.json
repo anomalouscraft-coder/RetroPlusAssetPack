@@ -1,0 +1,20 @@
+{
+  "id": "custom:set_spawn_interaction",
+  "root_interaction": {
+    "entry_point": "hytale:on_block_interact",
+    "cooldown": {
+      "id": "spawn_setter_cooldown",
+      "cooldown": 2.0
+    },
+    "actions": [
+      {
+        "type": "hytale:execute_command",
+        "command": "spawn set --position {context.target.x} {context.target.y} {context.target.z} --world {context.world.name}"
+      },
+      {
+        "type": "hytale:play_sound",
+        "sound_id": "hytale:ui_checkpoint_register"
+      }
+    ]
+  }
+}

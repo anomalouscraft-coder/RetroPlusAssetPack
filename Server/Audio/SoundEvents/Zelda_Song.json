@@ -1,0 +1,19 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/crystal.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": 0,
+        "MaxPitch": 0
+      },
+      "StartDelay": 0,
+      "Volume": -10
+    }
+  ],
+  "PreventSoundInterruption": false,
+  "Volume": -10,
+  "Parent": "SFX_Attn_Quiet",
+  "StartAttenuationDistance": 4
+}

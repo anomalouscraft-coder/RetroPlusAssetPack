@@ -1,0 +1,91 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Tree_Yellow.name"
+  },
+  "ItemLevel": 16,
+  "MaxStack": 100,
+  "Icon": "Icons/ItemsGenerated/Zelda_Tree_Yellow.png",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Nature"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "Recipe": {
+    "Input": [
+      {
+        "Quantity": 1,
+        "ItemId": "Zelda_Rupee_Blue"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Nature"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "Group": "Stone",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks"
+      }
+    },
+    "BlockParticleSetId": "Leaves_Round",
+    "ParticleColor": "#a9a96b",
+    "BlockSoundSetId": "Stone",
+    "DrawType": "Model",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Nature/Trees/Zelda_Tree_Master_Texture.png"
+      }
+    ],
+    "CustomModel": "Items/Nature/Trees/Zelda_Tree_Yellow.blockymodel",
+    "PlacementSettings": {
+      "AllowRotationKey": true,
+      "RotationMode": "Default",
+      "BlockPreviewVisibility": "AlwaysVisible"
+    },
+    "VariantRotation": "NESW",
+    "CustomModelScale": 4,
+    "HitboxType": "Zelda_Tree_Prototype"
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Rock"
+    },
+    {
+      "Id": "Rock_Stone"
+    }
+  ],
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "SubCategory": "Trees",
+  "IconProperties": {
+    "Scale": 0.3,
+    "Rotation": [
+      19,
+      19,
+      8
+    ],
+    "Translation": [
+      4,
+      -38
+    ]
+  },
+  "Scale": 0.1
+}

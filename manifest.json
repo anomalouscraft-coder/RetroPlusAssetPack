@@ -1,0 +1,21 @@
+{
+  "Group": "AnomalousCraft",
+  "Name": "RetroPlusAssetPack",
+  "Version": "1.0.8",
+  "Description": "Modern Take on Retro Video Game Blocks and Textures in an Expanding Asset Library. Create Maps of your favorite Retro Video Games!",
+  "Authors": [
+    {
+      "Name": "HindsightVisionary",
+      "Email": "AnomalousCraft@gmail.com",
+      "Url": ""
+    }
+  ],
+  "Website": "",
+  "ServerVersion": ">=0.5.6 <0.6.0",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "LoadBefore": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": true,
+  "SubPlugins": []
+}

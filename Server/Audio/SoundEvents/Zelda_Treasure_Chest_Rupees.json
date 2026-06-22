@@ -1,0 +1,47 @@
+{
+  "Parent": "SFX_Attn_Moderate",
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Items/Chest/Chest_Wooden_Open_01.ogg"
+      ]
+    },
+    {
+      "Files": [
+        "Sounds/Zelda_Treasure.ogg"
+      ],
+      "StartDelay": 0.5,
+      "Volume": -20
+    },
+    {
+      "Files": [
+        "Sounds/UI/Inventory/Drag_Items_Gems_Stereo.ogg"
+      ],
+      "StartDelay": 1.7
+    },
+    {
+      "Files": [
+        "Sounds/UI/Inventory/Drag_Items_Gems_Stereo.ogg"
+      ],
+      "StartDelay": 1.9
+    },
+    {
+      "Files": [
+        "Sounds/UI/Inventory/Drag_Items_Gems_Stereo.ogg"
+      ],
+      "StartDelay": 2.1
+    },
+    {
+      "Files": [
+        "Sounds/UI/Inventory/Drag_Items_Gems_Stereo.ogg"
+      ],
+      "StartDelay": 2.3
+    },
+    {
+      "Files": [
+        "Sounds/UI/Inventory/Drag_Items_Gems_Stereo.ogg"
+      ],
+      "StartDelay": 2.5
+    }
+  ]
+}

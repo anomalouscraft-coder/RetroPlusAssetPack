@@ -1,0 +1,103 @@
+{
+  "DisplayNameKey": "server.barter.klops_merchant.title",
+  "RefreshInterval": {
+    "Days": 1
+  },
+  "RestockHour": 6,
+  "TradeSlots": [
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Zelda_Health_Heart",
+          "Quantity": 10
+        },
+        "Input": [
+          {
+            "ItemId": "Zelda_Rupee_Green",
+            "Quantity": 30
+          }
+        ],
+        "Stock": 99
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Zelda_Heart_Container_Piece"
+        },
+        "Input": [
+          {
+            "ItemId": "Zelda_Rupee_Green",
+            "Quantity": 50
+          }
+        ],
+        "Stock": 99
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Zelda_Heart_Container_Full"
+        },
+        "Input": [
+          {
+            "ItemId": "Zelda_Rupee_Green",
+            "Quantity": 100
+          }
+        ],
+        "Stock": 99
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Zelda_Bomb",
+          "Quantity": 3
+        },
+        "Input": [
+          {
+            "ItemId": "Zelda_Rupee_Green",
+            "Quantity": 50
+          }
+        ],
+        "Stock": 99
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Zelda_Rupee_Green",
+          "Quantity": 25
+        },
+        "Input": [
+          {
+            "ItemId": "Zelda_Rupee_Blue",
+            "Quantity": 5
+          }
+        ],
+        "Stock": 99
+      }
+    },
+    {
+      "Type": "Fixed",
+      "Trade": {
+        "Output": {
+          "ItemId": "Zelda_Rupee_Green",
+          "Quantity": 100
+        },
+        "Input": [
+          {
+            "ItemId": "Zelda_Rupee_Red",
+            "Quantity": 5
+          }
+        ],
+        "Stock": 99
+      }
+    }
+  ]
+}

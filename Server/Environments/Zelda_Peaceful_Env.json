@@ -1,0 +1,346 @@
+{
+  "WaterTint": "#1e7065",
+  "Tags": {
+    "HyrulePeaceful": []
+  },
+  "WeatherForecasts": {
+    "0": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 10
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 1
+      }
+    ],
+    "1": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 10
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 1
+      }
+    ],
+    "2": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 10
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 1
+      }
+    ],
+    "3": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 10
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 1
+      }
+    ],
+    "4": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 10
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 1
+      }
+    ],
+    "5": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 10
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 1
+      }
+    ],
+    "6": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 10
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 1
+      }
+    ],
+    "7": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 10
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 1
+      }
+    ],
+    "8": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 10
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 1
+      }
+    ],
+    "9": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 10
+      }
+    ],
+    "10": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 10
+      }
+    ],
+    "11": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 10
+      }
+    ],
+    "12": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 10
+      }
+    ],
+    "13": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 10
+      }
+    ],
+    "14": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 10
+      }
+    ],
+    "15": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 10
+      }
+    ],
+    "16": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 10
+      }
+    ],
+    "17": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 10
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 1
+      }
+    ],
+    "18": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 10
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 1
+      }
+    ],
+    "19": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 10
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 1
+      }
+    ],
+    "20": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 10
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 1
+      }
+    ],
+    "21": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 10
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 1
+      }
+    ],
+    "22": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 10
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 1
+      }
+    ],
+    "23": [
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Heavy_Rain",
+        "Weight": 10
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule_Morning_Evening",
+        "Weight": 1
+      },
+      {
+        "WeatherId": "Zelda_City_Of_Hyrule",
+        "Weight": 1
+      }
+    ]
+  },
+  "SpawnDensity": 0.5,
+  "BlockModificationAllowed": false
+}

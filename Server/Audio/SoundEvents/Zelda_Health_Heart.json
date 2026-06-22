@@ -1,0 +1,19 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/CreativePlay/Default/EyedropperSelect_Stereo.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": 0,
+        "MaxPitch": 0
+      },
+      "StartDelay": 0
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": -12,
+  "Parent": "SFX_Attn_Quiet",
+  "StartAttenuationDistance": 4,
+  "Pitch": -4.128
+}

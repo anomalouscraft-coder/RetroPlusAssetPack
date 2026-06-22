@@ -1,0 +1,8 @@
+{
+  "Type": "SingleTrack",
+  "Track": "Music/_general/crystal.ogg",
+  "Volume": -10,
+  "NameTranslationKey": "server.music.Zelda_Rescue_Song.name",
+  "LoopCount": 0,
+  "TransitionType": "Immediate"
+}

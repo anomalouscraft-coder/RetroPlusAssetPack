@@ -1,0 +1,99 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Medallion_Quake.name",
+    "Description": "server.items.Zelda_Medallion_Quake.description"
+  },
+  "ItemLevel": 3,
+  "MaxStack": 25,
+  "Icon": "Icons/ItemsGenerated/Zelda_Medallion_Quake.png",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Misc"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Rock_Stone",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Artifacts"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Group": "Stone",
+    "Flags": {},
+    "BlockParticleSetId": "Crystal",
+    "ParticleColor": "#007c75",
+    "BlockSoundSetId": "Crystal",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Misc/Medallion_Quake.png"
+      }
+    ],
+    "CustomModel": "Items/Misc/Medalions.blockymodel",
+    "CustomModelScale": 0.5,
+    "Looping": true,
+    "Support": {
+      "All": [
+        {
+          "FaceType": "Full",
+          "Support": "Ignored"
+        }
+      ]
+    },
+    "VariantRotation": "NESW",
+    "RandomRotation": "None",
+    "Gathering": {
+      "Harvest": {
+        "ItemId": "Zelda_Medallion_Quake"
+      }
+    },
+    "HitboxType": "Zelda_Medallion_Ether",
+    "CustomModelAnimation": "Items/Misc/Medallion_Animation.blockyanim"
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Rock"
+    },
+    {
+      "Id": "Rock_Stone"
+    }
+  ],
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Items_Gems",
+  "IconProperties": {
+    "Scale": 0.4,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      1,
+      -67
+    ]
+  },
+  "UsePlayerAnimations": true,
+  "Scale": 0.5,
+  "SubCategory": "Medallions"
+}

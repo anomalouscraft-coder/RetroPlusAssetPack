@@ -1,0 +1,32 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Rupee_Blue.name"
+  },
+  "Variant": true,
+  "Parent": "Zelda_Rupee_Blue",
+  "ItemLevel": 1,
+  "Icon": "Icons/ItemsGenerated/Zelda_Rupee_Blue.png",
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Zelda_Rupee_Green",
+        "Quantity": 5
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Zelda_Rupee_Blue",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "LinksWorkbench",
+        "Categories": [
+          "Link_Rupees"
+        ]
+      }
+    ]
+  }
+}

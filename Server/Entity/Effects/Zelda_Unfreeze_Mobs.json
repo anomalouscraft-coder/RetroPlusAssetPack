@@ -1,0 +1,6 @@
+{
+  "Infinite": true,
+  "RemovalBehavior": "Complete",
+  "ValueType": "Absolute",
+  "OverlapBehavior": "Ignore"
+}

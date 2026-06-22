@@ -1,0 +1,32 @@
+{
+  "Appearance": "Zelda_Pot_Model",
+  "SticksVertically": false,
+  "MuzzleVelocity": 30,
+  "TerminalVelocity": 30,
+  "Gravity": 30,
+  "Bounciness": 0,
+  "ImpactSlowdown": 0.2,
+  "TimeToLive": 4,
+  "WaterHitImpulseLoss": 0.4,
+  "WaterTerminalVelocityMultiplier": 0.35,
+  "Density": 1100,
+  "Damage": 15,
+  "DeathEffectsOnHit": true,
+  "DeadTime": 0,
+  "HitParticles": {
+    "SystemId": "Block_Hit_Clay",
+    "Color": "#683d3d",
+    "Scale": 2
+  },
+  "DepthShot": 1,
+  "HorizontalCenterShot": 0.1,
+  "BounceSoundEventId": "SFX_Clay_Pot_Large_Walk",
+  "HitSoundEventId": "SFX_Clay_Pot_Large_Hit",
+  "MissSoundEventId": "SFX_Clay_Pot_Large_Hit",
+  "DeadTimeMiss": 0,
+  "DeathParticles": {
+    "SystemId": "Block_Break_Clay",
+    "Color": "#6b5151"
+  },
+  "DeathSoundEventId": "SFX_Clay_Pot_Large_Break"
+}

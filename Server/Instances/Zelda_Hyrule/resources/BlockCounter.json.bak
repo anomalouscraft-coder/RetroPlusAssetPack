@@ -1,0 +1,9 @@
+{
+  "BlockPlacementCounts": {
+    "Zelda_TeleBox": 1,
+    "*Zelda_Cave_Entrance_State_Definitions_Active": 0,
+    "Zelda_Cave_Entrance": 32,
+    "Zelda_Hole_Teleporter": 2,
+    "Zelda_Path_Teleporter": 6
+  }
+}

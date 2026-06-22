@@ -1,0 +1,60 @@
+{
+  "ItemLevel": 2,
+  "MaxStack": 100,
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Misc"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "IconProperties": {
+    "Scale": 0.6,
+    "Rotation": [
+      39,
+      133,
+      206
+    ],
+    "Translation": [
+      17,
+      17
+    ]
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_Big_Key.png",
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ],
+    "SubType": [
+      "Roof"
+    ]
+  },
+  "Scale": 0.4,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Rock_Stone",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Foundation"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  },
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Boss_Key.name"
+  },
+  "SubCategory": "Keys",
+  "Model": "Items/Misc/Zelda_Boss_Key.blockymodel",
+  "Texture": "Items/Misc/Zelda_Chest_Treasure.png"
+}

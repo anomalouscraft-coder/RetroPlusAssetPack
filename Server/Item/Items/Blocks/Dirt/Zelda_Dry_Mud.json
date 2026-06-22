@@ -1,0 +1,81 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Dry_Mud.name"
+  },
+  "ItemLevel": 1010,
+  "MaxStack": 100,
+  "Icon": "Icons/ItemsGenerated/Zelda_Dry_Mud.png",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Blocks"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Soil_Mud",
+  "Recipe": {
+    "Input": [
+      {
+        "Quantity": 1,
+        "ItemId": "Zelda_Rupee_Green"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Blocks"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Cube",
+    "Group": "Stone",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "Textures": [
+      {
+        "Weight": 1,
+        "All": "Items/Blocks/Dirt/Zelda_Dry_Mud_Dirt.png"
+      },
+      {
+        "All": "Items/Blocks/Dirt/Zelda_Dry_Mud_Dirt_Alt.png",
+        "Weight": 2
+      }
+    ],
+    "ParticleColor": "#615d44",
+    "BlockSoundSetId": "Mud",
+    "TransitionTexture": "Items/Blocks/Dirt/Transitions/Zelda_Mud_Transition.png",
+    "TransitionToGroups": [
+      "Soil",
+      "Stone",
+      "Cobble",
+      "Wood"
+    ]
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Rock"
+    },
+    {
+      "Id": "Rock_Stone"
+    }
+  ],
+  "Tags": {
+    "Type": [
+      "Soil"
+    ],
+    "Family": [
+      "Dirt"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "SubCategory": "Dirt"
+}

@@ -1,0 +1,17 @@
+{
+  "Type": "Charging",
+  "DisplayProgress": false,
+  "Next": {
+    "0": "Weapon_Sword_Primary_Chain",
+    "0.2": {
+      "Type": "Replace",
+      "Var": "Weapon_Sword_Signature_Vortexstrike_Spin",
+      "DefaultOk": true,
+      "DefaultValue": {
+        "Interactions": [
+          "Zelda_Fighters_Sword_Primary_StaminaCondition"
+        ]
+      }
+    }
+  }
+}

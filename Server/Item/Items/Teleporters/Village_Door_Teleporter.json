@@ -1,0 +1,154 @@
+{
+  "Icon": "Icons/ItemsGenerated/Village_Door_Teleporter.png",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Teleporters"
+  ],
+  "MaxStack": 10,
+  "PlayerAnimationsId": "Block",
+  "Interactions": {
+    "Secondary": {
+      "Interactions": [
+        "Teleporter_Place"
+      ],
+      "Settings": {
+        "Creative": {}
+      }
+    },
+    "Pick": {
+      "Interactions": [
+        {
+          "Type": "OpenCustomUI",
+          "Settings": {
+            "Creative": {}
+          },
+          "Page": {
+            "Id": "Teleporter",
+            "Mode": "Warp"
+          }
+        }
+      ],
+      "Settings": {
+        "Creative": {}
+      }
+    }
+  },
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "CustomModel": "Items/Windows_Doors/Village_Door.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Windows_Doors/Zelda_Door_Village.png",
+        "Weight": 1
+      }
+    ],
+    "Flags": {
+      "IsUsable": true
+    },
+    "BlockParticleSetId": "Wood",
+    "BlockSoundSetId": "Stone",
+    "State": {
+      "Definitions": {
+        "Active": {
+          "Interactions": {
+            "CollisionEnter": {
+              "Cooldown": {
+                "Cooldown": 1
+              },
+              "Interactions": [
+                {
+                  "Type": "Teleporter",
+                  "Particle": "Teleport",
+                  "Next": {
+                    "Type": "ApplyEffect",
+                    "EffectId": "Portal_Teleport",
+                    "Effects": {
+                      "WorldSoundEventId": "SFX_Door_Lumberjack_Open"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "Interactions": {
+      "Use": {
+        "Interactions": [
+          {
+            "Type": "Teleporter",
+            "Next": {
+              "Type": "ApplyEffect",
+              "EffectId": "Portal_Teleport"
+            }
+          }
+        ]
+      }
+    },
+    "ParticleColor": "#49391c",
+    "VariantRotation": "NESW",
+    "HitboxType": "Zelda_Village_Door",
+    "CustomModelScale": 1,
+    "BlockEntity": {
+      "Components": {
+        "Teleporter": {
+          "WarpNameWordList": "Zelda",
+          "IsCustomName": false
+        }
+      }
+    },
+    "InteractionHint": " ",
+    "Support": {
+      "Down": [
+        {
+          "FaceType": "Full"
+        }
+      ]
+    },
+    "IgnoreSupportWhenPlaced": true,
+    "PlacementSettings": {
+      "AllowRotationKey": true,
+      "PlaceInEmptyBlocks": true,
+      "AllowBreakReplace": false
+    }
+  },
+  "IconProperties": {
+    "Scale": 0.3,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      -13,
+      -46
+    ]
+  },
+  "ItemLevel": 30,
+  "Recipe": {
+    "TimeSeconds": 2,
+    "Input": [
+      {
+        "ItemId": "Zelda_Rupee_Red",
+        "Quantity": 2
+      }
+    ],
+    "OutputQuantity": 1,
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Teleporters"
+        ]
+      }
+    ]
+  },
+  "Quality": "Rare",
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Teleporter.name"
+  },
+  "Scale": 0.2
+}

@@ -1,0 +1,163 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Dry_Dirt_Wall_Stairs_Base.name"
+  },
+  "ItemLevel": 14,
+  "MaxStack": 100,
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Stairs"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "CustomModel": "Items/Walls/Cave_Walls/New_Rock_Face_Stairs_Base.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Walls/Cave_Walls/Cliff_Stair.png",
+        "Weight": 3
+      }
+    ],
+    "Group": "Roof",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks",
+        "ItemId": "Zelda_Dry_Dirt_Wall_No_Clip"
+      }
+    },
+    "VariantRotation": "NESW",
+    "BlockParticleSetId": "Stone",
+    "Supporting": {
+      "Down": [
+        {}
+      ],
+      "North": [
+        {}
+      ]
+    },
+    "ParticleColor": "#94713a",
+    "BlockSoundSetId": "Stone",
+    "State": {
+      "Definitions": {
+        "Corner_Right": {
+          "CustomModel": "Items/Walls/Cave_Walls/New_Rock_Face_Corner_Right.blockymodel",
+          "HitboxType": "Cliff_Type2_No_Clip",
+          "FlipType": "OrthogonalInverse",
+          "Supporting": {
+            "Down": [
+              {}
+            ]
+          }
+        },
+        "Corner_Left": {
+          "CustomModel": "Items/Walls/Cave_Walls/New_Rock_Face_Corner_Left.blockymodel",
+          "HitboxType": "Cliff_Type2_No_Clip",
+          "FlipType": "Orthogonal",
+          "Supporting": {
+            "Down": [
+              {}
+            ]
+          }
+        },
+        "Inverted_Corner_Right": {
+          "CustomModel": "Items/Walls/Cave_Walls/New_Rock_Face_Inverted_Right.blockymodel",
+          "HitboxType": "Cliff_Type2_No_Clip",
+          "FlipType": "OrthogonalInverse",
+          "Supporting": {
+            "Down": [
+              {}
+            ]
+          }
+        },
+        "Inverted_Corner_Left": {
+          "CustomModel": "Items/Walls/Cave_Walls/New_Rock_Face_Inverted_Left.blockymodel",
+          "HitboxType": "Cliff_Type2_No_Clip",
+          "FlipType": "Orthogonal",
+          "Supporting": {
+            "Down": [
+              {}
+            ]
+          }
+        }
+      }
+    },
+    "ConnectedBlockRuleSet": {
+      "Type": "Roof",
+      "Regular": {
+        "Straight": {
+          "State": "default"
+        },
+        "Corner_Right": {
+          "State": "Corner_Right"
+        },
+        "Corner_Left": {
+          "State": "Corner_Left"
+        },
+        "Inverted_Corner_Right": {
+          "State": "Inverted_Corner_Right"
+        },
+        "Inverted_Corner_Left": {
+          "State": "Inverted_Corner_Left"
+        }
+      },
+      "MaterialName": "Roof_Steep"
+    },
+    "HitboxType": "Zelda_Dry_Drit_Wall_Stairs_Base",
+    "Light": {
+      "Radius": 0,
+      "Color": "#544"
+    },
+    "CustomModelScale": 1,
+    "MovementSettings": {
+      "IsClimbable": true
+    }
+  },
+  "IconProperties": {
+    "Scale": 0.16,
+    "Rotation": [
+      15,
+      6,
+      0
+    ],
+    "Translation": [
+      0,
+      -63
+    ]
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_Dry_Drit_Wall_Stairs_Base.png",
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ],
+    "SubType": [
+      "Roof"
+    ]
+  },
+  "Scale": 0.2,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "SubCategory": "Outside",
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Rock_Stone",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Walls"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  }
+}

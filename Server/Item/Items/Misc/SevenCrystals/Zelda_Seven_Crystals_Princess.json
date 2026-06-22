@@ -1,0 +1,103 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Crystal_Princess.name",
+    "Description": "server.items.Zelda_Crystal_Princess.description"
+  },
+  "ItemLevel": 5,
+  "MaxStack": 100,
+  "Icon": "Icons/ItemsGenerated/Zelda_Seven_Crystals_Princess.png",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Misc"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Rock_Stone",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Artifacts"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Group": "Stone",
+    "Flags": {},
+    "BlockParticleSetId": "Crystal",
+    "ParticleColor": "#007c75",
+    "BlockSoundSetId": "Crystal",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Misc/07_Zelda_Turtle_Rock.png"
+      }
+    ],
+    "CustomModel": "Items/Misc/Zelda_Seven_Crystals.blockymodel",
+    "CustomModelScale": 1,
+    "Looping": true,
+    "Support": {
+      "Down": [
+        {
+          "FaceType": "Full"
+        }
+      ]
+    },
+    "CustomModelAnimation": "Items/Misc/Zelda_Crystal_Animation.blockyanim",
+    "Light": {
+      "Color": "#266"
+    },
+    "VariantRotation": "NESW",
+    "Effect": [
+      "None"
+    ],
+    "RandomRotation": "None",
+    "Gathering": {
+      "Harvest": {
+        "ItemId": "Zelda_Seven_Crystals_Princess"
+      }
+    },
+    "HitboxType": "Zelda_Seven_Crystals_Princess"
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Rock"
+    },
+    {
+      "Id": "Rock_Stone"
+    }
+  ],
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Items_Gems",
+  "IconProperties": {
+    "Scale": 0.55,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      -0.6,
+      -43.7
+    ]
+  },
+  "UsePlayerAnimations": true,
+  "SubCategory": "SevenCrystals"
+}

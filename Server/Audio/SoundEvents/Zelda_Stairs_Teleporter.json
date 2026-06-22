@@ -1,0 +1,43 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Tools/Hatchet/Hatchet_T2_Impact_06.ogg"
+      ],
+      "RandomSettings": {
+        "MinPitch": 0,
+        "MaxPitch": 0
+      },
+      "StartDelay": 0,
+      "Volume": -10,
+      "Looping": false,
+      "RoundRobinHistorySize": 0
+    },
+    {
+      "Files": [
+        "Sounds/Tools/Hatchet/Hatchet_T2_Impact_05.ogg"
+      ],
+      "StartDelay": 0.3,
+      "Volume": -15
+    },
+    {
+      "Files": [
+        "Sounds/Tools/Hatchet/Hatchet_T2_Impact_06.ogg"
+      ],
+      "StartDelay": 0.6,
+      "Volume": -20
+    },
+    {
+      "Files": [
+        "Sounds/Tools/Hatchet/Hatchet_T2_Impact_05.ogg"
+      ],
+      "StartDelay": 0.9,
+      "Volume": -25
+    }
+  ],
+  "PreventSoundInterruption": true,
+  "Volume": 4.72,
+  "Parent": "SFX_Attn_Quiet",
+  "StartAttenuationDistance": 4,
+  "Pitch": -6.24
+}

@@ -1,0 +1,131 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Pot.name",
+    "Description": ""
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_Pot.png",
+  "Set": "Rock_Stone",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Inside_Deco"
+  ],
+  "Interactions": {
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "Condition",
+          "Crouching": false,
+          "Next": "Zelda_Pot_Throw",
+          "Failed": "Block_Secondary",
+          "RequiredGameMode": "Adventure"
+        }
+      ]
+    }
+  },
+  "InteractionVars": {
+    "Item_Throw_Projectile": {
+      "Interactions": [
+        {
+          "Parent": "Item_Throw_Projectile",
+          "ProjectileId": "Rubble_Stone"
+        }
+      ]
+    }
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Items/Misc/Zelda_Pot.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Misc/Zelda_Pots.png",
+        "Weight": 3
+      }
+    ],
+    "Group": "Stone",
+    "Flags": {},
+    "RandomRotation": "None",
+    "Gathering": {
+      "UseDefaultDropWhenPlaced": false,
+      "Breaking": {
+        "GatherType": "Clay",
+        "DropList": {
+          "Container": {
+            "Type": "Droplist",
+            "DroplistId": "Container_Zelda_Pot"
+          }
+        }
+      },
+      "Harvest": {
+        "DropList": "Container_Zelda_Pot",
+        "ItemId": "Zelda_Pot"
+      },
+      "Soft": {
+        "DropList": "Container_Zelda_Pot"
+      }
+    },
+    "BlockParticleSetId": "Clay",
+    "ParticleColor": "#855c3e",
+    "BlockSoundSetId": "Clay_Pot_Large",
+    "VariantRotation": "NESW",
+    "CustomModelScale": 1.25,
+    "HitboxType": "Zelda_Pot",
+    "Support": {
+      "Down": [
+        {
+          "FaceType": "Full",
+          "Support": "Ignored"
+        }
+      ]
+    },
+    "PlacementSettings": {
+      "AllowRotationKey": true,
+      "PlaceInEmptyBlocks": true
+    }
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Rubble"
+    }
+  ],
+  "PlayerAnimationsId": "Item",
+  "Tags": {
+    "Type": [
+      "Rubble",
+      "Flint"
+    ]
+  },
+  "MaxStack": 100,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "DropOnDeath": true,
+  "Scale": 0.5,
+  "IconProperties": {
+    "Scale": 0.58823,
+    "Rotation": [
+      43,
+      0,
+      0
+    ],
+    "Translation": [
+      12,
+      -18
+    ]
+  },
+  "SubCategory": "Village",
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Zelda_Rupee_Blue"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Categories": [
+          "Link_Deco"
+        ]
+      }
+    ]
+  },
+  "ItemLevel": 1
+}

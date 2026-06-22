@@ -1,0 +1,125 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Bush.name",
+    "Description": ""
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_Bush.png",
+  "Set": "Rock_Stone",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Nature"
+  ],
+  "Interactions": {
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "Condition",
+          "RequiredGameMode": "Adventure",
+          "Crouching": false,
+          "Next": "Item_Throw",
+          "Failed": "Block_Secondary"
+        }
+      ]
+    }
+  },
+  "InteractionVars": {
+    "Item_Throw_Projectile": {
+      "Interactions": [
+        {
+          "Parent": "Item_Throw_Projectile",
+          "ProjectileId": "Rubble_Stone"
+        }
+      ]
+    }
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Items/Nature/Bushes/Zelda_Bushes.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Nature/Bushes/ZeldaBush.png",
+        "Weight": 1
+      }
+    ],
+    "Group": "Stone",
+    "Flags": {},
+    "RandomRotation": "None",
+    "Gathering": {
+      "Soft": {
+        "DropList": "Container_Zelda_Bushes"
+      },
+      "Harvest": {
+        "DropList": "Container_Zelda_Bushes"
+      },
+      "UseDefaultDropWhenPlaced": false,
+      "Breaking": {
+        "GatherType": "Plants",
+        "DropList": "Container_Zelda_Bushes"
+      }
+    },
+    "BlockParticleSetId": "Leaves_Round",
+    "Support": {
+      "Down": [
+        {
+          "FaceType": "Full"
+        }
+      ]
+    },
+    "ParticleColor": "#298d0a",
+    "BlockSoundSetId": "Bush",
+    "CustomModelScale": 2.5,
+    "HitboxType": "Zelda_Bush",
+    "CustomModelAnimation": "Items/Nature/Bushes/ZeldaBush.blockyanim",
+    "Looping": true,
+    "Light": {
+      "Color": "#131"
+    },
+    "IgnoreSupportWhenPlaced": true
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Rubble"
+    }
+  ],
+  "PlayerAnimationsId": "Item",
+  "Tags": {
+    "Type": [
+      "Rubble",
+      "Flint"
+    ]
+  },
+  "MaxStack": 100,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "SubCategory": "Bushes",
+  "DropOnDeath": true,
+  "IconProperties": {
+    "Scale": 0.9,
+    "Rotation": [
+      25,
+      50,
+      25
+    ],
+    "Translation": [
+      8,
+      -9
+    ]
+  },
+  "Scale": 0.4,
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Zelda_Rupee_Green"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Categories": [
+          "Link_Nature"
+        ]
+      }
+    ]
+  },
+  "ItemLevel": 3
+}

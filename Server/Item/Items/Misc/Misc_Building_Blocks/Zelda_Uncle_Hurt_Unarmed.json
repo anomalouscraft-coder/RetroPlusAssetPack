@@ -1,0 +1,113 @@
+{
+  "ItemLevel": 27,
+  "MaxStack": 100,
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Misc"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Group": "Roof",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks",
+        "ItemId": "Rock_Stone_Cobble_Roof_Steep"
+      }
+    },
+    "VariantRotation": "NESW",
+    "BlockParticleSetId": "Stone",
+    "Supporting": {
+      "Down": [
+        {}
+      ],
+      "North": [
+        {}
+      ]
+    },
+    "ParticleColor": "#916834",
+    "BlockSoundSetId": "Stone",
+    "CustomModelScale": 0.51,
+    "Light": {
+      "Color": "#544"
+    },
+    "CustomModel": "NPC/Links_Uncle.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "NPC/Uncle_Skin.png"
+      }
+    ],
+    "State": {
+      "Definitions": {
+        "Default": {},
+        "Unarmed": {
+          "CustomModel": "NPC/Links_Uncle.blockymodel"
+        }
+      }
+    },
+    "Looping": true,
+    "CustomModelAnimation": "NPC/Idle.blockyanim",
+    "Interactions": {
+      "Use": {
+        "Interactions": [
+          {
+            "Type": "Simple",
+            "Effects": {}
+          }
+        ]
+      }
+    }
+  },
+  "IconProperties": {
+    "Scale": 0.3,
+    "Rotation": [
+      28,
+      0,
+      0
+    ],
+    "Translation": [
+      -2,
+      -37
+    ]
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_Uncle_Hurt_Unarmed.png",
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ],
+    "SubType": [
+      "Roof"
+    ]
+  },
+  "Scale": 0.2,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Rock_Stone",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Foundation"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  },
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Uncle_Unarmed.name"
+  },
+  "SubCategory": "Misc",
+  "Variant": true
+}

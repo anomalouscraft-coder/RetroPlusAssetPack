@@ -1,0 +1,7 @@
+{
+  "Type": "SingleTrack",
+  "Track": "Music/Zelda/Hyrule_Castle.ogg",
+  "Volume": 4,
+  "NameTranslationKey": "server.music.Zelda_Hyrule_Castle.name",
+  "LoopCount": 0
+}

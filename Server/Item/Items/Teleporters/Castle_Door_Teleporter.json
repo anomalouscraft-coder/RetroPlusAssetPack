@@ -1,0 +1,130 @@
+{
+  "Icon": "Icons/ItemsGenerated/Castle_Door_Teleporter.png",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Teleporters"
+  ],
+  "MaxStack": 10,
+  "PlayerAnimationsId": "Block",
+  "Interactions": {
+    "Secondary": {
+      "Interactions": [
+        "Teleporter_Place"
+      ],
+      "Settings": {
+        "Creative": {}
+      }
+    },
+    "Pick": {
+      "Interactions": [
+        {
+          "Type": "OpenCustomUI",
+          "Settings": {
+            "Creative": {}
+          },
+          "Page": {
+            "Id": "Teleporter",
+            "Mode": "Warp"
+          }
+        }
+      ],
+      "Settings": {
+        "Creative": {}
+      }
+    }
+  },
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "CustomModel": "Items/Teleporters/Castle_Door_Teleporter.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Windows_Doors/Castle_Door.png",
+        "Weight": 1
+      }
+    ],
+    "Flags": {
+      "IsUsable": true
+    },
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Benches"
+      }
+    },
+    "BlockEntity": {
+      "Components": {
+        "Teleporter": {
+          "WarpNameWordList": "Zelda",
+          "IsCustomName": false
+        }
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "State": {
+      "Definitions": {
+        "Active": {
+          "Interactions": {
+            "CollisionEnter": {
+              "Cooldown": {
+                "Cooldown": 1
+              },
+              "Interactions": [
+                {
+                  "Type": "Teleporter",
+                  "Particle": "Teleport",
+                  "Next": {
+                    "Type": "ApplyEffect",
+                    "EffectId": "Door_Stairs_Teleport",
+                    "Effects": {
+                      "WorldSoundEventId": "SFX_Player_Climb_Up"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "Interactions": {
+      "Use": {
+        "Interactions": [
+          {
+            "Type": "Teleporter",
+            "Next": {
+              "Type": "ApplyEffect",
+              "EffectId": "Door_Stairs_Teleport"
+            }
+          }
+        ]
+      }
+    },
+    "ParticleColor": "#49391c",
+    "VariantRotation": "NESW",
+    "HitboxType": "Castle_Door_Teleporter",
+    "CustomModelScale": 1,
+    "InteractionHint": "Enter The Castle",
+    "IgnoreSupportWhenPlaced": true,
+    "InteractionHitboxType": "Castle_Door_Teleporter"
+  },
+  "ParticleColor": "#4e534c",
+  "VariantRotation": "NESW",
+  "HitboxType": "Passage_Stairs",
+  "CustomModelScale": 2,
+  "Scale": 0.3,
+  "IconProperties": {
+    "Scale": 0.2,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      -16,
+      -69
+    ]
+  },
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Castle_Door_Teleporter.name"
+  }
+}

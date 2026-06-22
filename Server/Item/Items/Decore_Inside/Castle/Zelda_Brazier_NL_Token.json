@@ -1,0 +1,122 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Low_Brazier.name"
+  },
+  "PlayerAnimationsId": "Block",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Inside_Deco"
+  ],
+  "Set": "Furniture_Castle",
+  "Icon": "Icons/ItemsGenerated/Zelda_Brazier_Non_Lit.png",
+  "IconProperties": {
+    "Scale": 0.7,
+    "Rotation": [
+      8,
+      11,
+      0
+    ],
+    "Translation": [
+      9,
+      -16
+    ]
+  },
+  "BlockType": {
+    "BlockParticleSetId": "Stone",
+    "CustomModel": "Items/Decore_Inside/Castle/Zelda_Low_Brazier.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Decore_Inside/Castle/Zelda_Braziers.png",
+        "Weight": 1
+      }
+    ],
+    "DrawType": "Model",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks"
+      }
+    },
+    "HitboxType": "Zelda_Brazier",
+    "Material": "Solid",
+    "Opacity": "Transparent",
+    "Support": {
+      "Down": [
+        {
+          "FaceType": "Full"
+        }
+      ]
+    },
+    "Supporting": {
+      "Up": [
+        {}
+      ]
+    },
+    "BlockSoundSetId": "Brazier",
+    "Interactions": {
+      "Use": {
+        "Interactions": [
+          {
+            "Type": "ModifyInventory",
+            "ItemToRemove": {
+              "Id": "Zelda_Lamp"
+            },
+            "Next": {
+              "Type": "AddItem",
+              "ItemId": "Zelda_Open_Token",
+              "Quantity": 1,
+              "Effects": {
+                "LocalSoundEventId": "SFX_Flame_Ignite"
+              }
+            },
+            "Failed": {
+              "Type": "SendMessage",
+              "Message": "You need the LAMP to light this fire"
+            },
+            "ItemToAdd": {
+              "Id": "Zelda_Lamp"
+            }
+          }
+        ]
+      }
+    },
+    "ParticleColor": "#615d44",
+    "InteractionHint": "server.interactionHints.turnoff",
+    "CustomModelScale": 1.6
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Fuel"
+    },
+    {
+      "Id": "Charcoal"
+    }
+  ],
+  "Tags": {
+    "Type": [
+      "Furniture"
+    ],
+    "Family": [
+      "Village"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "Scale": 0.3,
+  "SubCategory": "Castle",
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Zelda_Rupee_Red"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Categories": [
+          "Link_Deco"
+        ]
+      }
+    ]
+  },
+  "ItemLevel": 5,
+  "Variant": true
+}

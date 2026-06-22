@@ -1,0 +1,75 @@
+{
+  "$Comment": "This instanced world spawns a Default Flat world from the Hytale Generator prototype",
+  "RequiredPlugins": {},
+  "ChunkStorage": {
+    "Type": "Hytale"
+  },
+  "GameMode": "Adventure",
+  "IsPvpEnabled": True,
+  "IsSpawningNPC": true,
+  "GameTime": "0001-01-01T07:00:00Z",
+  "UUID": {
+    "$binary": "MX/lJFP/Qa2HySFTOqXqHg==",
+    "$type": "04"
+  },
+  "GameplayConfig": "Default",
+  "IsCompassUpdating": true,
+  "IsTicking": true,
+  "IsGameTimePaused": false,
+  "IsObjectiveMarkersEnabled": true,
+  "IsAllNPCFrozen": false,
+  "IsSavingPlayers": true,
+  "WorldGen": {
+    "Type": "Void",
+    "Environment": "Env_Zone1_Forests"
+  },
+  "GameTime": "0001-01-13T19:00:00.001716613Z",
+    "ForcedWeather": "Zone3_Northern_Lights",
+    "ClientEffects": {
+      "SunHeightPercent": 100.0,
+      "SunAngleDegrees": 0.0,
+      "BloomIntensity": 0.30000001192092896,
+      "BloomPower": 8.0,
+      "SunIntensity": 0.25,
+      "SunshaftIntensity": 0.30000001192092896,
+      "SunshaftScaleFactor": 4.0
+    },
+  "SpawnProvider": {
+    "Id": "Global",
+    "SpawnPoint": {
+      "X": -0.64,
+      "Y": 93,
+      "Z": -0.921,
+      "Pitch": -0.131,
+      "Yaw": -3.124,
+      "Roll": 0.0
+    }
+  },
+   "Death": {
+      "RespawnController": {
+        "Type": "HomeOrSpawnPoint"
+      },
+      "ItemsLossMode": "None",
+      "ItemsAmountLossPercentage": 10.0,
+      "ItemsDurabilityLossPercentage": 10.0
+    },
+  "IsSpawnMarkersEnabled": true,
+  "DeleteOnRemove": false,
+  "Version": 2,
+  "Plugin": {
+    "Instance": {
+      "RemovalConditions": [],
+      "PreventReconnection": false,
+      "Discovery": {
+        "TitleKey": "server.instances.zelda_hyrule_foundation.title",
+        "SubtitleKey": "server.instances.zelda_foundation.subtitle",
+        "Display": true,
+        "AlwaysDisplay": true,
+        "Major": true,
+        "Duration": 4.0,
+        "FadeInDuration": 1.5,
+        "FadeOutDuration": 1.5
+      }
+    }
+  }
+}

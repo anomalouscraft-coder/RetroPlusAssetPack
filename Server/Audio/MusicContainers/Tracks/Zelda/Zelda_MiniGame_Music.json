@@ -1,0 +1,7 @@
+{
+  "Type": "SingleTrack",
+  "Track": "Music/Zelda/Zelda_GuessingGame_Music.ogg",
+  "Volume": -10,
+  "NameTranslationKey": "server.music.Zelda_MiniGame_Music.name",
+  "TransitionType": "Immediate"
+}

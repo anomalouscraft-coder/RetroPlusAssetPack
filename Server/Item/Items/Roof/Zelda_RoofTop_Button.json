@@ -1,0 +1,116 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Rooftop_Button.name",
+    "Description": ""
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_RoofTop_Button.png",
+  "Set": "Rock_Stone",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Roof"
+  ],
+  "Interactions": {
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "Condition",
+          "RequiredGameMode": "Adventure",
+          "Crouching": false,
+          "Next": "Item_Throw",
+          "Failed": "Block_Secondary"
+        }
+      ]
+    }
+  },
+  "InteractionVars": {
+    "Item_Throw_Projectile": {
+      "Interactions": [
+        {
+          "Parent": "Item_Throw_Projectile",
+          "ProjectileId": "Rubble_Stone"
+        }
+      ]
+    }
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Items/Roof/Zelda_Rooftop_Button.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Master_Textures/Master_Wood_Items.png",
+        "Weight": 1
+      }
+    ],
+    "Group": "Stone",
+    "Flags": {},
+    "RandomRotation": "YawStep1",
+    "Gathering": {
+      "Soft": {
+        "ItemId": "Zelda_RoofTop_Button"
+      },
+      "Harvest": {
+        "ItemId": "Zelda_RoofTop_Button"
+      },
+      "UseDefaultDropWhenPlaced": true
+    },
+    "BlockParticleSetId": "Wood",
+    "Support": {
+      "Down": [
+        {
+          "FaceType": "Full"
+        }
+      ]
+    },
+    "ParticleColor": "#76502c",
+    "BlockSoundSetId": "Wood",
+    "CustomModelScale": 0.8,
+    "HitboxType": "Zelda_RoofTop_Button"
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Rubble"
+    }
+  ],
+  "PlayerAnimationsId": "Item",
+  "Tags": {
+    "Type": [
+      "Rubble",
+      "Flint"
+    ]
+  },
+  "MaxStack": 100,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "SubCategory": "Village",
+  "DropOnDeath": true,
+  "IconProperties": {
+    "Scale": 0.7,
+    "Rotation": [
+      25,
+      16,
+      0
+    ],
+    "Translation": [
+      -1,
+      -6
+    ]
+  },
+  "Scale": 1,
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Zelda_Rupee_Green",
+        "Quantity": 2
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Categories": [
+          "Link_Roof"
+        ]
+      }
+    ]
+  },
+  "ItemLevel": 17
+}

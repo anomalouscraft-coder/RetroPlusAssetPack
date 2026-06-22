@@ -1,0 +1,13 @@
+{
+  "Model": "NPC_Spawn_Marker",
+  "NPCs": [
+    {
+      "Name": "Zelda_Hyrule_Knight_Red",
+      "Weight": 100,
+      "SpawnAfterGameTime": "P1D"
+    }
+  ],
+  "ExclusionRadius": 15,
+  "MaxDropHeight": 4,
+  "DeactivationDistance": 100
+}

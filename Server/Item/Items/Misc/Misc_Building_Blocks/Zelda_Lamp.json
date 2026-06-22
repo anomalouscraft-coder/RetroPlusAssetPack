@@ -1,0 +1,49 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Lamp.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_Lamp.png",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Misc"
+  ],
+  "PlayerAnimationsId": "Item",
+  "Tags": {
+    "Type": [
+      "Deco"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Wood",
+  "SubCategory": "Keys",
+  "Model": "Items/Misc/Zelda_Lamp.blockymodel",
+  "Texture": "Items/Misc/Zelda_Lamp.png",
+  "Light": {
+    "Color": "#da5",
+    "Radius": 8
+  },
+  "Utility": {
+    "Usable": true
+  },
+  "IconProperties": {
+    "Scale": 0.8,
+    "Rotation": [
+      0,
+      40,
+      0
+    ],
+    "Translation": [
+      0,
+      -15.0
+    ]
+  },
+  "Scale": 1,
+  "Particles": [
+    {
+      "SystemId": "Torch_Fire",
+      "TargetNodeName": "flame",
+      "Scale": 0.2,
+      "PositionOffset": {
+        "Y": 0.1
+      }
+    }
+  ]
+}

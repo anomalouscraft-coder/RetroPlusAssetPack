@@ -1,0 +1,991 @@
+{
+  "version": 8,
+  "blockIdVersion": 11,
+  "anchorX": 0,
+  "anchorY": 0,
+  "anchorZ": 0,
+  "blocks": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "name": "Zelda_Chest1_Random",
+      "filler": 1023
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "name": "Zelda_Chest1_Random",
+      "filler": 31
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "name": "Zelda_Chest1_Random",
+      "filler": 992
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "name": "Zelda_Chest1_Random"
+    }
+  ],
+  "fluids": [
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "name": "Empty",
+      "level": 0
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "name": "Empty",
+      "level": 0
+    }
+  ],
+  "entities": [
+    {
+      "Components": {
+        "Transform": {
+          "Position": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.0,
+            "Roll": 0.0
+          }
+        },
+        "TriggerVolume": {
+          "Shape": {
+            "Type": "Box",
+            "Min": {
+              "X": -1.0,
+              "Y": -1.0,
+              "Z": -1.0
+            },
+            "Max": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Effects": [
+            {
+              "Type": "ReplaceBlockType",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "FromBlockTypes": [
+                "Zelda_Small_Chest",
+                "Zelda_Chest1_Random",
+                "Zelda_Chest2_Random",
+                "Zelda_Chest3_Random"
+              ],
+              "ToBlockType": "Zelda_Chest_Heart_Chance",
+              "Bounds": "Shape",
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "Offset": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              }
+            },
+            {
+              "Type": "GiveItem",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "Item": "Zelda_Health_Heart",
+              "Quantity": 3,
+              "OverflowBehavior": "DropRemainder"
+            },
+            {
+              "Type": "PlaySound",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "SoundEvent": "Zelda_Treasure_Chest",
+              "Volume": 1.0,
+              "Pitch": 1.0
+            },
+            {
+              "Type": "PlayVfx",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "ParticleSystem": "ForgottenTemple_Spark_Spiral",
+              "Offset": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "AtEntity": true,
+              "Scale": 1.0,
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Duration": 1.0
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 1.0,
+              "MatchKey": "Destroy",
+              "MatchValue": "",
+              "Radius": 1.0,
+              "Center": "Volume"
+            }
+          ],
+          "Enabled": true,
+          "TargetTypes": [
+            "Player"
+          ],
+          "Tags": {
+            "Choice7": "Empty",
+            "Destroy": "Empty"
+          },
+          "KeepLoaded": false,
+          "PrefabIndex": 0
+        }
+      }
+    },
+    {
+      "Components": {
+        "Transform": {
+          "Position": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.0,
+            "Roll": 0.0
+          }
+        },
+        "TriggerVolume": {
+          "Shape": {
+            "Type": "Box",
+            "Min": {
+              "X": -1.0,
+              "Y": -1.0,
+              "Z": -1.0
+            },
+            "Max": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Effects": [
+            {
+              "Type": "ReplaceBlockType",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "FromBlockTypes": [
+                "Zelda_Small_Chest",
+                "Zelda_Chest1_Random",
+                "Zelda_Chest2_Random",
+                "Zelda_Chest3_Random"
+              ],
+              "ToBlockType": "Zelda_Chest_Bomb_Chance",
+              "Bounds": "Shape",
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "Offset": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              }
+            },
+            {
+              "Type": "GiveItem",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "Item": "Zelda_Bomb",
+              "Quantity": 3,
+              "OverflowBehavior": "DropRemainder"
+            },
+            {
+              "Type": "PlaySound",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "SoundEvent": "Zelda_Treasure_Chest",
+              "Volume": 1.0,
+              "Pitch": 1.0
+            },
+            {
+              "Type": "PlayVfx",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "ParticleSystem": "ForgottenTemple_Spark_Spiral",
+              "Offset": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "AtEntity": true,
+              "Scale": 1.0,
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Duration": 1.0
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 1.0,
+              "MatchKey": "Destroy",
+              "MatchValue": "",
+              "Radius": 1.0,
+              "Center": "Volume"
+            }
+          ],
+          "Conditions": [
+            {
+              "Type": "RandomChanceCondition",
+              "Event": "TAG_ADDED",
+              "Chance": 0.33000001311302185
+            }
+          ],
+          "RejectionEffects": [
+            {
+              "Type": "ModifyTags",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.10000000149011612,
+              "Operation": "Set",
+              "TagKey": "Randomize",
+              "TagValue": "Empty",
+              "MatchKey": "Choice6",
+              "MatchValue": "Empty",
+              "Radius": 1.0,
+              "Center": "Volume"
+            }
+          ],
+          "Enabled": true,
+          "TargetTypes": [
+            "Player"
+          ],
+          "Tags": {
+            "Choice5": "Empty",
+            "Destroy": "Empty"
+          },
+          "KeepLoaded": false,
+          "PrefabIndex": 1
+        }
+      }
+    },
+    {
+      "Components": {
+        "Transform": {
+          "Position": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.0,
+            "Roll": 0.0
+          }
+        },
+        "TriggerVolume": {
+          "Shape": {
+            "Type": "Box",
+            "Min": {
+              "X": -1.0,
+              "Y": -1.0,
+              "Z": -1.0
+            },
+            "Max": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Effects": [
+            {
+              "Type": "ReplaceBlockType",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "FromBlockTypes": [
+                "Zelda_Small_Chest",
+                "Zelda_Chest1_Random",
+                "Zelda_Chest2_Random",
+                "Zelda_Chest3_Random"
+              ],
+              "ToBlockType": "Zelda_Chest_Rupee_Green_Chance",
+              "Bounds": "Shape",
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "Offset": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              }
+            },
+            {
+              "Type": "GiveItem",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "Item": "Zelda_Rupee_Green",
+              "Quantity": 5,
+              "OverflowBehavior": "DropRemainder"
+            },
+            {
+              "Type": "PlaySound",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "SoundEvent": "Zelda_Treasure_Chest",
+              "Volume": 1.0,
+              "Pitch": 1.0
+            },
+            {
+              "Type": "PlayVfx",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "ParticleSystem": "ForgottenTemple_Spark_Spiral",
+              "Offset": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "AtEntity": true,
+              "Scale": 1.0,
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Duration": 1.0
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 1.0,
+              "MatchKey": "Destroy",
+              "MatchValue": "",
+              "Radius": 1.0,
+              "Center": "Volume"
+            }
+          ],
+          "Conditions": [
+            {
+              "Type": "RandomChanceCondition",
+              "Event": "TAG_ADDED",
+              "Chance": 0.5
+            }
+          ],
+          "RejectionEffects": [
+            {
+              "Type": "ModifyTags",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.10000000149011612,
+              "Operation": "Set",
+              "TagKey": "Randomize",
+              "TagValue": "Empty",
+              "MatchKey": "Choice7",
+              "MatchValue": "Empty",
+              "Radius": 1.0,
+              "Center": "Volume"
+            }
+          ],
+          "Enabled": true,
+          "TargetTypes": [
+            "Player"
+          ],
+          "Tags": {
+            "Choice6": "Empty",
+            "Destroy": "Empty"
+          },
+          "KeepLoaded": false,
+          "PrefabIndex": 2
+        }
+      }
+    },
+    {
+      "Components": {
+        "Transform": {
+          "Position": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.0,
+            "Roll": 0.0
+          }
+        },
+        "TriggerVolume": {
+          "Shape": {
+            "Type": "Box",
+            "Min": {
+              "X": -1.0,
+              "Y": -1.0,
+              "Z": -1.0
+            },
+            "Max": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Effects": [
+            {
+              "Type": "ReplaceBlockType",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "FromBlockTypes": [
+                "Zelda_Small_Chest",
+                "Zelda_Chest1_Random",
+                "Zelda_Chest2_Random",
+                "Zelda_Chest3_Random"
+              ],
+              "ToBlockType": "Zelda_Chest_Rupee_Red_Chance",
+              "Bounds": "Shape",
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "Offset": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              }
+            },
+            {
+              "Type": "GiveItem",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "Item": "Zelda_Rupee_Red",
+              "Quantity": 5,
+              "OverflowBehavior": "DropRemainder"
+            },
+            {
+              "Type": "PlaySound",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "SoundEvent": "Zelda_Treasure_Chest",
+              "Volume": 1.0,
+              "Pitch": 1.0
+            },
+            {
+              "Type": "PlayVfx",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "ParticleSystem": "ForgottenTemple_Spark_Spiral",
+              "Offset": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "AtEntity": true,
+              "Scale": 1.0,
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Duration": 1.0
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 1.0,
+              "MatchKey": "Destroy",
+              "MatchValue": "",
+              "Radius": 1.0,
+              "Center": "Volume"
+            }
+          ],
+          "Conditions": [
+            {
+              "Type": "RandomChanceCondition",
+              "Event": "TAG_ADDED",
+              "Chance": 0.11999999731779099
+            }
+          ],
+          "RejectionEffects": [
+            {
+              "Type": "ModifyTags",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.10000000149011612,
+              "Operation": "Set",
+              "TagKey": "Randomize",
+              "TagValue": "Empty",
+              "MatchKey": "Choice4",
+              "MatchValue": "Empty",
+              "Radius": 1.0,
+              "Center": "Volume"
+            }
+          ],
+          "Enabled": true,
+          "TargetTypes": [
+            "Player"
+          ],
+          "Tags": {
+            "Choice3": "Empty",
+            "Destroy": "Empty"
+          },
+          "KeepLoaded": false,
+          "PrefabIndex": 3
+        }
+      }
+    },
+    {
+      "Components": {
+        "Transform": {
+          "Position": {
+            "X": 1.0,
+            "Y": 0.0,
+            "Z": 1.0
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.0,
+            "Roll": 0.0
+          }
+        },
+        "TriggerVolume": {
+          "Shape": {
+            "Type": "Box",
+            "Min": {
+              "X": -1.0,
+              "Y": 0.0,
+              "Z": -1.0
+            },
+            "Max": {
+              "X": 1.0,
+              "Y": 2.0,
+              "Z": 1.0
+            }
+          },
+          "Effects": [
+            {
+              "Type": "ReplaceBlockType",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "FromBlockTypes": [
+                "Zelda_Small_Chest",
+                "Zelda_Chest1_Random",
+                "Zelda_Chest2_Random",
+                "Zelda_Chest3_Random"
+              ],
+              "ToBlockType": "Zelda_Chest_Rupee_Blue_Chance",
+              "Bounds": "Shape",
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "Offset": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              }
+            },
+            {
+              "Type": "GiveItem",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "Item": "Zelda_Rupee_Blue",
+              "Quantity": 5,
+              "OverflowBehavior": "DropRemainder"
+            },
+            {
+              "Type": "PlaySound",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "SoundEvent": "Zelda_Treasure_Chest",
+              "Volume": 1.0,
+              "Pitch": 1.0
+            },
+            {
+              "Type": "PlayVfx",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "ParticleSystem": "ForgottenTemple_Spark_Spiral",
+              "Offset": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "AtEntity": true,
+              "Scale": 1.0,
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Duration": 1.0
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 1.0,
+              "MatchKey": "Destroy",
+              "MatchValue": "",
+              "Radius": 1.0,
+              "Center": "Volume"
+            }
+          ],
+          "Conditions": [
+            {
+              "Type": "RandomChanceCondition",
+              "Event": "TAG_ADDED",
+              "Chance": 0.25
+            }
+          ],
+          "RejectionEffects": [
+            {
+              "Type": "ModifyTags",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.10000000149011612,
+              "Operation": "Set",
+              "TagKey": "Randomize",
+              "TagValue": "Empty",
+              "MatchKey": "Choice5",
+              "MatchValue": "Empty",
+              "Radius": 1.0,
+              "Center": "Volume"
+            }
+          ],
+          "Enabled": true,
+          "TargetTypes": [
+            "Player"
+          ],
+          "Tags": {
+            "Choice4": "Empty",
+            "Destroy": "Empty"
+          },
+          "KeepLoaded": false,
+          "PrefabIndex": 4
+        }
+      }
+    },
+    {
+      "Components": {
+        "Transform": {
+          "Position": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.0,
+            "Roll": 0.0
+          }
+        },
+        "TriggerVolume": {
+          "Shape": {
+            "Type": "Box",
+            "Min": {
+              "X": -1.0,
+              "Y": -1.0,
+              "Z": -1.0
+            },
+            "Max": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Effects": [
+            {
+              "Type": "ReplaceBlockType",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "FromBlockTypes": [
+                "Zelda_Small_Chest",
+                "Zelda_Chest1_Random",
+                "Zelda_Chest2_Random",
+                "Zelda_Chest3_Random"
+              ],
+              "ToBlockType": "Zelda_Chest_Full_Heart_Container_Chance",
+              "Bounds": "Shape",
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "Offset": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              }
+            },
+            {
+              "Type": "GiveItem",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "Item": "Zelda_Heart_Container_Full",
+              "Quantity": 1,
+              "OverflowBehavior": "DropRemainder"
+            },
+            {
+              "Type": "PlaySound",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "SoundEvent": "Zelda_Treasure_Chest",
+              "Volume": 1.0,
+              "Pitch": 1.0
+            },
+            {
+              "Type": "PlayVfx",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "ParticleSystem": "ForgottenTemple_Spark_Spiral",
+              "Offset": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "AtEntity": true,
+              "Scale": 1.0,
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Duration": 0.0
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 1.0,
+              "MatchKey": "Destroy",
+              "MatchValue": "",
+              "Radius": 1.0,
+              "Center": "Volume"
+            }
+          ],
+          "Conditions": [
+            {
+              "Type": "RandomChanceCondition",
+              "Event": "TAG_ADDED",
+              "Chance": 0.019999999552965164
+            }
+          ],
+          "RejectionEffects": [
+            {
+              "Type": "ModifyTags",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.10000000149011612,
+              "Operation": "Set",
+              "TagKey": "Randomize",
+              "TagValue": "Empty",
+              "MatchKey": "Choice2",
+              "MatchValue": "Empty",
+              "Radius": 1.0,
+              "Center": "Volume"
+            }
+          ],
+          "Enabled": true,
+          "TargetTypes": [
+            "Player"
+          ],
+          "Tags": {
+            "Choice1": "Empty",
+            "Destroy": "Empty"
+          },
+          "KeepLoaded": false,
+          "PrefabIndex": 5
+        }
+      }
+    },
+    {
+      "Components": {
+        "Transform": {
+          "Position": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.0,
+            "Roll": 0.0
+          }
+        },
+        "TriggerVolume": {
+          "Shape": {
+            "Type": "Box",
+            "Min": {
+              "X": -1.0,
+              "Y": -1.0,
+              "Z": -1.0
+            },
+            "Max": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "Effects": [
+            {
+              "Type": "ReplaceBlockType",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "FromBlockTypes": [
+                "Zelda_Small_Chest",
+                "Zelda_Chest1_Random",
+                "Zelda_Chest2_Random",
+                "Zelda_Chest3_Random"
+              ],
+              "ToBlockType": "Zelda_Chest_Half_Heart_Container_Chance",
+              "Bounds": "Shape",
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "Offset": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              }
+            },
+            {
+              "Type": "GiveItem",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "Item": "Zelda_Heart_Container_Piece",
+              "Quantity": 1,
+              "OverflowBehavior": "DropRemainder"
+            },
+            {
+              "Type": "PlaySound",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "SoundEvent": "Zelda_Treasure_Chest",
+              "Volume": 1.0,
+              "Pitch": 1.0
+            },
+            {
+              "Type": "PlayVfx",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "ParticleSystem": "ForgottenTemple_Spark_Spiral",
+              "Offset": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "AtEntity": true,
+              "Scale": 1.0,
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Duration": 1.0
+            },
+            {
+              "Type": "DeleteVolume",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 1.0,
+              "MatchKey": "Destroy",
+              "MatchValue": "",
+              "Radius": 1.0,
+              "Center": "Volume"
+            }
+          ],
+          "Conditions": [
+            {
+              "Type": "RandomChanceCondition",
+              "Event": "TAG_ADDED",
+              "Chance": 0.03999999910593033
+            }
+          ],
+          "RejectionEffects": [
+            {
+              "Type": "ModifyTags",
+              "Event": "TAG_ADDED",
+              "Interval": 0.0,
+              "Delay": 0.10000000149011612,
+              "Operation": "Set",
+              "TagKey": "Randomize",
+              "TagValue": "Empty",
+              "MatchKey": "Choice3",
+              "MatchValue": "Empty",
+              "Radius": 1.0,
+              "Center": "Volume"
+            }
+          ],
+          "Enabled": true,
+          "TargetTypes": [
+            "Player"
+          ],
+          "Tags": {
+            "Destroy": "Empty",
+            "Choice2": "Empty"
+          },
+          "KeepLoaded": false,
+          "PrefabIndex": 6
+        }
+      }
+    }
+  ]
+}

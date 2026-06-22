@@ -1,0 +1,22 @@
+{
+  "Container": {
+    "Type": "Choice",
+    "Containers": [
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Zelda_Rupee_Green"
+        },
+        "Weight": 50
+      },
+      {
+        "Type": "Single",
+        "Item": {
+          "ItemId": "Zelda_Health_Heart"
+        },
+        "Weight": 50
+      }
+    ],
+    "Weight": 1
+  }
+}

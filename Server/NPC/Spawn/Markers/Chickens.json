@@ -1,0 +1,17 @@
+{
+  "Model": "NPC_Spawn_Marker",
+  "NPCs": [
+    {
+      "Name": "Chicken",
+      "Weight": 20,
+      "SpawnAfterGameTime": "P1D",
+      "Flock": {
+        "Type": "Default",
+        "MaxGrowSize": 5
+      }
+    }
+  ],
+  "ExclusionRadius": 10,
+  "MaxDropHeight": 4,
+  "DeactivationDistance": 150
+}

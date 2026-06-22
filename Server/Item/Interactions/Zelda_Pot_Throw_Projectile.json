@@ -1,0 +1,8 @@
+{
+  "Type": "LaunchProjectile",
+  "RunTime": 0.25,
+  "ProjectileId": "Zelda_Pot",
+  "Next": {
+    "Type": "Simple"
+  }
+}

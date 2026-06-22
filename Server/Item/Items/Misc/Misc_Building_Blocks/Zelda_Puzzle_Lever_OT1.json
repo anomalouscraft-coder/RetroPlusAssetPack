@@ -1,0 +1,123 @@
+{
+  "ItemLevel": 27,
+  "MaxStack": 100,
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Misc"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Group": "Roof",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks",
+        "ItemId": "Rock_Stone_Cobble_Roof_Steep"
+      }
+    },
+    "VariantRotation": "NESW",
+    "BlockParticleSetId": "Stone",
+    "Supporting": {
+      "Down": [
+        {}
+      ],
+      "North": [
+        {}
+      ]
+    },
+    "ParticleColor": "#916834",
+    "BlockSoundSetId": "Stone",
+    "CustomModelScale": 1,
+    "Light": {
+      "Color": "#544"
+    },
+    "CustomModel": "Items/Windows_Doors/Zelda_Wall_Lever_Up.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Windows_Doors/Zelda_Dungeon_Lock.png"
+      }
+    ],
+    "Interactions": {
+      "Use": {
+        "Interactions": [
+          {
+            "Type": "ChangeState",
+            "Changes": {
+              "Default": "Down",
+              "Down": "Default"
+            },
+            "Effects": {
+              "LocalSoundEventId": "Zelda_Push_Block_Movement"
+            }
+          },
+          {
+            "Type": "AddItem",
+            "ItemId": "Zelda_Open_Token",
+            "Quantity": 1
+          }
+        ]
+      }
+    },
+    "State": {
+      "Definitions": {
+        "Default": {},
+        "down": {
+          "CustomModel": "Items/Windows_Doors/Zelda_Wall_Lever_Down.blockymodel",
+          "CustomModelAnimation": "Items/Windows_Doors/Zelda_Wall_Lever_Down_Animation.blockyanim"
+        }
+      }
+    },
+    "CustomModelAnimation": "Items/Windows_Doors/Zelda_Wall_Lever_Up_Animation.blockyanim"
+  },
+  "IconProperties": {
+    "Scale": 0.7,
+    "Rotation": [
+      15,
+      15,
+      0
+    ],
+    "Translation": [
+      3,
+      -21
+    ]
+  },
+  "Icon": "Icons/ItemsGenerated/Zelda_Puzzle_Lever.png",
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ],
+    "SubType": [
+      "Roof"
+    ]
+  },
+  "Scale": 0.2,
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "Recipe": {
+    "Input": [
+      {
+        "ResourceTypeId": "Rock_Stone",
+        "Quantity": 1
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Foundation"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  },
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Puzzle_Lever.name"
+  },
+  "SubCategory": "Misc"
+}

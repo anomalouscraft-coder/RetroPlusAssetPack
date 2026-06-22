@@ -1,0 +1,11 @@
+{
+  "Conditions": {
+    "EnvironmentTagPattern": {
+      "Op": "Equals",
+      "Tag": "Hyrule01"
+    }
+  },
+  "Priority": 40,
+  "AudioCategory": "AudioCat_Music",
+  "MusicContainer": "Zelda_Overworld_Mus"
+}

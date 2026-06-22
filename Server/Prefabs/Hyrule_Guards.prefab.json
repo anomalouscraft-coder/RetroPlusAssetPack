@@ -1,0 +1,254 @@
+{
+  "version": 8,
+  "blockIdVersion": 11,
+  "anchorX": 0,
+  "anchorY": 0,
+  "anchorZ": 0,
+  "blocks": [],
+  "entities": [
+    {
+      "Components": {
+        "PreventItemMerging": {},
+        "Prop": {},
+        "Transform": {
+          "Position": {
+            "X": 2.2316741943359375,
+            "Y": 1.1076583862304688,
+            "Z": -0.529571533203125
+          },
+          "Rotation": {
+            "Pitch": -0.39426103234291077,
+            "Yaw": 0.9469922184944153,
+            "Roll": 2.0299606323242188
+          }
+        },
+        "UUID": {
+          "UUID": {
+            "$binary": "PtDwIOfTOjC0QT7TrUEnjA==",
+            "$type": "04"
+          }
+        },
+        "PreventPickup": {},
+        "EntityScale": {
+          "Scale": 1.100000023841858
+        },
+        "Item": {
+          "Item": {
+            "Id": "Weapon_Sword_Iron",
+            "Quantity": 1,
+            "Durability": 120.0,
+            "MaxDurability": 120.0,
+            "OverrideDroppedItemAnimation": true
+          },
+          "StackDelay": 1.5,
+          "PickupDelay": 0.5,
+          "PickupThrottle": 0.0,
+          "RemovedByPlayerPickup": false
+        },
+        "PrefabCopyable": {},
+        "HeadRotation": {
+          "Rotation": {
+            "Pitch": -0.39425429701805115,
+            "Yaw": 0.9469901323318481,
+            "Roll": 2.0299582481384277
+          }
+        }
+      }
+    },
+    {
+      "Components": {
+        "PreventItemMerging": {},
+        "Prop": {},
+        "Transform": {
+          "Position": {
+            "X": -0.0238800048828125,
+            "Y": 0.33557891845703125,
+            "Z": -0.612823486328125
+          },
+          "Rotation": {
+            "Pitch": -0.210626482963562,
+            "Yaw": 2.5476646423339844,
+            "Roll": 0.20566274225711823
+          }
+        },
+        "UUID": {
+          "UUID": {
+            "$binary": "cXjzUX29PwuTduecMZkKtA==",
+            "$type": "04"
+          }
+        },
+        "PreventPickup": {},
+        "EntityScale": {
+          "Scale": 1.2000000476837158
+        },
+        "Item": {
+          "Item": {
+            "Id": "Weapon_Shield_Orbis_Knight",
+            "Quantity": 1,
+            "Durability": 0.0,
+            "MaxDurability": 0.0,
+            "OverrideDroppedItemAnimation": true
+          },
+          "StackDelay": 1.5,
+          "PickupDelay": 0.5,
+          "PickupThrottle": 0.0,
+          "RemovedByPlayerPickup": false
+        },
+        "PrefabCopyable": {},
+        "HeadRotation": {
+          "Rotation": {
+            "Pitch": -0.2106257975101471,
+            "Yaw": 2.547664165496826,
+            "Roll": 0.2056628167629242
+          }
+        }
+      }
+    },
+    {
+      "Components": {
+        "PreventItemMerging": {},
+        "Prop": {},
+        "Transform": {
+          "Position": {
+            "X": -0.8619842529296875,
+            "Y": 1.0852203369140625,
+            "Z": -0.63568115234375
+          },
+          "Rotation": {
+            "Pitch": 1.0474462509155273,
+            "Yaw": -3.0854969024658203,
+            "Roll": -2.844649076461792
+          }
+        },
+        "UUID": {
+          "UUID": {
+            "$binary": "lrFpk19nOGScq3Mbpwfokw==",
+            "$type": "04"
+          }
+        },
+        "PreventPickup": {},
+        "EntityScale": {
+          "Scale": 1.100000023841858
+        },
+        "Item": {
+          "Item": {
+            "Id": "Weapon_Sword_Iron",
+            "Quantity": 1,
+            "Durability": 120.0,
+            "MaxDurability": 120.0,
+            "OverrideDroppedItemAnimation": true
+          },
+          "StackDelay": 1.5,
+          "PickupDelay": 0.5,
+          "PickupThrottle": 0.0,
+          "RemovedByPlayerPickup": false
+        },
+        "PrefabCopyable": {},
+        "HeadRotation": {
+          "Rotation": {
+            "Pitch": 1.0474507808685303,
+            "Yaw": -3.0854885578155518,
+            "Roll": -2.84464430809021
+          }
+        }
+      }
+    },
+    {
+      "Components": {
+        "PreventItemMerging": {},
+        "Prop": {},
+        "Transform": {
+          "Position": {
+            "X": 3.09014892578125,
+            "Y": 0.34516143798828125,
+            "Z": -0.525634765625
+          },
+          "Rotation": {
+            "Pitch": -0.30881622433662415,
+            "Yaw": 2.431190013885498,
+            "Roll": 0.14466813206672668
+          }
+        },
+        "UUID": {
+          "UUID": {
+            "$binary": "8H3IxGHyPdaP+BPfC3FXRw==",
+            "$type": "04"
+          }
+        },
+        "PreventPickup": {},
+        "EntityScale": {
+          "Scale": 1.2000000476837158
+        },
+        "Item": {
+          "Item": {
+            "Id": "Weapon_Shield_Orbis_Knight",
+            "Quantity": 1,
+            "Durability": 0.0,
+            "MaxDurability": 0.0,
+            "OverrideDroppedItemAnimation": true
+          },
+          "StackDelay": 1.5,
+          "PickupDelay": 0.5,
+          "PickupThrottle": 0.0,
+          "RemovedByPlayerPickup": false
+        },
+        "PrefabCopyable": {},
+        "HeadRotation": {
+          "Rotation": {
+            "Pitch": -0.308816134929657,
+            "Yaw": 2.4311909675598145,
+            "Roll": 0.14466765522956848
+          }
+        }
+      }
+    },
+    {
+      "Components": {
+        "Transform": {
+          "Position": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 0.5
+          },
+          "Rotation": {
+            "Pitch": 0.0,
+            "Yaw": 0.0,
+            "Roll": 0.0
+          }
+        },
+        "TriggerVolume": {
+          "Shape": {
+            "Type": "Box",
+            "Min": {
+              "X": -4.0,
+              "Y": -1.0,
+              "Z": -1.5
+            },
+            "Max": {
+              "X": 4.0,
+              "Y": 1.0,
+              "Z": 1.5
+            }
+          },
+          "Effects": [
+            {
+              "Type": "PlaySound",
+              "Event": "ENTER",
+              "Interval": 0.0,
+              "Delay": 0.0,
+              "SoundEvent": "Guards_Banter",
+              "Volume": 1.0,
+              "Pitch": 1.0
+            }
+          ],
+          "Enabled": true,
+          "TargetTypes": [
+            "Player"
+          ],
+          "KeepLoaded": false,
+          "PrefabIndex": 0
+        }
+      }
+    }
+  ]
+}

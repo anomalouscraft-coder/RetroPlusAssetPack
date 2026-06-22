@@ -1,0 +1,33 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_Rupee_Green.name"
+  },
+  "Variant": true,
+  "Parent": "Zelda_Rupee_Green",
+  "ItemLevel": 13,
+  "Icon": "Icons/ItemsGenerated/Rupee_Cotton.png",
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Plant_Crop_Cotton_Item",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Zelda_Rupee_Green",
+        "Quantity": 3
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "LinksWorkbench",
+        "Categories": [
+          "Link_Rupees"
+        ]
+      }
+    ],
+    "OutputQuantity": 3
+  }
+}

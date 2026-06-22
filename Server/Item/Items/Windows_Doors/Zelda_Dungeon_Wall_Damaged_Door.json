@@ -1,0 +1,144 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Zelda_DoorWall_Dungeon.name"
+  },
+  "ItemLevel": 14,
+  "MaxStack": 100,
+  "Icon": "Icons/ItemsGenerated/Zelda_Dungeon_Wall_Damaged_Door.png",
+  "Categories": [
+    "RetroPlusAssetPack_Zelda_LTTP.Windows_Doors"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Rock_Stone",
+  "Recipe": {
+    "Input": [
+      {
+        "Quantity": 2,
+        "ItemId": "Zelda_Rupee_Blue"
+      }
+    ],
+    "BenchRequirement": [
+      {
+        "Id": "LinksWorkbench",
+        "Type": "Crafting",
+        "Categories": [
+          "Link_Windows_Doors"
+        ]
+      }
+    ],
+    "OutputQuantity": 1,
+    "TimeSeconds": 0
+  },
+  "BlockType": {
+    "Material": "Solid",
+    "Group": "Stone",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "ParticleColor": "#615d44",
+    "BlockSoundSetId": "Wood",
+    "DrawType": "Model",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Walls/Castle/Tall/Castle_Dungeon_Tall_Damaged.png"
+      }
+    ],
+    "CustomModel": "Items/Windows_Doors/Dungeon_Wall_Damaged_Doorway.blockymodel",
+    "PlacementSettings": {
+      "AllowRotationKey": true,
+      "RotationMode": "Default",
+      "BlockPreviewVisibility": "AlwaysVisible"
+    },
+    "VariantRotation": "NESW",
+    "CustomModelScale": 2,
+    "HitboxType": "Castle_Stairs_Door",
+    "Interactions": {
+      "Use": {
+        "Interactions": [
+          {
+            "Type": "ModifyInventory",
+            "ItemToRemove": {
+              "Id": "Zelda_Bomb"
+            },
+            "Next": {
+              "Type": "ChangeState",
+              "Changes": {
+                "default": "open"
+              }
+            },
+            "Effects": {
+              "LocalSoundEventId": "Zelda_Wall_Door_Crumble"
+            }
+          },
+          {
+            "Type": "ModifyInventory",
+            "ItemToRemove": {
+              "Id": "Master_Key_Zelda"
+            },
+            "AdjustHeldItemQuantity": 0,
+            "Next": {
+              "Type": "ChangeState",
+              "Changes": {
+                "open": "default",
+                "default": "open"
+              }
+            },
+            "ItemToAdd": {
+              "Id": "Master_Key_Zelda"
+            }
+          }
+        ]
+      }
+    },
+    "State": {
+      "Definitions": {
+        "default": {},
+        "open": {
+          "CustomModel": "Items/Windows_Doors/Dungeon_Wall_Damaged_Doorway_Open.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Texture": "Items/Walls/Castle/Tall/Castle_Dungeon_Tall_Damaged.png"
+            }
+          ],
+          "HitboxType": "Zelda_Four_Five_Two_Three_Opening"
+        }
+      }
+    },
+    "InteractionHint": " "
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Rock"
+    },
+    {
+      "Id": "Rock_Stone"
+    }
+  ],
+  "Tags": {
+    "Type": [
+      "Rock"
+    ],
+    "Family": [
+      "Stone"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone",
+  "SubCategory": "DWalls",
+  "IconProperties": {
+    "Scale": 0.4,
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "Translation": [
+      9.1,
+      -39
+    ]
+  },
+  "Scale": 0.2
+}

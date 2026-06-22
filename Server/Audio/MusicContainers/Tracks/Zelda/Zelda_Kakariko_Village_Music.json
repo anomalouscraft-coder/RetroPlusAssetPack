@@ -1,0 +1,7 @@
+{
+  "Type": "SingleTrack",
+  "Track": "Music/Zelda/Kakarico_Village_Music.ogg",
+  "Volume": 4,
+  "NameTranslationKey": "server.music.Zelda_Kakariko_Village_Music.name",
+  "LoopCount": 0
+}

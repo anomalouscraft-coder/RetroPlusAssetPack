@@ -1,0 +1,611 @@
+# =============================================
+# Zelda: Link to the Past Asset Pack - English Translations
+# =============================================
+
+benchCategories.linksWorkbench.Link_Blocks=Blocks
+benchCategories.linksWorkbench.Link_Deco=Inside and Outside Decore
+benchCategories.linksWorkbench.Link_Misc=Specialty Blocks
+benchCategories.linksWorkbench.Link_Nature=Nature
+benchCategories.linksWorkbench.Link_Roof=Roof
+benchCategories.linksWorkbench.Link_Rupees=Rupee Conversion
+benchCategories.linksWorkbench.Link_Stairs=Stairs
+benchCategories.linksWorkbench.Link_Teleporters=Teleporters
+benchCategories.linksWorkbench.Link_Walls=Walls
+benchCategories.linksWorkbench.Link_Windows_Doors=Windows and Doors
+
+ui.itemcategory.Retro_Blocks=Retro Inspired Blocks
+ui.itemcategory.Retro_Inside_Deco=Inside Decorations
+ui.itemcategory.Retro_Misc=Specialty Blocks
+ui.itemcategory.Retro_Nature=Trees and Nature
+ui.itemcategory.Retro_Outside_Deco=Statues and Rocks
+ui.itemcategory.Retro_Roof=Roof and Accessories
+ui.itemcategory.Retro_Stairs=Stairs
+ui.itemcategory.Retro_Teleporters=Teleporters
+ui.itemcategory.Retro_Walls=Self Turning Walls
+ui.itemcategory.Retro_Windows_Doors=Windows and Doors
+
+Zelda_Village_Bar.name=Counter Bar
+Zelda_Talk_Box.name=TalkBox
+Zelda_Uncle_Unarmed.name=Uncle Unarmed
+Zelda_LightSource.name=Lightsource
+Zelda_Castle_Railing_Thrown.name=Throne Room Railing
+Zelda_Passage_Door.name=Passage Door
+Zelda_Dungeon_Door.name=Dungeon Door
+Zelda_DoorWall_Thieves_Hideout.name=Thieves Hideout Doorway
+Zelda_Thieves_Hideout_Wall_Tall.name=Thieves Hideout Wall
+Zelda_Village_Door_Frame.name=Village Door Frame
+Zelda_Castle_Railing_Throne.name=Throne Room Platform Rail
+Zelda_Village_Mailbox.name=Mail Box (Prop)
+Zelda_Puzzle_Lever.name=Lever
+Zelda_Village_Cottage_CookTop.name= Cook Top
+Zelda_Chest_Lantern.name=Lantern Chest
+Zelda_Open_Token.name=.
+Zelda_Chest_Small_Key.name=Key Chest
+Zelda_Chest_Rupee_Green.name=5 Rupee Chest
+Zelda_Chest_Rupee_Blue.name=25 Rupee Chest
+Zelda_Chest_Rupee_Fifty.name=50 Rupee Chest
+Zelda_Chest_Rupee_Red.name=100 Rupee Chest
+Zelda_Chest_Rupee_TwoHund.name=200 Rupee Chest
+Zelda_Chest_Rupee_ThreeHund.name=300 Rupee Chest
+Zelda_Lamp.name=Lamp
+Zelda_Dungeon_Lock.name=Dungeon Door Locked
+Zelda_Dungeon_Lock.description=This lock requires a BIG KEY
+Zelda_Witches_Stump.name=Witches Shop Platform
+Zelda_Links_Apple.name=Classic Link
+Zelda_Links_Apple_Pink.name=Retro Link
+Zelda_Links_Apple_Red.name=Link in Red Mail
+Zelda_Links_Apple_Blue.name=Link in Blue Mail
+Zelda_Links_Apple.description=This item will allow you to transform into an alternate version of Link. It is permanant, but if you'd like to switch back to your regular avitar or something else, press (F) key while holding the apple that transformed you. If you lose the apple, just relog. Instantly restores <color is="#ffffff">5%</color> health and grants:\n\n• <color is="#ffffff">Health Regen I</color>\n\nDuration: <color is="#ffffff">0:45</color>\nThis Apple will put you in Link's shoes.
+
+Zelda_Door_Stairs_Down.name=Down Stairs
+Zelda_Door_Stairs_Up.name=Up Stairs
+Zelda_Castle_Door_Teleporter.name=Castle Door Teleporter
+Zelda_Castle_Door_Placeholder.name=Castle Door Place Holder
+Zelda_Door_To_Door.name=Door Teleporter
+
+Zelda_Locked_Door.name=Locked Door
+Zelda_Locked_Door.description=Can be unlocked with the small key
+Zelda_Instance_Exit.name=Instance Exit
+Zelda_Chest_Heart.name=Heart Chest
+Zelda_Chest_Half_Heart_Container.name=Half Heart Container Chest
+Zelda_Chest_Full_Heart_Container.name=Full Heart Container Chest
+Zelda_Chest_Bomb.name=3 Bomb Chest
+Zelda_RoyalThrone.name=Hyrulian Throne
+Zelda_Small_Key.name=Key
+Zelda_Boss_Key.name=Boss Key
+Zelda_Master_Key.name=Reset Key
+Zelda_Master_Key.description=This key will allow you to reset Chests, Doors, and Walls. Possibly other things in the future.
+Zelda_ThrownRoom_Door.name=Thrown Room Secret Door
+Zelda_Teleporter_Cave.name=Cave Teleporter
+Zelda_DungeonWall_Damaged.name=Damaged Wall
+Zelda_Damaged.description=After placed this wall can be turned into a door after using a bomb on it.
+Zelda_Push_Block.name=Push Block
+Zelda_Push_Block_Stuck.name=Stationary Push Block
+Zelda_Heart.name=Heart
+
+Zelda_Bomb.name=Bomb
+Zelda_Bomb.description=A bomb blast will knock holes in some walls. This item is not a weapon but a key to a possible treasure.
+Zelda_Dual_Torch.name=Dual Torches
+Zelda_Floor_Edging_Dungeon.name=Dungeon Floor Edging
+Zelda_Village_Cottage_Shelves.name=Village Cottage Shelves
+Zelda_Barrel.name=Barrel
+Zelda_Pot_Holder.name=Pot holder block
+Zelda_Fighters_Sword.name=Fighters Sword
+Zelda_Fighters_Shield.name=Fighters Shield
+Zelda_MasterSword_Brick.name=Hylian Brick
+Zelda_MasterSword_Brick_Stairs.name=Hylian Brick
+Zelda_MasterSword_Brick_Half.name=Hylian Brick
+Zelda_WoodHeader.name=Village Home Header
+Zelda_Village_Bed.name=Village House Bed
+Zelda_Village_Door.name=Village Door
+Zelda_Cemetary_Post.name=Cemetary Post
+Zelda_Cemetary_Stone.name=Cemetary Stone
+Zelda_Cemetary_Tomb.name=Gravestone Tomb
+Zelda_Cemetary_Path.name=Cemetary Path
+Zelda_Cemetary_Gate.name=Cemetary Gate
+Zelda_Skull.name=Skull
+Zelda_Rope_Bridge_Edge.name=Rope Bridge Railing
+Zelda_Rope_Bridge_Middle.name=Bridge Plank
+
+Zelda_Dry_Dirt_Wall_Stairs_Base.name=Base Cliff Stairs
+Zelda_Dry_Dirt_Wall_Stairs.name=Cliff Stairse
+
+Zelda_Black_Block.name=Black Block
+Zelda_Sanctuary_Emblem.name=Sanctuary Emblem
+Zelda_Sanctuary_Wall_Tall.name=Sanctuary Walls
+Zelda_Sanctuary_Window_Bay.name=Sanctuary Bay Window
+Zelda_Sanctuary_Window_Small.name=Small Sanctuary Window
+Zelda_Stairs_CaveDirt.name=Cave Dirt Stairs
+Zelda_Stairs_DryDirt.name=Dry Dirt Stairs
+Zelda_Stairs_Castle.name=Castle Stairs
+Zelda_Stairs_Dungeon.name=Dungeon Stairs
+Zelda_Stairs_Sanctuary.name=Sanctuary Stairs
+Zelda_Stairs_DarkPalace.name=Dark Palace Stairs
+Zelda_Stairs_DesertPalace.name=Desert Palace Stairs
+Zelda_Stairs_EastPalace.name=East Palace Stairs
+Zelda_Stairs_HeraTower.name=Hera Tower Stairs
+Zelda_Stairs_SwampPalace.name=Swamp Palace Stairs
+Zelda_Stairs_Mossy.name=Mossy Stairs
+
+Zelda_DoorFrame_Castle.name=Castle Door Frame
+Zelda_DoorFrame_Dungeon.name=Dungeon Door Frame
+Zelda_DoorFrame_Sanctuary.name=Sanctuary Door Frame
+Zelda_DoorFrame_DarkPalace.name=Dark Palace Door Frame
+Zelda_DoorFrame_DesertPalace.name=Desert Palace Door Frame
+Zelda_DoorFrame_EastPalace.name=East Palace Door Frame
+Zelda_DoorFrame_HeraTower.name=Hera Tower Door Frame
+Zelda_DoorFrame_SwampPalace.name=Swamp Palace Door Frame
+Zelda_DoorFrame_Mossy.name=Mossy Door Frame
+
+Zelda_DoorWall_Castle.name=Castle Door Frame with Wall
+Zelda_DoorWall_Dungeon.name=Dungeon Door Frame with Wall
+Zelda_DoorWall_Sanctuary.name=Sanctuary Door Frame with Wall
+Zelda_DoorWall_DarkPalace.name=Dark Palace Door Frame with Wall
+Zelda_DoorWall_DesertPalace.name=Desert Palace Door Frame with Wall
+Zelda_DoorWall_EastPalace.name=East Palace Door Frame with Wall
+Zelda_DoorWall_HeraTower.name=Hera Tower Door Frame with Wall
+Zelda_DoorWall_SwampPalace.name=Swamp Palace Door Frame with Wall
+Zelda_DoorWall_Mossy.name=Mossy Door Frame with Wall
+Zelda_Skull_Statue.name=Fortune Teller Statue
+Zelda_ThievesHideout_Corner.name=Thieves Hideout Corner Block
+Zelda_BlackSmith_Corner_Block.name=BlackSmiths Corner Block
+Zelda_BlackSmith_Walls.name=Smithy's Walls
+Zelda_BlackSmith_Walls_Window.name=Smithy's Walls for Windows
+Zelda_Brick.name=Hylian Brick
+Zelda_Brick_Castle.name=Castle Brick
+Zelda_Brick_Castle_Diagonal.name=Castle Brick Diagonal (Experimental)
+Zelda_Brick_Castle_Dungeon.name=Dungeon Castle Brick
+Zelda_Brick_Castle_Dungeon_Half.name=Dungeon Castle Brick Slab
+Zelda_Brick_Castle_Dungeon_Stairs.name=Dungeon Castle Brick Stairs
+Zelda_Brick_Castle_Half.name=Castle Brick Slab
+Zelda_Brick_Castle_Passage.name=Castle Passage Brick
+Zelda_Brick_Castle_Passage_Half.name=Castle Passage Brick Slab
+Zelda_Brick_Castle_Passage_Stairs.name=Castle Passage Brick Stairs
+Zelda_Brick_Castle_Stairs.name=Castle Brick Stairs
+Zelda_Brick_DarkPalace.name=Dark Palace Brick
+Zelda_Brick_DarkPalace_Half.name=Dark Palace Brick Slab
+Zelda_Brick_DarkPalace_Stairs.name=Dark Palace Brick Stairs
+Zelda_Brick_DesertPalace.name=Desert Palace Brick
+
+Zelda_BlackSmith_Hammers.name=Hammers with Rack
+Zelda_Village_Roof_Sign.name=Village Roof Sign
+Zelda_DarkPalace_Corner_Block.name=Dark Palace Corner Block
+Zelda_DesertPalace_Corner_Block.name=Desert Palace Corner Block
+Zelda_EastPalace_Corner_Block.name=East Palace Corner Block
+Zelda_HeraTower_Corner_Block.name=Hera Tower Corner Block
+Zelda_Mossy_Corner_Block.name=Mossy Corner Block
+Zelda_SwampPalace_Corner_Block.name=Swamp Palace Corner Block
+
+Zelda_Brick_DesertPalace_Half.name=Desert Palace Brick Slab
+Zelda_Brick_DesertPalace_Stairs.name=Desert Palace Brick Stairs
+Zelda_Brick_EastPalace.name=East Palace Brick
+Zelda_Brick_EastPalace_Half.name=East Palace Brick Slab
+Zelda_Brick_EastPalace_Stairs.name=East Palace Brick Stairs
+Zelda_Brick_Half.name=Hylian Brick Slab
+Zelda_Brick_HeraTower.name=Hera Tower Brick
+Zelda_Brick_HeraTower_Half.name=Hera Tower Brick Slab
+Zelda_Brick_HeraTower_Stairs.name=Hera Tower Brick Stairs
+Zelda_Brick_LinksHouse.name=Link's House Brick
+Zelda_Brick_LinksHouse_Half.name=Link's House Brick Slab
+Zelda_Brick_LinksHouse_Stairs.name=Link's House Brick Stairs
+Zelda_Brick_Mosaic_Bridge.name=Mossy Bridge Mosaic
+Zelda_Brick_Mosaic_Bridge_Half.name=Mossy Bridge Mosaic Slab
+Zelda_Brick_Mosaic_Bridge_Stairs.name=Mossy Bridge Mosaic Stairs
+Zelda_Brick_Mossy_Bridge.name=Mossy Bridge Brick
+Zelda_Brick_Mossy_Bridge_Half.name=Mossy Bridge Brick Slab
+Zelda_Brick_Mossy_Bridge_Stairs.name=Mossy Bridge Brick Stairs
+Zelda_Brick_Mossy_Heavy_Bridge.name=Heavy Mossy Bridge Brick
+Zelda_Brick_Mossy_Heavy_Bridge_Half.name=Heavy Mossy Bridge Brick Slab
+Zelda_Brick_Mossy_Heavy_Bridge_Stairs.name=Heavy Mossy Bridge Brick Stairs
+Zelda_Brick_Mossy_Medium_Bridge.name=Medium Mossy Bridge Brick
+Zelda_Brick_Mossy_Medium_Bridge_Half.name=Medium Mossy Bridge Brick Slab
+Zelda_Brick_Mossy_Medium_Bridge_Stairs.name=Medium Mossy Bridge Brick Stairs
+Zelda_Brick_Stairs.name=Hylian Brick Stairs
+Zelda_Brick_SwampPalace.name=Swamp Palace Brick
+Zelda_Brick_SwampPalace_Half.name=Swamp Palace Brick Slab
+Zelda_Brick_SwampPalace_Stairs.name=Swamp Palace Brick Stairs
+
+Zelda_Bridge_Cobble.name=Mossy Bridge CobbleStone
+Zelda_Bridge_Cobble_Half.name=Mossy Cobble Bridge Stone Slab
+Zelda_Bridge_Cobble_Stairs.name=Mossy Cobble Bridge Stone Stairs
+Zelda_Bridge_Concrete.name=Mossy Bridge Concrete
+Zelda_Bridge_Concrete_Half.name=Mossy Concrete Bridge Stone Slab
+Zelda_Bridge_Concrete_Stairs.name=Mossy Concrete Bridge Stone Stairs
+Zelda_Bridge_HeartStone.name=Mossy Concrete W/Love
+Zelda_Bridge_HeartStone_Half.name=Mossy Concrete Slab W/Love
+Zelda_Bridge_Stone.name=Mossy Bridge Stone
+Zelda_Bridge_Stone_Half.name=Mossy Bridge Stone Slab
+Zelda_Bridge_Stone_Stairs.name=Mossy Bridge Stone Stairs
+Zelda_Bridge_Wall_East.name=East Bridge Wall End
+Zelda_Bridge_Wall_East_Middle.name=East Bridge Wall Middle
+Zelda_Bridge_Wall_East_Middle_StepUp.name=East Bridge Wall Middle Transition
+Zelda_BridgeBlock_Left.name=Bridge Block Left
+Zelda_BridgeBlock_Right.name=Bridge Block Right
+
+Zelda_Bush.description=Common bushes that hide rupees and secret caves across Hyrule.
+Zelda_Bush.name=Hylian Bush
+Zelda_Bush_DarkWorld.name=Darkworld Bush
+Zelda_Bush_Dry.name=Dry Hylian Bush
+Zelda_Bush_Small.description=A Small Bush suggested by Joybrther on a Twitch Stream!
+Zelda_Bush_Small.name=Hylian Small Bush
+
+Zelda_Carpet_Blue.description=Woven with deep blue dyes reminiscent of the Hylian royal guard uniforms.
+Zelda_Carpet_Blue.name=Blue Hylian Carpet
+Zelda_Carpet_Blue_Half.name=Blue Hylian Carpet Slab
+Zelda_Carpet_Blue_Stairs.name=Blue Hylian Carpet Stairs
+Zelda_Carpet_Brown.description=Earthy tones often found in village homes.
+Zelda_Carpet_Brown.name=Brown Hylian Carpet
+Zelda_Carpet_Brown_Half.name=Brown Hylian Carpet Slab
+Zelda_Carpet_Brown_Stairs.name=Brown Hylian Carpet Stairs
+Zelda_Carpet_Green.description=The color of the forests and the Hero's tunic.
+Zelda_Carpet_Green.name=Green Hylian Carpet
+Zelda_Carpet_Green_Half.name=Green Hylian Carpet Slab
+Zelda_Carpet_Green_Stairs.name=Green Hylian Carpet Stairs
+Zelda_Carpet_Red.description=Vibrant red like the fires of Death Mountain.
+Zelda_Carpet_Red.name=Red Hylian Carpet
+Zelda_Carpet_Red_Half.name=Red Hylian Carpet Slab
+Zelda_Carpet_Red_Stairs.name=Red Hylian Carpet Stairs
+Zelda_Carpet_RoyalBlue.description=Fit for the floors of Hyrule Castle.
+Zelda_Carpet_RoyalBlue.name=Royal Blue Hylian Carpet
+Zelda_Carpet_RoyalBlue_Half.name=Royal Blue Hylian Carpet Slab
+Zelda_Carpet_RoyalBlue_Stairs.name=Royal Blue Hylian Carpet Stairs
+Zelda_Carpet_Teal.description=Inspired by the waters of Lake Hylia.
+Zelda_Carpet_Teal.name=Teal Hylian Carpet
+Zelda_Carpet_Teal_Half.name=Teal Hylian Carpet Slab
+Zelda_Carpet_Teal_Stairs.name=Teal Hylian Carpet Stairs
+Zelda_Carpet_Yellow.description=Shimmering like the sands of the Desert Palace.
+Zelda_Carpet_Yellow.name=Golden Hylian Carpet
+Zelda_Carpet_Yellow_Half.name=Golden Hylian Carpet Slab
+Zelda_Carpet_Yellow_Stairs.name=Golden Hylian Carpet Stairs
+
+Zelda_Castle_Banner.description=Hylian banners bearing the crest of the royal family, flown proudly in Hyrule Castle.
+Zelda_Castle_Banner.name=Castle Banner
+Zelda_Castle_Bowl.name=Castle Bowl
+Zelda_Castle_Ceiling_Block.name=Tan Ceiling Block
+Zelda_Castle_Door_Frame.name=Castle Door Frame
+Zelda_Castle_Door_Large.description=Massive doors that once protected the royal family of Hyrule.
+Zelda_Castle_Door_Large.name=Hyrule Castle Door
+Zelda_Castle_Door_Wall.name=Castle Wall with Door
+Zelda_Castle_Dungeon_Corner.name=Dungeon Brick Corner
+Zelda_Castle_Dungeon_Wall.name=Dungeon Walls
+Zelda_Castle_Edge_Block.name=Castle Edge Center
+Zelda_Castle_Edging.name=Castle Edging
+Zelda_Castle_Entry_Corner.name=Castle Brick Corner
+Zelda_Castle_Floor_Emblem.name=Castle Roof Emblem
+
+Zelda_Castle_InteriorWall.name=Castle Walls
+Zelda_Castle_InteriorWall_Tall.name=Tall Castle Wall - Entry
+Zelda_Castle_InteriorWall_Tall_Alt.name=Tall Castle Wall - Throne
+Zelda_Castle_InteriorWall_Tall_Brick.name=Tall Castle Wall - Full Brick
+Zelda_Castle_InteriorWall_Tall_Throne.name=Depreciated ID
+
+Zelda_Castle_Ornament.name=Castle Edging Ornament
+Zelda_Castle_OusideWall.name=Typo_Depreciated
+Zelda_Castle_OusideWall_Clips.name=Typo_Depreciated
+Zelda_Castle_Outside_Pillar.name=Castle Pillar
+Zelda_Castle_Outside_Railing_Block.name=Castle Railing
+Zelda_Castle_Outside_Stone_Step_Wide.name=Stairs with Rails
+Zelda_Castle_OutsideWall.name=Hyrule Castle Wall Section (Solid)
+Zelda_Castle_OutsideWall_Clips.name=Hyrule Castle Wall Section (Clips)
+Zelda_Castle_Passage.name=Passage Walls
+Zelda_Castle_Passage_Corner.name=Passage Brick Corner
+Zelda_Castle_Railing_Dungeon.description=Stone railings that line the walkways of Hyrule Castle.
+Zelda_Castle_Railing_Dungeon.name=Castle Railing
+Zelda_Castle_Railing_Dungeon_Large.name=Castle Railing (Large)
+Zelda_Castle_Stairs_Dungeon.name=Castle Stairs
+Zelda_Castle_Stone_Step_Wide.name=Wide Stairs, No Rails
+Zelda_Castle_StonePath.name=Hylian Stone Path
+Zelda_Castle_Wall_Bottom.name=Bottom Transition Castle Block
+Zelda_Castle_Wall_Bottom_Middle.name=Bottom Middle Transition Castle Block
+Zelda_Castle_Wall_Middle.name=Middle Transition Castle Block
+Zelda_Castle_Wall_Top.name=Top Transition Castle Block
+Zelda_Castle_Wall_Top_Middle.name=Top Middle Transition Castle Block
+Zelda_CastleWall_Base.name=Bottom Transition Castle Block
+
+Zelda_Cave_Dirt.name=Cave Dirt
+Zelda_Cave_Dirt_Half.name=Cave Dirt Slab
+Zelda_Cave_Dirt_Stairs.name=Cave Dirt Stairs
+Zelda_Cave_Wall_Clip.name=Hylian Cave Wall (Clips)
+Zelda_Cave_Wall_No_Clip.name=Hylian Cave Wall (Solid)
+
+Zelda_Chest_Small.description=Wooden chests that hold valuable treasures throughout dungeons.
+Zelda_Chest_Small.name=Small Chest
+
+Zelda_Clouds.name=Mountain Clouds
+
+Zelda_Cobble_Blue.name=Blue Cobblestone
+Zelda_Cobble_Blue_Half.name=Blue Cobblestone Slab
+Zelda_Cobble_Blue_Stairs.name=Blue Cobblestone Stairs
+Zelda_Cobble_Green.name=Green Cobblestone
+Zelda_Cobble_Green_Half.name=Green Cobblestone Slab
+Zelda_Cobble_Green_Stairs.name=Green Cobblestone Stairs
+Zelda_Cobble_Red.name=Red Cobblestone
+Zelda_Cobble_Red_Half.name=Red Cobblestone Slab
+Zelda_Cobble_Red_Stairs.name=Red Cobblestone Stairs
+Zelda_Cobble_Waterbed.name=Waterbed Cobblestone
+Zelda_Cobble_Waterbed_Half.name=Waterbed Cobblestone Slab
+Zelda_Cobble_Waterbed_Stairs.name=Waterbed Cobblestone Stairs
+
+Zelda_Crystal_Maiden.description=The Maiden is Trapped in this Crystal
+Zelda_Crystal_Maiden.name=One of Seven Crystals
+Zelda_Crystal_Princess.description=The Princess is Trapped in this Crystal
+Zelda_Crystal_Princess.name=The last of Seven Crystals
+
+Zelda_Depreciated.description=This item will be removed in a future update. Please swap the block with a newer version or a different block entirely. Its not fun cleaning up missing blocks.
+
+Zelda_DarkPalace_Wall_Interior_Tall.name=DarkPalace Wall
+Zelda_DarkPalace_Wall_Interior_Tall_Alt.name=DarkPalace Wall Alternate
+Zelda_DarkPalace_Wall_Interior_Tall_Brick.name=DarkPalace Wall Brick
+
+Zelda_DesertPalace_Wall_Interior_Tall.name=DesertPalace Wall
+Zelda_DesertPalace_Wall_Interior_Tall_Alt.name=DesertPalace Wall Alternate
+Zelda_DesertPalace_Wall_Interior_Tall_Brick.name=DesertPalace Wall Brick
+
+Zelda_DirtPath.name=Dirt Path
+Zelda_DirtPath_Half.name=Dirt Path Slab
+Zelda_DirtPath_Stairs.name=Dirt Path Stairs
+Zelda_Dry_Dirt.name=Dry Dirt
+Zelda_Dry_Dirt_Half.name=Dry Dirt Slab
+Zelda_Dry_Dirt_Stairs.name=Dry Dirt Stairs
+Zelda_Dry_Grass.name=Dry Grass
+Zelda_Dry_Grass_Half.name=Dry Grass Slab
+Zelda_Dry_Grass_Stairs.name=Dry Grass Stairs
+Zelda_Dry_Mud.name=Dry Mud
+Zelda_Dry_Mud_Half.name=Dry Mud Slab
+Zelda_Dry_Mud_Stairs.name=Dry Mud Stairs
+Zelda_DryDirt_Wall_Clip.description=Common village construction material that clips nicely with other blocks.
+Zelda_DryDirt_Wall_Clip.name=Hylian Dry Dirt Wall (Clips)
+Zelda_DryDirt_Wall_No_Clip.description=Solid packed mud walls used throughout Kakariko.
+Zelda_DryDirt_Wall_No_Clip.name=Hylian Dry Dirt Wall (Solid)
+
+Zelda_Dungeon_Blue.name=Blue Dungeon Stone
+Zelda_Dungeon_Blue_Half.name=Blue Dungeon Stone Slab
+Zelda_Dungeon_Blue_Stairs.name=Blue Dungeon Stone Stairs
+Zelda_Dungeon_Ceiling_Block.name=Navy Ceiling Block
+Zelda_Dungeon_Door_Frame.name=Dungeon Door Frame
+Zelda_Dungeon_Door_Wall.name=Dungeon Wall with Door
+Zelda_Dungeon_Green.name=Green Dungeon Stone
+Zelda_Dungeon_Green_Half.name=Green Dungeon Stone Slab
+Zelda_Dungeon_Green_Stairs.name=Green Dungeon Stone Stairs
+Zelda_Dungeon_Railing.name=Dungeon Railing
+Zelda_Dungeon_Railing_Large.name=Dungeon Railing (Large)
+
+Zelda_Dungeon_Wall_Interior_Tall.name=Dungeon Wall
+Zelda_Dungeon_Wall_Interior_Tall_Alt.name=Dungeon Wall Alternate
+Zelda_Dungeon_Wall_Interior_Tall_Brick.name=Dungeon Wall Brick
+
+Zelda_East_Palace_Outside_Tile.name=East Palace Outside Tile
+
+Zelda_EastPalace_Wall_Interior_Tall.name=EastPalace Wall
+Zelda_EastPalace_Wall_Interior_Tall_Alt.name=EastPalace Wall Alternate
+Zelda_EastPalace_Wall_Interior_Tall_Brick.name=EastPalace Wall Brick
+
+Zelda_Fence_Post.description=A sturdy post crafted from the woods surrounding Link's house.
+Zelda_Fence_Post.name=Oak Fence Post
+Zelda_Fence_Post_Connector.name=Oak Fence Post Connector
+Zelda_Fence_Post_NoGrass.description=Stackable version used to build tall fences across Hyrule Field.
+Zelda_Fence_Post_NoGrass.name=Oak Fence Post (Stackable)
+
+Zelda_Field_Statue.name=Field Gargoyle
+Zelda_Fieldstone.name=Fieldstone Center
+Zelda_Fieldstone_Edging.name=Fieldstone Edge
+
+Zelda_Floor_Edging_Brown.name=Brown Floor Trim
+
+Zelda_Garden_Jug.name=Garden Jug
+
+Zelda_Grass_Half.name=Grass Slab
+Zelda_Grass_Stairs.name=Grass Stairs
+
+Zelda_Heart_Container_Full.name=Heart Container
+Zelda_Heart_Container_Piece.name=Piece of Heart
+
+Zelda_HeraTower_Wall_Interior_Tall.name=HeraTower Wall
+Zelda_HeraTower_Wall_Interior_Tall_Alt.name=HeraTower Wall Alternate
+Zelda_HeraTower_Wall_Interior_Tall_Brick.name=HeraTower Wall Brick
+
+Zelda_House_CornerBlock.name=Oak Brick Corner Block
+Zelda_House_CornerBlock_Grey.name=Grey Brick Corner Block
+Zelda_HouseBumper.name=Oak House Bumper
+Zelda_HouseBumper_Grey.name=Grey House Bumper
+
+Zelda_Kakarico_Path.name=Kakarico Village Path Block
+Zelda_Kakarico_Path_Half.name=Kakarico Village Path Block Slab
+Zelda_Kakarico_Path_Pink.name=Kakarico Village Pink Path Block
+Zelda_Kakarico_Path_Pink_Half.name=Kakarico Village Pink Path Block Slab
+Zelda_Kakarico_Path_Pink_Stairs.name=Kakarico Village Pink Path Block Stairs
+Zelda_Kakarico_Path_Stairs.name=Kakarico Village Path Block Stairs
+Zelda_Kakarico_Stone.name=Kakarico Stone Edging/Path
+Zelda_Kakarico_Village_Sign.description=The cheerful sign that greets travelers entering the peaceful village.
+Zelda_Kakarico_Village_Sign.name=Welcome to Kakarico Village
+
+Zelda_Leaves.name=Lost Woods Leaves
+
+Zelda_Links_StonePath.name=Link's Stone Path 5 Wide
+Zelda_Links_StonePath_FourWide.name=Link's Stone Path (2BlockCenter)
+Zelda_Links_StonePath_Small.name=Link's Stone Path 3 Wide
+Zelda_Links_Window.name=Oak Window Frame
+Zelda_Links_Window_Grey.name=Grey Window Frame
+Zelda_Links_Workbench.description=Here you will find all the Link to the Past Inspired Blocks
+Zelda_Links_Workbench.name=Links Workbench
+
+Zelda_LostWoods_Hedge.description=Mysterious hedges that guard the paths of the Lost Woods.
+Zelda_LostWoods_Hedge.name=Lost Woods Hedges
+Zelda_LostWoods_LogTunnel_Front.name=Front of Log Tunnel (WIP)
+Zelda_LostWoods_LogTunnel_Middle.name=Middle of Log Tunnel (WIP)
+Zelda_LostWoods_Wall.name=Lost Woods Maze Walls (Experimental)
+Zelda_Low_Brazier.name=Small Hylian Brazier
+
+Zelda_Medallion_Bombos.description=Only the Hero bearing the Master Sword can retrieve this medal. The magic of this medallion set off explosive forces around you which engoulf the enemy in flames.(Not Functional)
+Zelda_Medallion_Bombos.name=Magic Medallion Bombos
+Zelda_Medallion_Ether.description=The Ether Medallion charges your sword with a cold chill that freezes the surrounding enemy. The Ether Medallion has the same effect as the Ice Rod but it works agains all the enemies on the screen. (Not Functional)
+Zelda_Medallion_Ether.name=Magic Medallion Ether
+Zelda_Medallion_Quake.description=If you drive your sword into the ground when you have this medallion, the earth will come to life and shake violently. Such an attach and the fear it creates are bound to affect the enemy. (Not Functional)
+Zelda_Medallion_Quake.name=Magic Medallion Quake
+
+Zelda_MossyBrick_Wall_Interior_Tall.name=MossyBrick Wall
+Zelda_MossyBrick_Wall_Interior_Tall_Alt.name=MossyBrick Wall Alternate
+Zelda_MossyBrick_Wall_Interior_Tall_Brick.name=MossyBrick Wall Brick
+
+Zelda_Mud_Wall_Clip.description=Common village construction material that clips nicely with other blocks.
+Zelda_Mud_Wall_Clip.name=Hylian Mud Wall (Clips)
+Zelda_Mud_Wall_No_Clip.description=Solid packed mud walls used throughout Caves.
+Zelda_Mud_Wall_No_Clip.name=Hylian Mud Wall (Solid)
+
+Zelda_Outside_Step.name= Cliff Steps
+Zelda_Outside_Stone_Step.name=Stone Steps
+Zelda_Outside_Stone_Step_Wide.name=Wide Stone Steps
+
+Zelda_Passage_Door_Frame.name=Passage Door Frame
+Zelda_Passage_Door_Wall.name=Passage Wall with Door
+
+Zelda_Pillar.description=Ornate stone pillars like those supporting the temples of Hyrule.
+Zelda_Pillar.name=Hylian Pillar
+Zelda_Pillar_Base.name=Hylian Pillar Base
+Zelda_Pillar_Base_Wall.name=Hylian Wall Pillar Base
+Zelda_Pillar_Middle.name=Hylian Pillar Middle
+Zelda_Pillar_Middle_Spacer.name=Hylian Pillar Spacer
+Zelda_Pillar_Middle_Spacer_Wall.name=Hylian Wall Pillar Spacer
+Zelda_Pillar_Middle_Wall.name=Hylian Wall Pillar Middle
+Zelda_Pillar_Wall.name=Hylian Wall Pillar
+
+Zelda_Plaster_Dark.name=Dark Plaster
+Zelda_Plaster_Dark_Damaged.name=Damaged Dark Plaster
+Zelda_Plaster_LinksHouse.name=Light Plaster
+Zelda_Plaster_LinksHouse_Damaged.name=Damaged Light Plaster
+Zelda_Plaster_Transition_Up.name=Plaster Transition Up
+Zelda_Plaster_Transition_Up_Damaged.name=Damaged Plaster Transition Up
+
+Zelda_Pot.description=Classic clay pots that shatter to reveal hearts, rupees, or even fairies.
+Zelda_Pot.name=LTTP Pot
+
+Zelda_River_Barrier.name=Barrier Block
+Zelda_River_Barrier_Diagonal.name=Barrier Block Diagonal
+
+Zelda_Roof_Block_Wood_Left.name=Left Two Block Wood for Simple Roof
+Zelda_Roof_Block_Wood_Right.name=Right Two Block Wood for Simple Roof
+Zelda_Roof_Blue.name=Blue Hyrule Roof with Oak Trim
+Zelda_Roof_Blue_Grey.name=Blue Hyrule Roof with Grey Trim
+Zelda_Roof_Red.name=Red Hyrule Roof with Oak Trim
+Zelda_Roof_Red_Grey.name=Red Hyrule Roof with Grey Trim
+Zelda_RoofBlock_Blue.name=Blue Hyrule Roof Block
+Zelda_RoofBlock_Red.name=Red Hyrule Roof Block
+Zelda_Rooftop_Button.name=Decorative Oak Roof Button
+Zelda_Rooftop_Vent.name=Rooftop Vent
+Zelda_Rooftop_Button_Grey.name=Decorative Grey Roof Button
+Zelda_Rooftop_Edging_Blue.name=Blue Hyrule Roof with Oak Trim
+Zelda_Rooftop_Edging_Blue_Grey.name=Blue Hyrule Roof with Grey Trim
+Zelda_Rooftop_Edging_Red.name=Red Hyrule Roof with Oak Trim
+Zelda_Rooftop_Edging_Red_Grey.name=Red Hyrule Roof with Grey Trim
+
+Zelda_Rupee.description=The people of Hyrule use precious stones called rupees as currency. These Rupees can be used to purchase Zelda Inspired Blocks. \n Green = 1 Rupee \n Blue = 5 Rupees \n Red = 20 Rupees
+Zelda_Rupee_Blue.name=Blue Rupee
+Zelda_Rupee_Green.name=Green Rupee
+Zelda_Rupee_Red.name=Red Rupee
+
+Zelda_Sanctuary_Wall_Interior_Tall.name=Sanctuary Wall
+Zelda_Sanctuary_Wall_Interior_Tall_Alt.name=Sanctuary Wall Alternate
+Zelda_Sanctuary_Wall_Interior_Tall_Brick.name=Sanctuary Wall Brick
+
+Zelda_Stone_Corner_Block.name=Depreciated Name Change
+Zelda_Stone_DarkWorld.name=Small DarkWorld Boulder
+Zelda_Stone_Green.description=Iconic green boulders that can be lifted by the Hero of Time.
+Zelda_Stone_Green.name=Small Boulder
+Zelda_Stone_Green_Heavy.name=Small Heavy Boulder
+Zelda_Stone_Green_Large.name=Large Boulder
+Zelda_Stone_Green_Large_Heavy.name=Large Heavy Boulder
+Zelda_Stone_Mossy.name=Mossy Hylian Stone
+Zelda_Stone_Mossy_Half.name=Mossy Hylian Stone Slab
+Zelda_Stone_Mossy_Stairs.name=Mossy Hylian Stone Stairs
+Zelda_Stone_Round.name=Round Hylian Stone
+Zelda_Stone_Round_Half.name=Round Hylian Stone Slab
+Zelda_Stone_Round_Stairs.name=Round Hylian Stone Stairs
+Zelda_Stone_Stub_Brown.name=Brown Stone Stub
+Zelda_Stone_Stub_Brown_Half.name=Brown Stone Stub Slab
+Zelda_Stone_Stub_Brown_Stairs.name=Brown Stone Stub Stairs
+Zelda_Stone_Stub_Gold.name=Golden Stone Stub
+Zelda_Stone_Stub_Gold_Half.name=Golden Stone Stub Slab
+Zelda_Stone_Stub_Gold_Stairs.name=Golden Stone Stub Stairs
+Zelda_Stone_Stub_Green.name=Green Stone Stub
+Zelda_Stone_Stub_Green_Half.name=Green Stone Stub Slab
+Zelda_Stone_Stub_Green_Stairs.name=Green Stone Stub Stairs
+Zelda_Stone_Stub_Grey.name=Grey Stone Stub
+Zelda_Stone_Stub_Grey_Half.name=Grey Stone Stub Slab
+Zelda_Stone_Stub_Grey_Stairs.name=Grey Stone Stub Stairs
+Zelda_Stone_Stub_Red.name=Red Stone Stub
+Zelda_Stone_Stub_Red_Half.name=Red Stone Stub Slab
+Zelda_Stone_Stub_Red_Stairs.name=Red Stone Stub Stairs
+Zelda_Stone_Stub_Yellow.name=Yellow Stone Stub
+Zelda_Stone_Stub_Yellow_Half.name=Yellow Stone Stub Slab
+Zelda_Stone_Stub_Yellow_Stairs.name=Yellow Stone Stub Stairs
+
+Zelda_SwampPalace_Wall_Interior_Tall.name=SwampPalace Wall
+Zelda_SwampPalace_Wall_Interior_Tall_Alt.name=SwampPalace Wall Alternate
+Zelda_SwampPalace_Wall_Interior_Tall_Brick.name=SwampPalace Wall Brick
+
+Zelda_Tall_Brazier.name=Tall Hylian Brazier
+
+Zelda_Teleporter.name=Teleporter
+
+Zelda_ThreeByThree_Door_Frame.name=Oak 3×3 Wooden Door Frame
+Zelda_ThreeByThree_Door_Frame_Grey.name=Grey 3×3 Wooden Door Frame
+
+Zelda_Tile_Castle.description=Polished stone tiles from the grand halls of Hyrule Castle.
+Zelda_Tile_Castle.name=Castle Tile
+Zelda_Tile_Castle_Entrance.name=Castle Entrance Tile
+Zelda_Tile_Castle_Entrance_Half.name=Castle Entrance Tile Slab
+Zelda_Tile_Castle_Entrance_Stairs.name=Castle Entrance Tile Stairs
+Zelda_Tile_Castle_Half.name=Castle Tile Slab
+Zelda_Tile_Castle_Stairs.name=Castle Tile Stairs
+Zelda_Tile_Castle_Throne.name=Castle Throne Tile
+Zelda_Tile_Castle_Throne_Half.name=Castle Throne Tile Slab
+Zelda_Tile_Castle_Throne_Stairs.name=Castle Throne Tile Stairs
+Zelda_Tile_Desert_Palace.name=Desert Palace Tile
+Zelda_Tile_Desert_Palace_Stairs.name=Desert Palace Tile Stairs
+Zelda_Tile_DesertPalace_Half.name=Desert Palace Tile Slab
+Zelda_Tile_HeraTower.name=Hera Tower Tile
+Zelda_Tile_HeraTower_Half.name=Hera Tower Tile Slab
+Zelda_Tile_HeraTower_Stairs.name=Hera Tower Tile Stairs
+Zelda_Tile_Mosaic_Green.name=Green Mosaic Tile
+Zelda_Tile_Mosaic_Green_Half.name=Green Mosaic Tile Slab
+Zelda_Tile_Mosaic_Green_Stairs.name=Green Mosaic Tile Stairs
+
+Zelda_Tree_Green.name=Large Green Tree
+Zelda_Tree_Green_Small.name=Small Green Tree
+Zelda_Tree_Hedge_Pink.name=Pink Hedges
+Zelda_Tree_Red.name=Large Red Tree
+Zelda_Tree_Small_Orange.name=Small Orange Tree
+Zelda_Tree_Small_Pink.name=Small Pink Tree
+Zelda_Tree_Stump.name=Tree Stump
+Zelda_Tree_Yellow.name=Large Yellow Tree
+
+Zelda_Trough.description=A wooden feeding trough often found near stables in Kakariko Village. Filled with water for your animals.
+Zelda_Trough.name=Trough
+
+Zelda_Door_TwoWide_Tall_Frame.name=Two Wide Door
+Zelda_TwoByTwo_Door_Frame.name=Oak 2x2 Wooden Door Frame
+Zelda_TwoByTwo_Door_Frame_Grey.name=Grey 2x2 Wooden Door Frame
+
+Zelda_Village_Bench.description=A simple bench where villagers rest and share stories.
+Zelda_Village_Bench.name=Outside Village Bench
+Zelda_Village_Cobble_BushWall.name=Village Cobble Hedge Wall
+Zelda_Village_Compass_East.name=Cardinal Direction East
+Zelda_Village_Compass_North.name=Cardinal Direction North
+Zelda_Village_Compass_South.name=Cardinal Direction South
+Zelda_Village_Compass_West.name=Cardinal Direction West
+Zelda_Village_House_Wall.name=Village House Walls
+Zelda_Village_House_Wall_Window.name=Village House Window Section
+Zelda_ThievesHideout_Wall.name=Thieves Hideout Walls
+Zelda_ThievesHideout_Wall_Window.name=Thieves Hideout Window Section
+Zelda_Village_WeatherVane.name=Kakarico Weather Vane
+Zelda_Waters_Edge.name=Grass Water Edging
+
+Zelda_WoodPlank_LinksHouse.name=Link's House Wood Plank
+Zelda_WoodPlank_LinksHouse_Half.name=Link's House Wood Plank Slab
+Zelda_Woodplank_LinksHouse_Stairs.name=Link's House Wood Plank Stairs
+Zelda_WoodPlank_Passage.name=Passage Wood Plank
+Zelda_WoodPlank_Passage_Half.name=Passage Wood Plank Slab
+Zelda_Woodplank_Passage_Stairs.name=Passage Wood Plank Stairs
+Zelda_WoodPlank_Teal.name=Teal Wood Plank
+Zelda_WoodPlank_Teal_Half.name=Teal Wood Plank Slab
+Zelda_Woodplank_Teal_Stairs.name=Teal Wood Plank Stairs
